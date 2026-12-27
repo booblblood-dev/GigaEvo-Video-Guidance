@@ -1,0 +1,33 @@
+\textbf{Which configurations account for the difference?}
+After selecting the programs, we drew 100 distinct scene seeds using Python's \texttt{random.Random(20261224)} and \texttt{sample} over the integers from 10,000,000 through 2,147,483,646. Initial RGB images matched across the six programs for each scene. Image hashes were distinct across the new scenes and disjoint from the original splits.
+
+At least one program from each condition solved 62 of the 100 scenes. The number of successes on those scenes rose from 113 to 134. On another 13 scenes only programs found with the module succeeded, contributing 23 successes. On nine scenes only standard search succeeded, contributing nine. The remaining 16 scenes yielded no success. Thus 21 of the 35 additional successes occurred on scenes where both procedures already had a successful program.
+
+\begin{table}[!ht]
+\caption{\textbf{Outcomes on the 100 additional \tool{} scenes.} Each row counts episodes. Contact requires the robot to hold the tool when it touches the cube. Direct denotes any robot--cube contact. Strict counts successes with held-tool contact and no direct contact. A fall records a final cube height below zero. Indicators can overlap.}
+\centering\small
+\label{tab:diagnostic}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrrrrrr@{}}
+\toprule
+Procedure & Seed & Episodes & Grasp & Contact & Direct & Success & Strict & Fall\\
+\midrule
+\tabrows{diagnostic}
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{A successful episode without tool use.}
+Twelve of the 157 successes with the module failed the strict test (\tabref{tab:diagnostic}). Ten included contact by both the held tool and the robot. In the remaining two, the robot moved the cube without ever grasping the tool or touching the cube with it. \figref{fig:direct} shows one such episode. We retain the official criterion for the main comparison and report the stricter test separately.
+
+\begin{figure}[!ht]
+\centering
+\tikzpart{direct}
+\caption{\textbf{Direct contact on scene 447310915.} The program from seed 5197 reaches past the tool. The simulator registers success, but the tool never touches the cube. The four images are frames 0, 26, 47 and 59 of the recorded episode.}
+\label{fig:direct}
+\end{figure}
+
+\textbf{When contact fails.}
+In 25 matched comparisons, both programs made contact with the cube using the grasped tool and both failed. In 22 of those comparisons the cube ended farther from the base under the program found with the module. This subset describes how the programs failed on the same scenes. Selection on the observed outcome precludes a causal interpretation.
+
+\textbf{Insertion depth.}
+For \peg{}, the center of the leading face must remain within the cross section of the opening at the step when it reaches the required depth. Across the 20 test scenes the threshold ranged from 70.13 to 109.16\,mm. All six entries under standard search came from seed 5197 and all seven with the module came from seed 3107. In each condition the tip had left the channel by the end of three of these episodes. The deepest entries occurred on different scenes, 7305 and 7317, respectively.

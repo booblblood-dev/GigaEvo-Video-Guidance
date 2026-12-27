@@ -1,0 +1,66 @@
+\begin{figure*}[t]
+\centering
+\tikzpart{method}
+\caption{\textbf{Video guidance in GigaEvo-Robotics.}
+Top, the agent plans how to use the hook in \tool{} (scene 8100, search seed 5197), using the initial image (left) and 24 frames from a Kling 4.5 video (two shown at center).
+Bottom, the shared search loop.}
+\label{fig:method}
+\end{figure*}
+\newpage
+\section{Method}
+\label{sec:method}
+
+We extend GigaEvo-Robotics with a module that generates a single video demonstration before the first mutation.
+The coding agent can then compare the robot's behavior in simulation with the actions the video model proposes for the same scene (\figref{fig:method}).
+
+\subsection{Evolutionary search for robot control programs}
+\label{sec:evolution}
+
+We adopt the mutation and selection rules of GigaEvo-Robotics \citep{gigaevorobotics}.
+At each iteration, the search selects a parent program from the archive.
+The agent reviews recorded executions and diagnostics, then edits the code.
+To determine eligibility for the MAP-Elites archives, the evaluator compares the revised program with its parent on the same scenes, considering task success and progress toward subgoals.
+
+The initial program locates the nearest object in the depth map and moves the open gripper toward a point 10\,cm above it.
+On \tool{}, the robot touched the tool in every development scene, but the tool never touched the cube.
+The recordings therefore gave no example of how to pull the cube using the hook.
+
+\subsection{Video generation and preliminary planning}
+\label{sec:startup}
+
+\textbf{Prompt construction.}
+For each task, we use the first scene in the predefined development set.
+From the recording of the initial program, we extract the RGB frame preceding the robot's first action.
+In a separate session, GPT-6.1 Sol receives this image, the task description, and technical guidelines for prompting Kling.
+It writes an English prompt describing the robot's movements and the desired final state of the scene.
+
+\newpage
+\textbf{Video generation.}
+We pass the prompt to Kling 4.5 Preview and use the original image as the first frame.
+We generate one five-second clip per search in Draft mode at 480p.
+This fixes the video generation cost per search.
+
+\textbf{Preliminary planning.}
+For the first mutation, we start a new GPT-6.1 Sol session.
+The coding agent receives the task description, the original RGB image, and 24 frames sampled at approximately equal intervals from the generated video.
+The frames are labeled as synthetic.
+The agent does not receive the Kling prompt.
+
+Before seeing the code, the agent plans a sequence of actions and identifies the required contacts between objects.
+It assesses the physical plausibility of the motion and may reject individual actions or propose a different strategy.
+
+\textbf{First mutation.}
+After the agent records its plan, we add the initial program's code, frames from its execution in \mbox{ManiSkill}, and diagnostics to the same session.
+The agent retains access to the Kling frames and its plan while editing the code.
+It can compare the two sequences, test its changes in simulation, and revise its strategy based on the results.
+
+\subsection{Comparison with standard search}
+\label{sec:comparison}
+
+In standard search, the agent sees the code and execution results immediately.
+Both conditions share the initial program, evaluation criteria, selection rules, and mutation budget.
+From the second mutation onward, both searches follow the same procedure.
+The comparison measures the joint effect of the demonstration and preliminary planning.
+
+With the local MiniMax H3 model, the agent receives the generated frames, code, and diagnostics together, with no requirement to plan in advance.
+We compare this variant with a separate set of control runs.

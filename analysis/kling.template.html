@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: 'self' file:; media-src data: 'self' file:; base-uri 'none'; form-action 'none'">
+<title>Стартовое видео Kling | Проверка восьми демонстраций</title>
+<style>
+:root{--ink:#172e3e;--accent:#006d68;--warm:#a04924;--line:#c9d6d6;--grey:#526671;--bg:#f4f6f3;--pale:#e2f1ec;--amber:#f9eee4}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.53 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}main,header,footer{max-width:1260px;margin:auto;padding:0 40px}header{padding-top:32px}.top{display:flex;justify-content:space-between;align-items:center;font-size:12px;letter-spacing:1.55px;font-weight:650;text-transform:uppercase;color:var(--accent);border-bottom:2px solid var(--ink);padding-bottom:14px}.top small{font-size:12px;color:var(--grey);letter-spacing:.6px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(31px,4.2vw,52px);font-weight:655;line-height:1.09;letter-spacing:-1.55px;margin:26px 0 11px}h2{font-size:25px;line-height:1.23;letter-spacing:-.4px}h3{font-size:17px;font-weight:650;line-height:1.34}.lead{max-width:950px;color:var(--grey);font-size:17px}
+.mini{font-size:13px;font-weight:620;letter-spacing:.6px;text-transform:uppercase;color:var(--grey)}.stats{display:grid;grid-template-columns:repeat(4,1fr);margin:26px 0 24px;padding:17px 0 19px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.stats div{padding:0 23px;border-left:1px solid var(--line)}.stats div:first-child{padding:0;border-left:0}.stats strong{font-size:30px;font-weight:650;line-height:1.15;display:block;letter-spacing:-.7px}.stats span{font-size:14px;color:var(--grey);display:block;margin-top:3px}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}a:hover{text-decoration-thickness:2px}button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;text-align:left;border-radius:4px}button:focus-visible,summary:focus-visible,a:focus-visible,input:focus-visible,video:focus-visible{outline:3px solid #228f94;outline-offset:3px}.warn{display:flex;align-items:center;gap:18px;border-left:4px solid var(--warm);padding:13px 17px;background:var(--amber);font-size:15px;margin-bottom:26px}.warn a{font-weight:620;color:#863715}
+.layout{display:grid;grid-template-columns:214px minmax(0,1fr);gap:30px}.navgroup{display:grid;gap:5px;margin-bottom:22px}.navgroup .mini{margin:3px 4px 6px;font-size:12px}.navgroup a{display:flex;justify-content:space-between;padding:9px 10px 10px;background:white;border:1px solid #dce5e4;border-radius:5px;color:var(--ink);text-decoration:none;font-size:15px}.navgroup a:hover{background:#e8eeed}.navgroup a.active{background:var(--accent);border-color:var(--accent);color:white}.navgroup a span{font-size:13px;opacity:.85;align-self:center}
+#bodyTitle{display:flex;justify-content:space-between;align-items:flex-start;gap:15px;margin:1px 0 14px}#tag{font-size:14px;color:var(--accent);font-weight:630;display:block;margin-top:4px}#sim{white-space:nowrap}#sim strong{display:block;font-size:23px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.view{margin:0;min-width:0}.frame{width:100%;aspect-ratio:848 / 480;object-fit:contain;display:block;background:#0d1921;border-radius:6px}figcaption{font-size:14px;display:flex;justify-content:space-between;align-items:baseline;color:var(--grey);gap:6px;margin:0 0 8px}figcaption b{font-size:15px;color:var(--ink)}
+.controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:15px 0 7px}.controls button{padding:6px 12px;border:1px solid #b1c6c6;background:white;font-size:14px;font-weight:550}.controls button:hover{background:var(--pale)}.controls button.action{background:var(--accent);color:white;border-color:var(--accent)}.controls button.action:hover{background:#005750}#clock{margin-left:auto;font-size:14px;color:var(--grey);white-space:nowrap}
+#samplegrid{display:grid;grid-template-columns:repeat(24,minmax(0,1fr));gap:3px;height:20px;align-items:center}#samplegrid button{width:100%;height:18px;position:relative;padding:0}#samplegrid button:after{content:"";position:absolute;left:0;right:0;top:7px;height:5px;border-radius:2px;background:#a5c4c0}#samplegrid button:hover:after,#samplegrid button.current:after{height:11px;top:4px;background:var(--accent)}.caption{font-size:13px;color:var(--grey)}.commentary{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:21px 0}.commentary article{border-top:3px solid var(--ink);padding-top:11px}.commentary article:last-child{border-color:var(--accent)}.commentary p,.method p{margin:7px 0;color:#304855;font-size:15px}.measure{background:var(--pale);font-size:14px;padding:12px 16px;border-radius:4px;margin:5px 0 18px}
+details{border-top:1px solid var(--line);padding:11px 0}summary{cursor:pointer;font-weight:600;color:var(--accent);font-size:15px}details p{margin:8px 0 0;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.55}.hash{font:13px/1.6 Consolas,monospace}.method{margin:34px 0 8px;padding:20px 0;border-top:2px solid var(--ink)}.method .pair{margin-top:17px;gap:26px}.method h3{margin-top:10px}footer{margin:0 auto 34px;font-size:13px;color:var(--grey)}.hide{display:none!important}.scroller{overflow-x:auto;margin:17px 0}table{border-collapse:collapse;width:100%;font-size:14px;white-space:nowrap}th,td{text-align:right;border-bottom:1px solid var(--line);padding:7px 9px}th{font-size:13px;font-weight:620;color:var(--grey);background:#e5ebe8}th:first-child,td:first-child{text-align:left}.alert{color:var(--warm);font-weight:650}
+@media(max-width:965px){.layout{grid-template-columns:1fr;gap:15px}.nav{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.navgroup{margin-bottom:5px;align-content:start}.stats div{padding:0 13px}.stats strong{font-size:24px}main,header,footer{padding-left:22px;padding-right:22px}}
+@media(max-width:660px){main,header,footer{padding-left:15px;padding-right:15px}.top{display:block}.top small{display:block;margin-top:4px}h1{letter-spacing:-1px}.stats{grid-template-columns:repeat(2,1fr);gap:14px 0}.stats div:nth-child(odd){padding-left:0;border:none}.stats span{font-size:13px}.pair,.commentary{grid-template-columns:1fr}.navgroup a{font-size:13px;padding:7px 5px}.navgroup a span{display:none}.navgroup .mini{font-size:11px;letter-spacing:0;margin:0 0 6px}.nav{gap:7px}.commentary{gap:12px}.warn{display:block}#sim strong{font-size:19px}#sim{font-size:11px}h2{font-size:21px}#clock{margin-left:2px}.method .pair{gap:6px}}
+@media(prefers-reduced-motion:no-preference){.controls button,.navgroup a{transition:background .12s}}
+</style>
+</head>
+<body>
+<header><div class="top">GigaEvo &nbsp; / &nbsp; Контроль эксперимента <small>ManiSkill &nbsp; · &nbsp; 23–24 декабря 2026</small></div>
+<h1>Что показал Kling перед поиском</h1>
+<p class="lead">Восемь синтетических демонстраций. Слева дан исходный кадр симулятора, справа — ответ генератора. Откройте любой ролик и сопоставьте движение с планом, который Sol записала до чтения кода.</p>
+<div class="stats"><div><strong>6 + 2</strong><span>зачётных и пробных ролика</span></div><div><strong>968 / 968</strong><span>кадров совпали с журналом</span></div><div><strong>192 / 192</strong><span>изображений для Sol проверено</span></div><div><strong>$2,64</strong><span>за восемь ответов fal</span></div></div>
+</header>
+<main>
+<div class="warn"><p><b>Сохранение ракурса не гарантирует верной физики.</b> В третьем видео с кубиком основание робота отрывается от стола и движется вместе с инструментом. <a href="#tool03K" id="jump">Посмотреть на отметке 2,5 с</a></p></div>
+<div class="layout"><nav class="nav" id="nav" aria-label="Выберите демонстрацию"></nav>
+<section id="viewer" aria-label="Сопоставление исходного кадра и видео">
+<div id="bodyTitle"><div><h2 id="title" aria-live="polite"></h2><span id="tag"></span></div><div class="mini" id="sim">SSIM старта<strong id="ssim"></strong></div></div>
+<div class="pair"><figure class="view"><figcaption><b>Симулятор до движения</b><span>960 × 544</span></figcaption><img id="still" class="frame" alt="Начальный RGB-кадр"></figure>
+<figure class="view"><figcaption><b>Kling 4.5 Preview</b><span>848 × 480</span></figcaption><video id="film" controls muted playsinline preload="auto" class="frame" aria-label="Синтетическое движение робота"></video></figure></div>
+<div class="controls"><button id="restart">К началу</button><button class="action" id="play">Воспроизвести</button><button id="key"></button><button id="end">Финал</button><span id="clock">0,00 с</span></div>
+<div id="samplegrid" aria-label="Выбор одного из 24 кадров Sol"></div>
+<p class="caption">Каждая метка открывает один из 24 кадров, переданных Sol. Время измеряется по видеопотоку.</p>
+<div class="commentary"><article><h3>Что видно в ролике</h3><p id="seen"></p></article><article><h3>Что предложила Sol</h3><p id="decision"></p></article></div>
+<p class="measure" id="measure"></p>
+<details><summary>Исходный запрос Sol к Kling</summary><p id="prompt" lang="en"></p></details>
+<details><summary>План Sol до открытия кода</summary><p id="strategy" lang="en"></p></details>
+<details><summary>Хеши и проверка передачи</summary><p id="proof" class="hash"></p></details>
+</section></div>
+<section class="method"><h2>Проверка всех демонстраций</h2>
+<p>Шесть зачётных поисков получили по одному независимому ответу. Два первых запроса проверяли интеграцию на отдельных сценах и не участвовали в сравнении успешности.</p>
+<div class="scroller"><table><thead><tr><th>Задача и семя поиска</th><th>SSIM старта</th><th>Сдвиг края, пикс.</th><th>Запрос Sol, с</th><th>Ожидание fal, с</th><th>План Sol, с</th><th>Вложений открыто</th></tr></thead><tbody id="matrix"></tbody></table></div>
+<p class="caption">Показано время отдельных этапов по журналу. План входит в сессию программирования. Прибавлять его к длительности этой сессии повторно нельзя.</p>
+<div class="pair"><article>
+<h3>Как дошёл кадр</h3><p>Первый PNG взят при нулевом такте камеры симулятора. В шести зачётных парах этот файл совпадает с исходным кадром стандартного GigaEvo. Клиент отправил его в поле <code>start_image_url</code> вместе с текстом. Использован только режим 480p Draft, без конечного изображения и выбора между вариантами.</p>
+<h3>Почему в ролике 121 кадр</h3><p>В запросе указаны 5 секунд. При 24 кадрах/с от метки 0 до метки 5 включительно получается 121 кадр. Полная длительность с отображением последнего кадра равна 5,042 с. По ближайшим меткам выбраны 24 разных момента, включая оба конца. Сопоставлены раскодированные RGB-данные всех исходных кадров и пиксели каждого фрагмента на шести листах WebP.</p>
+<h3>Что подтверждают журналы</h3><p>Вначале были доступны только задача, исходный кадр и синтетическая демонстрация. После сохранения стратегии та же сессия открыла обычное задание и вложения. Факт открытия не позволяет измерить, насколько сильно видео повлияло на решение.</p>
+</article><article>
+<h3>Как оценивалось сходство</h3><p>SSIM первого кадра рассчитывает FFmpeg после масштабирования исходного PNG до размера видео с фильтром Lanczos и преобразования в YUV 4:2:0. Близость к единице означает визуальное сходство. Исходный PNG и первый кадр сжатого MP4 могут отличаться.</p>
+<h3>Границы проверки геометрии</h3><p>На каждом кадре измерены две медианные координаты края столешницы. Отдельно проверена доля пикселей цвета древесины на месте основания. Области выбраны после просмотра. Это ориентиры в плоскости изображения. Измерения не определяют позу камеры, усилие захвата или глубину проникновения в 3D.</p>
+<h3>Что сохранено</h3><p>Для отчёта скопирован исходный видеопоток без аудиодорожки. Его сжатые данные и декодированные кадры проверены повторно. В журнале fal каждому запросу соответствует одно списание $0,330009. Сумма за зачётные ролики — $1,980054, за технические — $0,660018.</p></article></div>
+</section></main>
+<footer>Наблюдения за синтетическими записями приведены для технического разбора. Все оценки программ определял симулятор ManiSkill.</footer>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+
+"use strict";
+const $=id=>document.getElementById(id);
+const clips=JSON.parse($("data").textContent), film=$("film");
+const num=(n,d=1)=>Number(n).toLocaleString("ru-RU",{minimumFractionDigits:d,maximumFractionDigits:d});
+const groups=["Штифт","Кубик","Технические"];
+let current, pendingTime=0;
+function link(d,short){
+  const a=document.createElement("a");
+  a.href="#"+d.tag;
+  a.textContent=short?(d.pilot?d.taskName:"Семя "+d.seed):d.taskName+" · "+(d.pilot?"проба":d.seed);
+  if(short){
+    const small=document.createElement("span");
+    small.textContent=num(d.first_frame_ssim,3);
+    a.append(small);
+    a.dataset.tag=d.tag;
+  }
+  a.addEventListener("click",ev=>{ev.preventDefault();openClip(d.tag,0,true)});
+  return a;
+}
+for(const label of groups){
+  const nav=document.createElement("div");nav.className="navgroup";
+  const h=document.createElement("div");h.className="mini";h.textContent=label;nav.append(h);
+  for(const d of clips.filter(x=>x.group===label)){
+    nav.append(link(d,true));
+    const tr=document.createElement("tr"), name=document.createElement("td");
+    name.append(link(d,false));tr.append(name);
+    for(const val of [num(d.first_frame_ssim,4),num(d.geom.max_border_shift_px,0),num(d.writer_s),num(d.fal_s),num(d.plan_raw_s),String(d.baseline_opened)]){
+      const td=document.createElement("td");td.textContent=val;tr.append(td);
+    }
+    $("matrix").append(tr);
+  }
+  $("nav").append(nav);
+}
+function seek(t){
+  film.pause();pendingTime=t;
+  if(film.readyState>=1)film.currentTime=Math.max(0,Math.min(film.duration,t));
+}
+function update(){
+  if(!current)return;
+  const t=film.currentTime;
+  const frame=Math.min(120,Math.floor(t*24+.0001));
+  $("clock").textContent=num(Math.min(t,5),2)+" с  ·  кадр "+(frame+1)+" / 121";
+  Array.from($("samplegrid").children).forEach((b,i)=>b.classList.toggle("current",current.samples[i].frame===frame));
+}
+function openClip(tag,t=0,scroll=false){
+  const d=clips.find(x=>x.tag===tag)||clips[0];
+  const changed=current!==d;
+  current=d;
+  if(location.hash!=="#"+d.tag && scroll)history.replaceState(null,"","#"+d.tag);
+  for(const el of document.querySelectorAll("nav a")){
+    el.classList.toggle("active",el.dataset.tag===d.tag);
+    if(el.dataset.tag===d.tag)el.setAttribute("aria-current","true");else el.removeAttribute("aria-current");
+  }
+  $("tag").textContent=d.env+"  ·  "+(d.pilot?"техническая проверка":"семя поиска "+d.seed);
+  for(const [field,value] of Object.entries({title:d.title,ssim:num(d.first_frame_ssim,4),key:"Фрагмент "+num(d.at)+" с",
+      seen:d.observation,decision:d.plan,prompt:d.prompt,strategy:d.strategy}))$(field).textContent=value;
+  $("still").src=d.image;
+  $("still").alt="Исходный кадр. "+d.env;
+  const geom=d.geom;
+  $("measure").textContent="Максимальный сдвиг двух ориентиров края стола — "+num(geom.max_border_shift_px,0)+
+      " пикс. "+(geom.majority_wood_frames?"С "+num(geom.first_majority_s,3)+" с древесина занимает больше половины контрольной области основания. На последнем кадре её доля равна "+num(100*geom.final_wood_fraction)+"%.":"Контрольная область крепления не сменилась цветом столешницы.");
+  $("measure").classList.toggle("alert",geom.majority_wood_frames>0);
+  $("proof").textContent="SHA-256 исходного PNG\n"+d.frame_sha256+"\nSHA-256 ответа fal\n"+d.raw_mp4_sha256+
+    "\nSHA-256 публичной копии\n"+d.example_sha256+"\nSHA-256 видеопакетов обеих копий\n"+d.video_packets_sha256+
+    "\nSHA-256 стратегии\n"+d.strategy_sha256+"\n\nВидеокадров проверено  "+d.frames+"\nВыбранных кадров  "+d.sample_count+
+    "\nЛистов WebP  "+d.pages+"\nОбычных изображений после записи плана  "+d.baseline_opened+
+    "\nСтратегия сохранена до открытия кода\nПрограммирующая сессия осталась той же";
+  $("samplegrid").replaceChildren();
+  for(const s of d.samples){
+    const b=document.createElement("button");
+    b.title="Кадр "+(s.frame+1)+", "+num(s.pts_s,3)+" с";b.setAttribute("aria-label",b.title);
+    b.addEventListener("click",()=>seek(s.pts_s+.0001));$("samplegrid").append(b);
+  }
+  film.pause();pendingTime=t;$("play").textContent="Воспроизвести";
+  if(changed){film.removeAttribute("poster");film.src=d.video;film.load();}else seek(t);
+  update();
+  if(scroll && (window.innerWidth<966 || $("viewer").getBoundingClientRect().top<0))$("viewer").scrollIntoView({block:"start"});
+}
+film.addEventListener("loadedmetadata",()=>{film.currentTime=pendingTime;update()});
+film.addEventListener("error",()=>{$("clock").textContent="Откройте отчёт в браузере с поддержкой MP4"});
+for(const ev of ["seeked","timeupdate","loadeddata"])film.addEventListener(ev,update);
+film.addEventListener("play",()=>{$("play").textContent="Пауза"});
+film.addEventListener("pause",()=>{$("play").textContent="Воспроизвести"});
+$("play").onclick=()=>{if(film.paused){if(film.currentTime>=5)film.currentTime=0;film.play().catch(()=>{});}else film.pause()};
+$("restart").onclick=()=>seek(0);$("key").onclick=()=>seek(current.at);$("end").onclick=()=>seek(5);
+$("jump").onclick=e=>{e.preventDefault();openClip("tool03K",2.5,true)};
+window.addEventListener("hashchange",()=>openClip(location.hash.slice(1)));
+openClip(location.hash.slice(1)||"peg01K");
+</script></body></html>

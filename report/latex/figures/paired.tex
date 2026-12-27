@@ -1,0 +1,18 @@
+\begin{tikzpicture}[results]
+\path[use as bounding box] (0,0) rectangle (484,230);
+\node[heavy] at (79,223) {Initial scene};
+\node[heavy,text=slate] at (242,223) {Standard search};
+\node[heavy,text=teal] at (405,223) {With the module};
+\foreach \x/\src in {79/far-start,242/far-standard,405/far-module}{
+  \node at (\x,169) {\snapshot{157}{\src}};
+}
+\foreach \x/\src in {79/near-start,242/near-standard,405/near-module}{
+  \node at (\x,60) {\snapshot{157}{\src}};
+}
+\node[key] at (79,116) {Scene 1849067056 \quad 0.849 m};
+\node[key] at (242,116) {Failure \quad 0.789 m};
+\node[key] at (405,116) {Success \quad 0.594 m};
+\node[key] at (79,7) {Scene 602059121 \quad 0.841 m};
+\node[key] at (242,7) {Success \quad 0.594 m};
+\node[key] at (405,7) {Failure \quad 0.841 m};
+\end{tikzpicture}

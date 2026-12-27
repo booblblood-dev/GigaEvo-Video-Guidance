@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>GigaEvo и одна демонстрация Kling</title>
+<style>
+:root{color-scheme:light dark;--paper:light-dark(#fff,#11202a);--ink:light-dark(#172f40,#edf5f5);--sub:light-dark(#4e6574,#bacbd0);--rule:light-dark(#ccd9dd,#38505e);--blue:light-dark(#315d88,#9bc7fb);--sea:light-dark(#006f69,#67dacf);--wash:light-dark(#f2f6f5,#1e333d)}
+*{box-sizing:border-box}
+body{max-width:1070px;margin:0 auto;padding:32px 38px 55px;background:var(--paper);color:var(--ink);font:16px/1.53 "Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+header,.row,nav,.options,.group{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--ink);padding-bottom:10px;font-size:13px;font-weight:600;letter-spacing:.04em}
+header span:first-child,.v{color:var(--sea)}
+.s{color:var(--blue)}
+h1,h2,h3,p{margin:0}
+h1{font:700 clamp(31px,4.35vw,52px)/1.07 Georgia,serif;letter-spacing:-.03em;margin:28px 0 15px}
+h2{font:700 25px/1.2 Georgia,serif}
+p{max-width:830px}
+a{color:var(--sea);text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+nav{justify-content:flex-start;column-gap:21px;row-gap:7px;margin:18px 0 28px;font-size:14px;font-weight:600}
+section{padding:24px 0;border-top:1px solid var(--rule)}
+button{border:1px solid var(--rule);background:var(--paper);color:var(--ink);font:inherit;padding:7px 12px;border-radius:4px;font-size:14px;min-height:39px}
+button[aria-pressed=true]{color:var(--paper);background:var(--ink);border-color:var(--ink);font-weight:600}
+.group{gap:5px;justify-content:flex-start}
+.options{margin-bottom:20px}
+.scores{display:grid;grid-template-columns:1fr 1.25fr .8fr;gap:15px;margin:5px 0 18px;font-size:15px}
+.scores>div{border-left:2px solid currentColor;padding-left:13px;display:grid;grid-template-rows:1fr auto auto}
+.scores strong{font:600 clamp(28px,3vw,39px)/1.32 "Segoe UI",sans-serif}
+.small,footer,small{font-size:14px;color:var(--sub)}
+table{font:15px/1.35 "Segoe UI",sans-serif;width:100%;border-collapse:collapse}
+th,td{text-align:right;border-bottom:1px solid var(--rule);padding:9px 10px}
+th:first-child,td:first-child{text-align:left}
+th{font-size:13px;font-weight:600;background:var(--wash)}
+td:last-child{font-weight:600}
+#comment{margin:14px 0 0}
+#budget{width:100%;accent-color:var(--sea);display:block;height:26px;margin:8px 0 0}
+#chart{width:100%;height:240px;display:block}
+#chart text{fill:var(--sub);font:13px "Segoe UI",sans-serif}
+#chart .base{stroke:var(--blue);stroke-dasharray:6 4}
+#chart .film{stroke:var(--sea)}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;margin:0 0 4px}
+.legend span{display:inline-flex;align-items:baseline;gap:8px}
+.legend span:before{content:"";width:20px;border-top:3px solid currentColor;transform:translateY(-3px)}
+.legend span:first-child:before{border-top-style:dashed}
+#instant{font-weight:600}
+.bar{margin:8px 0 14px}
+.example{display:grid;grid-template-columns:1.55fr 1fr 1fr auto;gap:12px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--rule);font-size:15px}
+.example span:nth-child(2){font-size:14px;color:var(--sub)}
+#samples{margin-top:12px}
+footer{padding-top:10px}
+@media(max-width:700px){body{padding:17px 15px 32px}h2{font-size:22px}header{font-size:11px;gap:4px}h1{margin-top:21px}section{padding:18px 0}.scores{grid-template-columns:1fr 1fr;gap:12px;font-size:14px}.scores>div:last-child{grid-column:span 2;display:flex;align-items:center;flex-wrap:wrap;column-gap:12px}.scores>div{padding-left:9px}.gone{display:none}td,th{padding:8px 3px}td{font-size:13px}th{font-size:12px}.group{gap:4px}button{padding:6px 9px;min-height:44px;font-size:13px}nav{column-gap:13px;margin-bottom:19px}.legend{gap:5px;flex-direction:column}.example{grid-template-columns:1fr auto;gap:3px 8px;font-size:14px}.example span:nth-child(2){grid-column:1;grid-row:2}.example a{grid-column:2;grid-row:1/3;align-self:center;display:inline-flex;align-items:center;min-height:44px}.example span:nth-child(3){grid-column:1;grid-row:3;color:var(--sub);font-size:13px}.small,small{font-size:13px}}
+@media(max-width:375px){body{padding-inline:10px}button{font-size:12px;padding:5px 7px}.scores strong{font-size:25px}th{font-size:11px}}
+#transfer h3{margin:22px 0 6px;font-size:18px}
+#transfer table+p{margin-top:11px}
+#cells{display:grid;grid-template-columns:repeat(20,1fr);gap:4px;margin:17px 0 10px}
+#cells button{min-width:0;font:600 14px "Segoe UI",sans-serif;min-height:34px;padding:3px 1px;background:var(--wash);border:none;color:var(--sub)}
+#cells .pos{color:var(--sea);background:color-mix(in srgb,var(--sea) 15%,var(--paper))}
+#cells .neg{color:var(--blue);background:color-mix(in srgb,var(--blue) 15%,var(--paper))}
+#cells button[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--ink);text-decoration:underline;text-underline-offset:3px}
+#cells button:hover{outline:1px solid currentColor}
+#picked{display:grid;grid-template-columns:1fr 1.4fr;align-items:center;gap:12px;padding:15px 17px;margin:14px 0 19px;background:var(--wash);font-size:15px}
+#pickout{display:grid;grid-template-columns:1fr repeat(3,auto);gap:3px 18px;font-size:14px}
+#pickout span{text-align:center}
+#cellKey{gap:4px 11px}
+@media(max-width:940px){#cells{grid-template-columns:repeat(10,1fr)}}
+@media(max-width:720px){#picked{grid-template-columns:1fr;padding:12px}#pickout{gap:2px 6px}#transfer table{font-variant-numeric:tabular-nums}}
+@media(max-width:530px){#cells{gap:3px}#cells button{font-size:12px}#transfer th{font-size:11px}#transfer td{font-size:12px}}
+@media(pointer:coarse){#cells button{min-height:44px}}
+@media(pointer:coarse) and (max-width:510px){#cells{grid-template-columns:repeat(5,1fr)}}
+</style></head>
+<body>
+<header><span>GIGAEVO &nbsp; / &nbsp; MANISKILL 3</span><span>23–24 декабря 2026</span></header>
+<h1>Что изменило одно видео Kling</h1>
+<p id="headline">На кубике преимущество программ со стартовым видео составило <strong>11,67 п. п.</strong> и на исходных 20 сценах, и на 100 новых. Две пары программ выиграли на новой выборке, одна уступила. На штифте обе ветви получили ноль.</p>
+<nav id="links" aria-label="Материалы исследования"></nav>
+<section>
+<div class="options"><h2>Исходная оценка на 20 сценах каждой задачи</h2>
+<div class="group" id="tasks" role="group" aria-label="Задача"><button>Обе задачи</button><button>Кубик</button><button>Штифт</button></div></div>
+<div class="scores" aria-live="polite">
+<div class="s">Стандартный GigaEvo<strong id="ra"></strong><small id="na"></small></div>
+<div class="v">GigaEvo со стартовым видео Kling<strong id="rk"></strong><small id="nk"></small></div>
+<div>Разность<strong id="gain"></strong><small>процентных пунктов</small></div></div>
+<table aria-label="Результаты по парам"><thead><tr><th>Задача</th><th>Семя</th><th>Стандарт</th><th>С видео</th><th class="gone">Обе</th><th class="gone">Только стандарт</th><th class="gone">Только с видео</th><th class="gone">Ни одна</th><th>Δ, п. п.</th></tr></thead><tbody id="results"></tbody></table>
+<p id="comment" class="small"></p>
+</section>
+<section id="transfer">
+<div class="options"><h2>Кубик на 100 новых сценах</h2><span class="small">Те же шесть программ · 600 исполнений</span></div>
+<p id="interpret" style="margin-bottom:18px"></p>
+<div class="scores">
+<div class="s">Стандартный GigaEvo<strong id="ts"></strong><small id="tns"></small></div>
+<div class="v">GigaEvo со стартовым видео Kling<strong id="tv"></strong><small id="tnv"></small></div>
+<div>Разность<strong id="tdiff"></strong><small>процентных пунктов</small></div></div>
+<table aria-label="Успехи на 100 новых сценах и исходная разность"><thead><tr><th>Семя</th><th>Стандарт</th><th>С видео</th><th class="gone">Только стандарт</th><th class="gone">Только с видео</th><th>Δ на 100,<br>п. п.</th><th>Δ на 20,<br>п. п.</th></tr></thead><tbody id="seeds100"></tbody></table>
+<p id="uncertainty" class="small"></p>
+<h3>Где меняется результат</h3>
+<p>Каждая ячейка показывает, на сколько больше или меньше программ с видео справились с одной сценой. Сцены идут от ближайшего кубика к самому дальнему, слева направо по строкам.</p>
+<div id="cells" role="group" aria-label="Разность числа справившихся программ по сценам"></div>
+<div class="row small" id="cellKey"><span class="s" id="favorStd"></span><span id="equal100"></span><span class="v" id="favorVideo"></span></div>
+<div id="picked" aria-live="polite">
+<div><strong id="pickscene"></strong><p id="pickmeta" class="small"></p></div>
+<div id="pickout" aria-label="Успешные семена поиска"></div>
+</div>
+<p id="caution" style="margin-bottom:10px"></p>
+<p id="showpairs" style="margin-bottom:15px"></p>
+<table aria-label="Задача с кубиком, дополнительные критерии успеха"><thead><tr><th>Показатель</th><th>Стандарт</th><th>С видео</th><th>Δ, п. п.</th></tr></thead><tbody id="extra100"></tbody></table>
+<p class="small">В последних двух строках делитель остаётся равным 300. Учитываем контакт крюка с кубиком, пока робот держал инструмент. Последняя строка дополнительно исключает любое прямое касание кубика роботом.</p>
+</section>
+<section>
+<div class="options"><h2>Лучший результат на разработке</h2><div class="group" id="units" role="group" aria-label="По горизонтали"><button>Симуляции</button><button>Мутации</button></div></div>
+<div class="legend"><span class="s">Стандартный GigaEvo <b id="ba"></b></span><span class="v">GigaEvo со стартовым видео Kling <b id="bk"></b></span></div>
+<svg id="chart" role="img" aria-label="Средняя лучшая доля успехов на сценах разработки"></svg>
+<div class="bar"><div class="row"><label for="budget" id="budgetLabel"></label><output id="instant" for="budget" aria-live="polite"></output></div><input id="budget" type="range" min="0" max="6" step="1"></div>
+<p class="small" id="meaning"></p>
+</section>
+<section>
+<h2>Записи из симулятора</h2>
+<p class="small" style="margin-top:8px">В каждой паре выбранные программы выполняют задание на одной сцене. Записи можно ставить на паузу и смотреть по шагам управления. Генератор использовался только перед первой мутацией.</p>
+<div id="samples"></div>
+</section>
+<footer>Успех определяет ManiSkill. В исходной оценке каждая пара использует одни и те же 20 конфигураций своей задачи. На 100 новых сценах проверяли только готовые программы для кубика. Звёздочкой помечен поиск с перерывом по квоте. Программа для финала создана до перерыва.</footer>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+"use strict";
+const by=id=>document.getElementById(id);
+const study=JSON.parse(by("data").textContent);
+const number=(n,d=2)=>n.toLocaleString("ru-RU",{minimumFractionDigits:d,maximumFractionDigits:d});
+const sign=(n,d=2)=>(n>.000001?"+":"")+number(Math.abs(n)<.000001?0:n,d);
+const pct=x=>number(100*x,2)+"%";
+const slider=by("budget"),svg=by("chart");
+let chosen=0,mode=0;
+function link(where,label,url){
+ const a=document.createElement("a");a.textContent=label;a.href=url;where.append(a);
+}
+Object.entries(study.links).forEach(([name,file])=>link(by("links"),name,file));
+function toggle(id,selected){
+ Array.from(by(id).children).forEach((el,i)=>el.setAttribute("aria-pressed",i===selected?"true":"false"));
+}
+function transfer(){
+ const t=study.transfer,d=t.result,main=d.primary,lo=main.ci95.lower_pp,hi=main.ci95.upper_pp;
+ const seeds=Object.keys(d.by_search);
+ const txt=(id,text)=>by(id).textContent=text;
+ const put=(element,type,value,css="")=>{
+   const cell=document.createElement(type);cell.textContent=value;cell.className=css;element.append(cell);return cell;
+ };
+ const row=(id,values)=>{
+   const tr=document.createElement("tr");by(id).append(tr);
+   values.forEach((v,i)=>put(tr,"td",v,i===1?"s":i===2?"v":id==="seeds100"&&(i===3||i===4)?"gone":""));
+ };
+ txt("ts",number(main.standard_pct)+"%");txt("tv",number(main.video_pct)+"%");
+ txt("tns",main.standard+" из 300 эпизодов");txt("tnv",main.video+" из 300 эпизодов");
+ txt("tdiff",sign(main.diff_pp));
+ txt("interpret","Программы выполняли задачу без доработки и новых демонстраций. В "+main.both+" из 300 сравнений справились обе программы. Только стандартная программа решила задачу в "+main.standard_only+" случаях, только программа с видео в "+main.video_only+". В остальных "+main.neither+" случаях обе потерпели неудачу.");
+ for(const k of seeds){
+   const q=d.by_search[k];
+   row("seeds100",[k+(k==="7901"?"*":""),q.standard+" / 100",q.video+" / 100",q.standard_only,q.video_only,sign(q.diff_pp,0),sign(t.reference[k].diff_pp,0)]);
+ }
+ txt("uncertainty","95%-й интервал для разности составляет от "+sign(lo)+" до "+sign(hi)+" п. п. Он учитывает разброс по сценам для этих шести программ. Независимых пар поисков на кубике по-прежнему три.");
+ const show=(s,i)=>{
+   toggle("cells",i);txt("pickscene","Сцена "+s.scene);
+   txt("pickmeta",s.distance_rank+"-я по удалённости · "+number(s.initial_distance_m*100,2)+" см от основания");
+   const e=by("pickout");e.replaceChildren();
+   put(e,"b","Семя поиска");
+   seeds.forEach(k=>put(e,"span",k));
+   for(const [name,title,cls] of [["standard","Стандарт","s"],["video","С видео","v"]]){
+      put(e,"b",title,cls);
+      seeds.forEach(k=>put(e,"span",s[name+"_"+k]?"Успех":"Нет",s[name+"_"+k]?cls:"small"));
+   }
+ };
+ const counts=main.scene_counts;
+ txt("favorStd","−  Больше у стандарта · "+counts.standard_more);
+ txt("equal100","0  Поровну · "+counts.equal);
+ txt("favorVideo","+  Больше с видео · "+counts.video_more);
+ t.scenes.forEach((s,i)=>{
+   const b=put(by("cells"),"button",sign(s.delta,0),s.delta===0?"":s.delta>0?"pos":"neg");
+   b.setAttribute("aria-label","Сцена "+s.scene+", "+number(s.initial_distance_m*100,2)+" см. Стандарт "+s.standard+" из 3, с видео "+s.video+" из 3");
+   b.onclick=()=>show(s,i);
+ });
+ show(t.scenes[0],0);
+ txt("caution","К концу эпизода кубик оказался ниже поверхности стола "+d.exploratory.z_below_zero.video+" раз в ветви с видео и ни разу у стандартного GigaEvo. Восемь таких неудач пришлись на семя 3107.");
+ link(by("showpairs"),"Сравнить исполнения и разобрать падение кубика и прямое касание",study.links["Новые парные записи"]);
+ for(const [label,x] of [["Решены хотя бы одной программой",d.coverage_at_least[1]],["Решены хотя бы двумя программами",d.coverage_at_least[2]],["Решены всеми тремя",d.coverage_at_least[3]],["Ближние 50 сцен",d.distance.near],["Дальние 50 сцен",d.distance.far],["От 83,7575 см",d.distance.fixed_far],["Успех с удерживаемым крюком",d.diagnostics.win_tool],["При этом без прямого касания",d.diagnostics.win_clean]]){
+   if(x)row("extra100",[label,x.standard+" / "+x.n,x.video+" / "+x.n,sign(x.diff_pp)]);
+ }
+}
+transfer();
+function paint(){
+ const d=study.items[chosen];
+ toggle("tasks",chosen);
+ for(const [j,l] of ["a","k"].entries()){
+  by("r"+l).textContent=pct(d.rate[j]);
+  by("n"+l).textContent=d.scores[j]+" из "+d.episodes+" эпизодов";
+ }
+ by("gain").textContent=sign(100*(d.rate[1]-d.rate[0]));
+ by("results").replaceChildren();
+ for(const x of d.pairs){
+   const tr=document.createElement("tr");
+   [x.task,x.seed+(x.affected?"*":""),x.std+" / 20",x.vid+" / 20",x.both,x.only_std,x.only_vid,x.neither,sign(x.gain,0)].forEach((v,i)=>{
+    const td=document.createElement("td");td.textContent=v;
+    if(i>3&&i<8)td.className="gone";
+    if(i===2)td.className="s";if(i===3||i===8&&x.gain>0)td.className="v";
+    tr.append(td);
+   });
+   by("results").append(tr);
+ }
+ by("comment").textContent=chosen===0?"Обе задачи имеют вес 50%. Без пары с перерывом результат меняется до "+sign(study.sensitivity)+" п. п. Это проверка чувствительности. Основной расчёт включает все шесть пар.":chosen===1?"Обе ветви решили хотя бы раз по 13 разных конфигураций из 20. С видео число успехов выше на восьми сценах, ниже на двух и совпадает на десяти.":"В 13 из 120 эпизодов центр торца ненадолго входил в канал. Наибольшая глубина 4,33 мм при необходимых в этой сцене 105,09 мм.";
+ const names={direct:"Прямое касание кубика",fall:"Падение кубика со стола",depth_standard:"Максимальная глубина у стандартного GigaEvo",depth_video:"Максимальная глубина после видео"};
+ by("samples").replaceChildren();
+ for(const x of d.examples){
+   const label=x.std?(x.vid?"Оба справились":"Успех только стандартного GigaEvo"):(x.vid?"Успех только после видео":"Оба не справились");
+   const line=document.createElement("div");line.className="example";
+   for(const t of [names[x.kind]||label,x.task+" · "+x.scene,"Семя "+x.seed]){
+     const span=document.createElement("span");span.textContent=t;line.append(span);
+   }
+   link(line,"Смотреть",study.links["Видео симулятора"]+"#"+x.idx);
+   line.lastChild.setAttribute("aria-label","Смотреть сцену "+x.scene+", семя "+x.seed);
+   by("samples").append(line);
+ }
+ update();
+}
+function mark(name,props,txt){
+ const item=document.createElementNS("http://www.w3.org/2000/svg",name);
+ Object.entries(props).forEach(([k,v])=>item.setAttribute(k,v));if(txt!==undefined)item.textContent=txt;
+ svg.append(item);
+}
+function update(){
+ const d=study.items[chosen],series=mode?d.curves:d.source;
+ const i=slider.valueAsNumber,max=Number(slider.max);
+ toggle("units",mode);
+ by("ba").textContent=pct(series.A[i]);by("bk").textContent=pct(series.K[i]);
+ by("instant").textContent=sign(100*(series.K[i]-series.A[i]))+" п. п.";
+ by("budgetLabel").textContent=(mode?"Мутация ":"Симуляции на поиск ")+i+" из "+max;
+ by("meaning").textContent=mode?"Шаг 0 обозначает стартовый шаблон. На каждом шаге показана средняя лучшая доля успехов среди уже оценённых программ, в том числе не вошедших в архив.":"По горизонтали отложено число физических эпизодов разработки, включая пробы и перепроверки. Предел равен минимальному бюджету среди всех 12 поисков. Качество меняется, когда закончена очередная оценка.";
+ const w=svg.clientWidth,h=svg.clientHeight;
+ const L=45,R=w-16,T=18,B=h-31;
+ const x=k=>L+(R-L)*k/max,y=v=>B-(B-T)*v;
+ svg.replaceChildren();
+ for(const n of [0,.25,.5,.75,1]){
+   mark("line",{x1:L,x2:R,y1:y(n),y2:y(n),stroke:"var(--rule)"});
+   mark("text",{x:L-9,y:y(n)+4,"text-anchor":"end"},Math.round(n*100)+"%");
+ }
+ const num=mode?6:w<520?4:8;
+ for(let j=0;j<=num;j++){
+   const k=Math.round(max*j/num);mark("text",{x:x(k),y:B+22,"text-anchor":"middle"},k);
+ }
+ for(const v of ["K","A"]){
+   let path="M"+x(0)+" "+y(series[v][0]);
+   for(let j=1;j<=max;j++)path+="H"+x(j)+"V"+y(series[v][j]);
+   mark("path",{d:path,fill:"none",class:v==="A"?"base":"film","stroke-width":v==="A"?2.45:3.3});
+ }
+ mark("line",{x1:x(i),x2:x(i),y1:T,y2:B,stroke:"var(--sub)","stroke-dasharray":"2 3"});
+ mark("circle",{cx:x(i),cy:y(series.A[i]),r:5.5,fill:"var(--paper)",stroke:"var(--blue)","stroke-width":2.4});
+ mark("circle",{cx:x(i),cy:y(series.K[i]),r:3.8,fill:"var(--sea)"});
+ svg.setAttribute("aria-label",by("budgetLabel").textContent+". Стандартный GigaEvo "+by("ba").textContent+". GigaEvo со стартовым видео Kling "+by("bk").textContent);
+}
+function switchMode(j){
+ mode=j;slider.max=mode?6:study.items[chosen].horizon;slider.value=slider.max;update();
+}
+Array.from(by("tasks").children).forEach((e,i)=>e.onclick=()=>{chosen=i;paint()});
+Array.from(by("units").children).forEach((e,i)=>e.onclick=()=>switchMode(i));
+slider.oninput=update;
+window.addEventListener("resize",update);
+slider.max=study.items[0].horizon;slider.value=slider.max;paint();
+</script></body></html>

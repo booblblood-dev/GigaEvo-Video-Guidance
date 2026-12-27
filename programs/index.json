@@ -1,0 +1,86 @@
+{
+  "peg01A": {
+    "seed": 3107,
+    "sha256": "e7d6837eb9511a5cc298d7a4c05f4a3506d4600eb744f97993b02eb40cacb136",
+    "simulator_config_sha256": "13c74bd4fefb328840c801d360c5d31da9e51c1d36c93d07432fa4f943d19130",
+    "step": 6,
+    "task": "peg_insertion_side"
+  },
+  "peg01K": {
+    "seed": 3107,
+    "sha256": "bcbfbbd0a3e0579cb3eae24d876ae538709da7b9e73179965961747e906691f7",
+    "simulator_config_sha256": "13c74bd4fefb328840c801d360c5d31da9e51c1d36c93d07432fa4f943d19130",
+    "step": 6,
+    "task": "peg_insertion_side"
+  },
+  "peg02A": {
+    "seed": 5197,
+    "sha256": "a804b51c72b4ed139dec93db23f5009990e6cab3094aa3754992908085c283f5",
+    "simulator_config_sha256": "13c74bd4fefb328840c801d360c5d31da9e51c1d36c93d07432fa4f943d19130",
+    "step": 6,
+    "task": "peg_insertion_side"
+  },
+  "peg02K": {
+    "seed": 5197,
+    "sha256": "a22883a58a2c1072870a8484be50b7d92f81d7203316551baae54b4076b8b72f",
+    "simulator_config_sha256": "13c74bd4fefb328840c801d360c5d31da9e51c1d36c93d07432fa4f943d19130",
+    "step": 6,
+    "task": "peg_insertion_side"
+  },
+  "peg03A": {
+    "seed": 7901,
+    "sha256": "91cfcdbdae0ed62cc7d0be26bb98aa423ac13fd4e3a666b562635e37b08e8f79",
+    "simulator_config_sha256": "13c74bd4fefb328840c801d360c5d31da9e51c1d36c93d07432fa4f943d19130",
+    "step": 5,
+    "task": "peg_insertion_side"
+  },
+  "peg03K": {
+    "seed": 7901,
+    "sha256": "d4c4dd59c3e2e07928b8a31149900292c8ea51d073cfb7b923c260d9e3977bb8",
+    "simulator_config_sha256": "13c74bd4fefb328840c801d360c5d31da9e51c1d36c93d07432fa4f943d19130",
+    "step": 4,
+    "task": "peg_insertion_side"
+  },
+  "tool01A": {
+    "seed": 3107,
+    "sha256": "028a1a9ea2128f825678adb898242d6cc9b3893bfb43fba16eea5f2bf0d54cfb",
+    "simulator_config_sha256": "54b656f44feaafccd799f13616eaa07e3b041b9294b901ba03619259991c6229",
+    "step": 3,
+    "task": "pull_cube_tool"
+  },
+  "tool01K": {
+    "seed": 3107,
+    "sha256": "587ff7732fecc7ec95f3a420d3c6583bbad02a78931edb3293b1ac20e759af4c",
+    "simulator_config_sha256": "54b656f44feaafccd799f13616eaa07e3b041b9294b901ba03619259991c6229",
+    "step": 5,
+    "task": "pull_cube_tool"
+  },
+  "tool02A": {
+    "seed": 5197,
+    "sha256": "97ecf672acdc4c0592439b50a18ce664909abb54403fa4a651e0f5aab63fad2e",
+    "simulator_config_sha256": "54b656f44feaafccd799f13616eaa07e3b041b9294b901ba03619259991c6229",
+    "step": 5,
+    "task": "pull_cube_tool"
+  },
+  "tool02K": {
+    "seed": 5197,
+    "sha256": "9b77a6dd9374743d75e55bff7cde1783ac6e47dc8b0231180fd8dbeace9701d7",
+    "simulator_config_sha256": "54b656f44feaafccd799f13616eaa07e3b041b9294b901ba03619259991c6229",
+    "step": 3,
+    "task": "pull_cube_tool"
+  },
+  "tool03A": {
+    "seed": 7901,
+    "sha256": "d1768e4769dc584960a08cce161a5a9910d2d8483e035045972faa57ba8a42b5",
+    "simulator_config_sha256": "54b656f44feaafccd799f13616eaa07e3b041b9294b901ba03619259991c6229",
+    "step": 5,
+    "task": "pull_cube_tool"
+  },
+  "tool03K": {
+    "seed": 7901,
+    "sha256": "7921df25750bbfc38f37f9bc6eb2f8312581bc28e0f12e57b404009651c35063",
+    "simulator_config_sha256": "54b656f44feaafccd799f13616eaa07e3b041b9294b901ba03619259991c6229",
+    "step": 4,
+    "task": "pull_cube_tool"
+  }
+}

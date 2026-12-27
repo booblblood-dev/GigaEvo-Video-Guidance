@@ -1,0 +1,60 @@
+{
+  "archive": "a5f208508a26cdfdf71319bf5bb6aeb6d85c70d8a9be0b1f362c45cf7a0c4d38",
+  "audit": {
+    "children": 1,
+    "cost_usd": 0.33,
+    "exposures": {
+      "paired": 1
+    },
+    "files_checked": 524,
+    "generated": 1,
+    "id": "pilotK",
+    "images_attached": 7,
+    "mounts": 2,
+    "mutations": 1,
+    "passed": true,
+    "physical_episode_attempts": 14,
+    "pilot": true,
+    "rate_limit_retries": 0,
+    "real_images_opened": 12,
+    "request_id": "01a2a3c7-6c0a-7db3-a6f6-809f46fa9e2a",
+    "sessions": 1,
+    "synthetic_tiles": 24,
+    "visible_files_inspected": 27
+  },
+  "checked_sources": "eceae3ac31c4c4c93a23c48bb94287d181b406cd91944fd5551f06b14a220ba2",
+  "delivery": {
+    "calls": 1,
+    "clips": 1,
+    "cost_usd": 0.33,
+    "delivery_checked": true,
+    "interruptions": 0,
+    "native_images": 7,
+    "paired_steps": [
+      1
+    ],
+    "real_files_available": 12,
+    "request_id": "01a2a3c7-6c0a-7db3-a6f6-809f46fa9e2a",
+    "steps": 1,
+    "strategy_saved": true,
+    "writer_calls": 1
+  },
+  "executed_sources": "eceae3ac31c4c4c93a23c48bb94287d181b406cd91944fd5551f06b14a220ba2",
+  "id": "pilotK",
+  "initial_frame": "ae392bea8bb9989d05ea1a4e3ad1da0e9953d3663c64c75783a17911c533a716",
+  "media": "5d0e2aa4efd8836f1758659d43cff4697aabfdd016c92c6a18673e60209efbdd",
+  "mount_checks": 2,
+  "normalized": {
+    "hook_without_arm": {
+      "height": 544,
+      "seed": 443,
+      "task": "peg_insertion_side",
+      "width": 960
+    },
+    "pool": "92608527d9aa5989cd4d8f31e1a1be97b0929495de60d44d410e66823c010364",
+    "profile": "f6e875cca397ead6469b323d007f41beaf889fb4654bd7125fd2a0152b3b9cc9",
+    "seed": "d14fa609767ba96a8cd65e99c3d9725ae3e8c54e9e0dc00d2390fec744019748",
+    "task": "2fa8696c513569e74116bd0a1ecab2bb7055a0708564412c440a52e69b968a51",
+    "tree_sha256": "62c55643cb0724430521a640fd34c84ded5ea09de9553d49138fea63f15684f0"
+  }
+}

@@ -1,0 +1,22 @@
+\newpage
+\section{Failure Analysis}
+\label{sec:failures}
+
+\textbf{Contact without a successful pull.}
+On the new \tool{} scenes, the programs found with the module touched the cube with the grasped tool in 235 episodes. In 80 of these, the cube remained out of reach. The program from seed 3107 accounted for 60 of those failures and eight of the nine falls. We observed no falls under standard search (\appref{app:outcomes}).
+
+\begin{figure}[!ht]
+\centering
+\tikzpart{two-pulls}
+\caption{\textbf{Two pulls from the same initial scene.}
+At frame 39 of scene 255906055, the cube is beyond the table edge (left) and inside the hook (right). Both programs were found with the module.}
+\label{fig:pulls}
+\end{figure}
+
+In \figref{fig:pulls}, the cube started 0.834\,m from the robot base. After contact, the program from seed 3107 sent the cube off the table. The program from seed 5197 pulled it to 0.591\,m and satisfied the stricter tool-use criterion.
+
+\textbf{Entry without insertion.}
+The peg entered the channel in 13 of 120 held-out episodes across the two conditions. Even the deepest entry reached only 4.33\,mm of the required 105.09\,mm. A video may suggest how to approach the opening, but the controller still has to maintain alignment within a 3\,mm clearance as the peg advances.
+
+\textbf{Errors in generated demonstrations.}
+MiniMax H3 reproduced a failed pull when editing an execution. In a separate case, generation from one image changed the viewpoint. The agent received each clip on five consecutive edits (\appref{app:local}). The logs do not establish whether either error influenced the code.

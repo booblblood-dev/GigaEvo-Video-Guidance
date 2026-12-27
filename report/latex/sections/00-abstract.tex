@@ -1,0 +1,14 @@
+\begin{abstract}
+Evolutionary search uses feedback from previous executions to improve robot control programs.
+At the start of a search, however, a simple initial program may reveal little about the physical interactions needed to solve the task.
+We investigate whether generative video models can guide the search through their learned representations of the physical world.
+We extend GigaEvo-Robotics with a module that automatically generates a single demonstration before the first mutation.
+Given an image of the initial scene and a task description, a language model writes a prompt for the video generator.
+The coding agent studies the resulting video and formulates an initial strategy.
+The search then proceeds without further video generation.
+We evaluate this approach on two tasks from the ManiSkill3 benchmark.
+On \tool{}, held-out success rises from 35.00\% with standard search to 46.67\% with the Kling 4.5 module.
+When we reevaluate the same programs on 100 new configurations, the advantage remains at 11.67 percentage points.
+We observe no improvement on \peg{}.
+We also evaluate four ways of integrating MiniMax H3, a locally deployed video model, and examine the limitations imposed by video quality and computational cost.
+\end{abstract}

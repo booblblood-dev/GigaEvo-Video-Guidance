@@ -1,0 +1,40 @@
+\section{Introduction}
+\label{sec:intro}
+
+Combining evolutionary algorithms with large language models can automate the search for programs that solve challenging optimization problems \citep{gigaevo}.
+GigaEvo-Robotics applies this approach to robot control \citep{gigaevorobotics}.
+A coding agent analyzes program executions and proposes changes to the code.
+The system evaluates each revised program on the same task configurations as its parent.
+These paired evaluations guide the rest of the search.
+
+The effectiveness of this approach depends on what the agent can learn from previous attempts.
+At the outset, those attempts may offer little guidance.
+In our experiments, the initial program moves the robot arm toward an object and stops with the gripper open.
+The recording shows the scene geometry and the positions of the objects but reveals little about how the robot must interact with them to complete the task.
+
+A human demonstration can supply the missing example.
+In RAPID, an agent constructs a program from a single demonstration and a task description \citep{rapid}.
+In ENCORE, the agent examines keyframes, gripper events, and trajectories from several recorded demonstrations \citep{encore}.
+When no such recording is available, can we generate a useful example from the first frame of a simulated episode?
+
+Generative video models can synthesize sequences of object interactions from an initial image and a natural language description.
+Gen2Act uses a generated video of a human performing the task to guide a robot policy \citep{gen2act}.
+We hypothesize that the physical regularities learned by video models can also guide the evolutionary search for robot control programs.
+
+At the start of a search, we already have a task description, access to a language model, and a simulator that can render the initial scene.
+We use the language model to analyze the image and write a prompt for the video generator.
+The resulting demonstration may suggest which actions to take and in what order, how to grasp an object, and how the objects might interact.
+
+We invoke the video generator only once, immediately before the first mutation.
+This is when the agent has the least experience with the task and a demonstration may be most valuable.
+A single call keeps the cost of video generation independent of the duration of the search.
+
+We evaluate our approach on two tasks from the ManiSkill3 benchmark \citep{maniskill3}.
+\tool{} tests tool use, and \peg{} requires precise alignment of a peg with a hole.
+
+Our contributions are threefold.
+\begin{enumerate}
+\item We introduce a fully automated method for generating a demonstration to guide the first mutation in the evolutionary search for a robot control program.
+\item We measure how a single generated demonstration affects search efficiency, the success rate of the resulting programs, and their ability to generalize to new task configurations.
+\item We investigate whether the approach transfers to a locally deployed video model, compare alternative ways of incorporating demonstrations into the search, and analyze their limitations.
+\end{enumerate}

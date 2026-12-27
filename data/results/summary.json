@@ -1,0 +1,6582 @@
+{
+  "source_sha256": "24638bef6101793948895fef45a5f4708d317d1af9b80e2284fd6d3538dbb7f4",
+  "raw": [
+    {
+      "id": "peg01A",
+      "task": "peg_insertion_side",
+      "seed": 3107,
+      "arm": "A",
+      "ordinal": 1,
+      "first_child_dev": 0.0,
+      "heldout_wins": 0,
+      "complete_usage": true,
+      "heldout": 0.0,
+      "validation": 0.0,
+      "selected_dev": 0.0,
+      "best_dev": 0.0,
+      "mean_best": 0.0,
+      "first_best": 0.0,
+      "first_child_valid": 1,
+      "first_observed": 0,
+      "max_dev_subgoal": 0.575,
+      "heldout_subgoal": 0.475,
+      "accepted": 5,
+      "children": 6,
+      "no_child": 0,
+      "improvements": 0,
+      "regressions": 0,
+      "final_elites": 3,
+      "trial_calls": 22,
+      "paid_evaluations": 129,
+      "all_attempts": 169,
+      "tokens": 7693378,
+      "coding_tokens": 7693378,
+      "input_uncached": 410147,
+      "cache_read": 7258988,
+      "output": 24243,
+      "writer_tokens": 0,
+      "writer_elapsed_s": 0,
+      "strategy_s": 0,
+      "fal_s": 0,
+      "fal_cost_usd": 0,
+      "search_wall_s": 1864.538184,
+      "all_wall_s": 2021.075357,
+      "sol_incl_trial_s": 1240.9895,
+      "trial_s": 473.72,
+      "official_s": 359.2902,
+      "overhead_s": 263.9399
+    },
+    {
+      "id": "peg01K",
+      "task": "peg_insertion_side",
+      "seed": 3107,
+      "arm": "K",
+      "ordinal": 2,
+      "first_child_dev": 0.0,
+      "heldout_wins": 0,
+      "complete_usage": true,
+      "heldout": 0.0,
+      "validation": 0.0,
+      "selected_dev": 0.0,
+      "best_dev": 0.0,
+      "mean_best": 0.0,
+      "first_best": 0.0,
+      "first_child_valid": 1,
+      "first_observed": 0,
+      "max_dev_subgoal": 0.35,
+      "heldout_subgoal": 0.375,
+      "accepted": 3,
+      "children": 6,
+      "no_child": 0,
+      "improvements": 0,
+      "regressions": 0,
+      "final_elites": 3,
+      "trial_calls": 24,
+      "paid_evaluations": 124,
+      "all_attempts": 164,
+      "tokens": 7726615,
+      "coding_tokens": 7714879,
+      "input_uncached": 410263,
+      "cache_read": 7290517,
+      "output": 25835,
+      "writer_tokens": 11736,
+      "writer_elapsed_s": 16.29455045800023,
+      "strategy_s": 19.379549448000034,
+      "fal_s": 159.7764,
+      "fal_cost_usd": 0.33,
+      "search_wall_s": 2004.878628,
+      "all_wall_s": 2151.284856,
+      "sol_incl_trial_s": 1255.7971,
+      "trial_s": 465.8413,
+      "official_s": 305.9044,
+      "overhead_s": 283.5962
+    },
+    {
+      "id": "tool01K",
+      "task": "pull_cube_tool",
+      "seed": 3107,
+      "arm": "K",
+      "ordinal": 3,
+      "first_child_dev": 0.0,
+      "heldout_wins": 3,
+      "complete_usage": true,
+      "heldout": 0.15,
+      "validation": 0.3,
+      "selected_dev": 0.3,
+      "best_dev": 0.3,
+      "mean_best": 0.09999999999999999,
+      "first_best": 0.0,
+      "first_child_valid": 1,
+      "first_observed": 1,
+      "max_dev_subgoal": 0.5666800000000001,
+      "heldout_subgoal": 0.399985,
+      "accepted": 3,
+      "children": 6,
+      "no_child": 0,
+      "improvements": 1,
+      "regressions": 1,
+      "final_elites": 3,
+      "trial_calls": 24,
+      "paid_evaluations": 134,
+      "all_attempts": 174,
+      "tokens": 7183785,
+      "coding_tokens": 7172058,
+      "input_uncached": 387220,
+      "cache_read": 6773415,
+      "output": 23150,
+      "writer_tokens": 11727,
+      "writer_elapsed_s": 19.4502870489996,
+      "strategy_s": 14.672607530000278,
+      "fal_s": 163.9967,
+      "fal_cost_usd": 0.33,
+      "search_wall_s": 1786.513359,
+      "all_wall_s": 1898.171546,
+      "sol_incl_trial_s": 1115.8703,
+      "trial_s": 330.6148,
+      "official_s": 217.3082,
+      "overhead_s": 289.1838
+    },
+    {
+      "id": "tool01A",
+      "task": "pull_cube_tool",
+      "seed": 3107,
+      "arm": "A",
+      "ordinal": 4,
+      "first_child_dev": 0.0,
+      "heldout_wins": 1,
+      "complete_usage": true,
+      "heldout": 0.05,
+      "validation": 0.2,
+      "selected_dev": 0.4,
+      "best_dev": 0.5,
+      "mean_best": 0.3,
+      "first_best": 0.0,
+      "first_child_valid": 1,
+      "first_observed": 1,
+      "max_dev_subgoal": 0.7666799999999999,
+      "heldout_subgoal": 0.36667,
+      "accepted": 2,
+      "children": 6,
+      "no_child": 0,
+      "improvements": 3,
+      "regressions": 1,
+      "final_elites": 3,
+      "trial_calls": 24,
+      "paid_evaluations": 124,
+      "all_attempts": 164,
+      "tokens": 6724488,
+      "coding_tokens": 6724488,
+      "input_uncached": 384274,
+      "cache_read": 6317897,
+      "output": 22317,
+      "writer_tokens": 0,
+      "writer_elapsed_s": 0,
+      "strategy_s": 0,
+      "fal_s": 0,
+      "fal_cost_usd": 0,
+      "search_wall_s": 1533.167057,
+      "all_wall_s": 1644.996065,
+      "sol_incl_trial_s": 1071.0135,
+      "trial_s": 317.8671,
+      "official_s": 181.2036,
+      "overhead_s": 281.002
+    },
+    {
+      "id": "tool02A",
+      "task": "pull_cube_tool",
+      "seed": 5197,
+      "arm": "A",
+      "ordinal": 5,
+      "first_child_dev": 0.0,
+      "heldout_wins": 11,
+      "complete_usage": true,
+      "heldout": 0.55,
+      "validation": 0.5,
+      "selected_dev": 0.5,
+      "best_dev": 0.5,
+      "mean_best": 0.23333333333333334,
+      "first_best": 0.0,
+      "first_child_valid": 1,
+      "first_observed": 1,
+      "max_dev_subgoal": 0.7000199999999999,
+      "heldout_subgoal": 0.65,
+      "accepted": 4,
+      "children": 6,
+      "no_child": 0,
+      "improvements": 4,
+      "regressions": 3,
+      "final_elites": 5,
+      "trial_calls": 23,
+      "paid_evaluations": 132,
+      "all_attempts": 172,
+      "tokens": 6301146,
+      "coding_tokens": 6301146,
+      "input_uncached": 393377,
+      "cache_read": 5885649,
+      "output": 22120,
+      "writer_tokens": 0,
+      "writer_elapsed_s": 0,
+      "strategy_s": 0,
+      "fal_s": 0,
+      "fal_cost_usd": 0,
+      "search_wall_s": 1495.633411,
+      "all_wall_s": 1605.8052,
+      "sol_incl_trial_s": 999.6806,
+      "trial_s": 325.3254,
+      "official_s": 209.4469,
+      "overhead_s": 286.4578
+    },
+    {
+      "id": "tool02K",
+      "task": "pull_cube_tool",
+      "seed": 5197,
+      "arm": "K",
+      "ordinal": 6,
+      "first_child_dev": 0.3,
+      "heldout_wins": 13,
+      "complete_usage": true,
+      "heldout": 0.65,
+      "validation": 0.9,
+      "selected_dev": 0.9,
+      "best_dev": 0.9,
+      "mean_best": 0.7333333333333334,
+      "first_best": 0.3,
+      "first_child_valid": 1,
+      "first_observed": 1,
+      "max_dev_subgoal": 0.8333499999999999,
+      "heldout_subgoal": 0.5833349999999999,
+      "accepted": 3,
+      "children": 6,
+      "no_child": 0,
+      "improvements": 5,
+      "regressions": 1,
+      "final_elites": 3,
+      "trial_calls": 24,
+      "paid_evaluations": 127,
+      "all_attempts": 167,
+      "tokens": 6630690,
+      "coding_tokens": 6618944,
+      "input_uncached": 410508,
+      "cache_read": 6201079,
+      "output": 19103,
+      "writer_tokens": 11746,
+      "writer_elapsed_s": 21.42088965900075,
+      "strategy_s": 14.834680850999575,
+      "fal_s": 175.1918,
+      "fal_cost_usd": 0.33,
+      "search_wall_s": 1613.741001,
+      "all_wall_s": 1715.633891,
+      "sol_incl_trial_s": 966.5167,
+      "trial_s": 328.6801,
+      "official_s": 174.3982,
+      "overhead_s": 297.6175
+    },
+    {
+      "id": "peg02K",
+      "task": "peg_insertion_side",
+      "seed": 5197,
+      "arm": "K",
+      "ordinal": 7,
+      "first_child_dev": 0.0,
+      "heldout_wins": 0,
+      "complete_usage": true,
+      "heldout": 0.0,
+      "validation": 0.0,
+      "selected_dev": 0.0,
+      "best_dev": 0.0,
+      "mean_best": 0.0,
+      "first_best": 0.0,
+      "first_child_valid": 1,
+      "first_observed": 0,
+      "max_dev_subgoal": 0.65,
+      "heldout_subgoal": 0.55,
+      "accepted": 6,
+      "children": 6,
+      "no_child": 0,
+      "improvements": 0,
+      "regressions": 0,
+      "final_elites": 2,
+      "trial_calls": 24,
+      "paid_evaluations": 150,
+      "all_attempts": 190,
+      "tokens": 9053728,
+      "coding_tokens": 9041994,
+      "input_uncached": 473683,
+      "cache_read": 8552108,
+      "output": 27937,
+      "writer_tokens": 11734,
+      "writer_elapsed_s": 16.41532438899958,
+      "strategy_s": 17.92580734600051,
+      "fal_s": 193.0294,
+      "fal_cost_usd": 0.33,
+      "search_wall_s": 2197.679482,
+      "all_wall_s": 2348.129936,
+      "sol_incl_trial_s": 1304.7363,
+      "trial_s": 461.0065,
+      "official_s": 421.1081,
+      "overhead_s": 278.7615
+    },
+    {
+      "id": "peg02A",
+      "task": "peg_insertion_side",
+      "seed": 5197,
+      "arm": "A",
+      "ordinal": 8,
+      "first_child_dev": 0.0,
+      "heldout_wins": 0,
+      "complete_usage": true,
+      "heldout": 0.0,
+      "validation": 0.0,
+      "selected_dev": 0.0,
+      "best_dev": 0.0,
+      "mean_best": 0.0,
+      "first_best": 0.0,
+      "first_child_valid": 1,
+      "first_observed": 0,
+      "max_dev_subgoal": 0.625,
+      "heldout_subgoal": 0.55,
+      "accepted": 6,
+      "children": 6,
+      "no_child": 0,
+      "improvements": 0,
+      "regressions": 0,
+      "final_elites": 4,
+      "trial_calls": 24,
+      "paid_evaluations": 140,
+      "all_attempts": 180,
+      "tokens": 8618064,
+      "coding_tokens": 8618064,
+      "input_uncached": 444083,
+      "cache_read": 8147057,
+      "output": 26924,
+      "writer_tokens": 0,
+      "writer_elapsed_s": 0,
+      "strategy_s": 0,
+      "fal_s": 0,
+      "fal_cost_usd": 0,
+      "search_wall_s": 1855.96725,
+      "all_wall_s": 2001.997956,
+      "sol_incl_trial_s": 1242.4987,
+      "trial_s": 483.2129,
+      "official_s": 344.9605,
+      "overhead_s": 268.4987
+    },
+    {
+      "id": "peg03A",
+      "task": "peg_insertion_side",
+      "seed": 7901,
+      "arm": "A",
+      "ordinal": 9,
+      "first_child_dev": 0.0,
+      "heldout_wins": 0,
+      "complete_usage": true,
+      "heldout": 0.0,
+      "validation": 0.0,
+      "selected_dev": 0.0,
+      "best_dev": 0.0,
+      "mean_best": 0.0,
+      "first_best": 0.0,
+      "first_child_valid": 1,
+      "first_observed": 0,
+      "max_dev_subgoal": 0.4,
+      "heldout_subgoal": 0.425,
+      "accepted": 4,
+      "children": 6,
+      "no_child": 0,
+      "improvements": 0,
+      "regressions": 0,
+      "final_elites": 5,
+      "trial_calls": 24,
+      "paid_evaluations": 108,
+      "all_attempts": 148,
+      "tokens": 8170045,
+      "coding_tokens": 8170045,
+      "input_uncached": 409775,
+      "cache_read": 7735956,
+      "output": 24314,
+      "writer_tokens": 0,
+      "writer_elapsed_s": 0,
+      "strategy_s": 0,
+      "fal_s": 0,
+      "fal_cost_usd": 0,
+      "search_wall_s": 1706.544016,
+      "all_wall_s": 1860.807631,
+      "sol_incl_trial_s": 1168.6013,
+      "trial_s": 457.3017,
+      "official_s": 274.5958,
+      "overhead_s": 263.3546
+    },
+    {
+      "id": "peg03K",
+      "task": "peg_insertion_side",
+      "seed": 7901,
+      "arm": "K",
+      "ordinal": 10,
+      "first_child_dev": 0.0,
+      "heldout_wins": 0,
+      "complete_usage": true,
+      "heldout": 0.0,
+      "validation": 0.0,
+      "selected_dev": 0.0,
+      "best_dev": 0.0,
+      "mean_best": 0.0,
+      "first_best": 0.0,
+      "first_child_valid": 1,
+      "first_observed": 0,
+      "max_dev_subgoal": 0.5,
+      "heldout_subgoal": 0.3375,
+      "accepted": 3,
+      "children": 6,
+      "no_child": 0,
+      "improvements": 0,
+      "regressions": 0,
+      "final_elites": 4,
+      "trial_calls": 24,
+      "paid_evaluations": 122,
+      "all_attempts": 162,
+      "tokens": 8529129,
+      "coding_tokens": 8517533,
+      "input_uncached": 440179,
+      "cache_read": 8060412,
+      "output": 28538,
+      "writer_tokens": 11596,
+      "writer_elapsed_s": 28.81246265700247,
+      "strategy_s": 16.2665600170003,
+      "fal_s": 179.2058,
+      "fal_cost_usd": 0.33,
+      "search_wall_s": 2017.089459,
+      "all_wall_s": 2162.372265,
+      "sol_incl_trial_s": 1290.9363,
+      "trial_s": 460.2806,
+      "official_s": 274.603,
+      "overhead_s": 272.0977
+    },
+    {
+      "id": "tool03K",
+      "task": "pull_cube_tool",
+      "seed": 7901,
+      "arm": "K",
+      "ordinal": 11,
+      "first_child_dev": 0.7,
+      "heldout_wins": 12,
+      "complete_usage": false,
+      "heldout": 0.6,
+      "validation": 0.9,
+      "selected_dev": 0.8,
+      "best_dev": 0.8,
+      "mean_best": 0.75,
+      "first_best": 0.7,
+      "first_child_valid": 1,
+      "first_observed": 1,
+      "max_dev_subgoal": 0.9,
+      "heldout_subgoal": 0.66666,
+      "accepted": 2,
+      "children": 6,
+      "no_child": 0,
+      "improvements": 2,
+      "regressions": 3,
+      "final_elites": 2,
+      "trial_calls": 28,
+      "paid_evaluations": 144,
+      "all_attempts": 184,
+      "tokens": 6274381,
+      "coding_tokens": 6262654,
+      "input_uncached": 361839,
+      "cache_read": 5889973,
+      "output": 22569,
+      "writer_tokens": 11727,
+      "writer_elapsed_s": 12.138638730000821,
+      "strategy_s": 13.974262200998055,
+      "fal_s": 158.601,
+      "fal_cost_usd": 0.33,
+      "search_wall_s": 27651.037035,
+      "all_wall_s": 27761.01744,
+      "sol_incl_trial_s": 1398.2616,
+      "trial_s": null,
+      "official_s": 197.9446,
+      "overhead_s": null
+    },
+    {
+      "id": "tool03A",
+      "task": "pull_cube_tool",
+      "seed": 7901,
+      "arm": "A",
+      "ordinal": 12,
+      "first_child_dev": 0.0,
+      "heldout_wins": 9,
+      "complete_usage": true,
+      "heldout": 0.45,
+      "validation": 0.7,
+      "selected_dev": 0.7,
+      "best_dev": 0.7,
+      "mean_best": 0.5333333333333333,
+      "first_best": 0.0,
+      "first_child_valid": 1,
+      "first_observed": 1,
+      "max_dev_subgoal": 0.83334,
+      "heldout_subgoal": 0.73334,
+      "accepted": 4,
+      "children": 6,
+      "no_child": 0,
+      "improvements": 2,
+      "regressions": 2,
+      "final_elites": 5,
+      "trial_calls": 24,
+      "paid_evaluations": 147,
+      "all_attempts": 187,
+      "tokens": 6794176,
+      "coding_tokens": 6794176,
+      "input_uncached": 385629,
+      "cache_read": 6387547,
+      "output": 21000,
+      "writer_tokens": 0,
+      "writer_elapsed_s": 0,
+      "strategy_s": 0,
+      "fal_s": 0,
+      "fal_cost_usd": 0,
+      "search_wall_s": 1687.239774,
+      "all_wall_s": 1797.100054,
+      "sol_incl_trial_s": 1177.6973,
+      "trial_s": 329.8863,
+      "official_s": 222.4781,
+      "overhead_s": 287.0903
+    }
+  ],
+  "metrics": {
+    "heldout": {
+      "tasks": {
+        "peg_insertion_side": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "peg_insertion_side",
+              "seed": 3107,
+              "A": 0.0,
+              "K": 0.0,
+              "delta": 0.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 5197,
+              "A": 0.0,
+              "K": 0.0,
+              "delta": 0.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 7901,
+              "A": 0.0,
+              "K": 0.0,
+              "delta": 0.0
+            }
+          ],
+          "A": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          },
+          "K": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          },
+          "delta": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          }
+        },
+        "pull_cube_tool": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "pull_cube_tool",
+              "seed": 3107,
+              "A": 0.05,
+              "K": 0.15,
+              "delta": 0.09999999999999999
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 5197,
+              "A": 0.55,
+              "K": 0.65,
+              "delta": 0.09999999999999998
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 7901,
+              "A": 0.45,
+              "K": 0.6,
+              "delta": 0.14999999999999997
+            }
+          ],
+          "A": {
+            "mean": 0.35000000000000003,
+            "min": 0.05,
+            "max": 0.55,
+            "sd": 0.2645751311064591,
+            "se": 0.1527525231651947,
+            "loo_min": 0.25,
+            "loo_max": 0.5
+          },
+          "K": {
+            "mean": 0.4666666666666666,
+            "min": 0.15,
+            "max": 0.65,
+            "sd": 0.2753785273643051,
+            "se": 0.1589898669028243,
+            "loo_min": 0.3749999999999999,
+            "loo_max": 0.625
+          },
+          "delta": {
+            "mean": 0.11666666666666664,
+            "min": 0.09999999999999998,
+            "max": 0.14999999999999997,
+            "sd": 0.028867513459481277,
+            "se": 0.01666666666666666,
+            "loo_min": 0.09999999999999998,
+            "loo_max": 0.12499999999999997
+          }
+        }
+      },
+      "overall": {
+        "n_tasks": 2,
+        "n_pairs": 6,
+        "task_weights": {
+          "peg_insertion_side": 0.5,
+          "pull_cube_tool": 0.5
+        },
+        "dispersion_unit": "task_mean",
+        "A": {
+          "mean": 0.17500000000000002,
+          "min": 0.0,
+          "max": 0.35000000000000003,
+          "sd": 0.24748737341529164,
+          "se": 0.07637626158259735,
+          "loo_min": 0.125,
+          "loo_max": 0.25
+        },
+        "K": {
+          "mean": 0.2333333333333333,
+          "min": 0.0,
+          "max": 0.4666666666666666,
+          "sd": 0.3299831645537221,
+          "se": 0.07949493345141215,
+          "loo_min": 0.18749999999999994,
+          "loo_max": 0.3125
+        },
+        "delta": {
+          "mean": 0.05833333333333332,
+          "min": 0.0,
+          "max": 0.11666666666666664,
+          "sd": 0.08249579113843053,
+          "se": 0.00833333333333333,
+          "loo_min": 0.04999999999999999,
+          "loo_max": 0.062499999999999986
+        }
+      }
+    },
+    "validation": {
+      "tasks": {
+        "peg_insertion_side": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "peg_insertion_side",
+              "seed": 3107,
+              "A": 0.0,
+              "K": 0.0,
+              "delta": 0.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 5197,
+              "A": 0.0,
+              "K": 0.0,
+              "delta": 0.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 7901,
+              "A": 0.0,
+              "K": 0.0,
+              "delta": 0.0
+            }
+          ],
+          "A": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          },
+          "K": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          },
+          "delta": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          }
+        },
+        "pull_cube_tool": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "pull_cube_tool",
+              "seed": 3107,
+              "A": 0.2,
+              "K": 0.3,
+              "delta": 0.09999999999999998
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 5197,
+              "A": 0.5,
+              "K": 0.9,
+              "delta": 0.4
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 7901,
+              "A": 0.7,
+              "K": 0.9,
+              "delta": 0.20000000000000007
+            }
+          ],
+          "A": {
+            "mean": 0.4666666666666666,
+            "min": 0.2,
+            "max": 0.7,
+            "sd": 0.2516611478423583,
+            "se": 0.1452966314513558,
+            "loo_min": 0.35,
+            "loo_max": 0.5999999999999999
+          },
+          "K": {
+            "mean": 0.7000000000000001,
+            "min": 0.3,
+            "max": 0.9,
+            "sd": 0.34641016151377546,
+            "se": 0.2,
+            "loo_min": 0.6000000000000001,
+            "loo_max": 0.9000000000000001
+          },
+          "delta": {
+            "mean": 0.23333333333333336,
+            "min": 0.09999999999999998,
+            "max": 0.4,
+            "sd": 0.1527525231651947,
+            "se": 0.0881917103688197,
+            "loo_min": 0.15000000000000002,
+            "loo_max": 0.30000000000000004
+          }
+        }
+      },
+      "overall": {
+        "n_tasks": 2,
+        "n_pairs": 6,
+        "task_weights": {
+          "peg_insertion_side": 0.5,
+          "pull_cube_tool": 0.5
+        },
+        "dispersion_unit": "task_mean",
+        "A": {
+          "mean": 0.2333333333333333,
+          "min": 0.0,
+          "max": 0.4666666666666666,
+          "sd": 0.3299831645537221,
+          "se": 0.0726483157256779,
+          "loo_min": 0.175,
+          "loo_max": 0.29999999999999993
+        },
+        "K": {
+          "mean": 0.35000000000000003,
+          "min": 0.0,
+          "max": 0.7000000000000001,
+          "sd": 0.4949747468305833,
+          "se": 0.1,
+          "loo_min": 0.30000000000000004,
+          "loo_max": 0.45000000000000007
+        },
+        "delta": {
+          "mean": 0.11666666666666668,
+          "min": 0.0,
+          "max": 0.23333333333333336,
+          "sd": 0.16499158227686112,
+          "se": 0.04409585518440985,
+          "loo_min": 0.07500000000000001,
+          "loo_max": 0.15000000000000002
+        }
+      }
+    },
+    "selected_dev": {
+      "tasks": {
+        "peg_insertion_side": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "peg_insertion_side",
+              "seed": 3107,
+              "A": 0.0,
+              "K": 0.0,
+              "delta": 0.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 5197,
+              "A": 0.0,
+              "K": 0.0,
+              "delta": 0.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 7901,
+              "A": 0.0,
+              "K": 0.0,
+              "delta": 0.0
+            }
+          ],
+          "A": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          },
+          "K": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          },
+          "delta": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          }
+        },
+        "pull_cube_tool": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "pull_cube_tool",
+              "seed": 3107,
+              "A": 0.4,
+              "K": 0.3,
+              "delta": -0.10000000000000003
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 5197,
+              "A": 0.5,
+              "K": 0.9,
+              "delta": 0.4
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 7901,
+              "A": 0.7,
+              "K": 0.8,
+              "delta": 0.10000000000000009
+            }
+          ],
+          "A": {
+            "mean": 0.5333333333333333,
+            "min": 0.4,
+            "max": 0.7,
+            "sd": 0.15275252316519464,
+            "se": 0.08819171036881968,
+            "loo_min": 0.45,
+            "loo_max": 0.6
+          },
+          "K": {
+            "mean": 0.6666666666666666,
+            "min": 0.3,
+            "max": 0.9,
+            "sd": 0.32145502536643183,
+            "se": 0.18559214542766742,
+            "loo_min": 0.5499999999999999,
+            "loo_max": 0.85
+          },
+          "delta": {
+            "mean": 0.13333333333333336,
+            "min": -0.10000000000000003,
+            "max": 0.4,
+            "sd": 0.2516611478423583,
+            "se": 0.1452966314513558,
+            "loo_min": 2.7755575615628914e-17,
+            "loo_max": 0.25000000000000006
+          }
+        }
+      },
+      "overall": {
+        "n_tasks": 2,
+        "n_pairs": 6,
+        "task_weights": {
+          "peg_insertion_side": 0.5,
+          "pull_cube_tool": 0.5
+        },
+        "dispersion_unit": "task_mean",
+        "A": {
+          "mean": 0.26666666666666666,
+          "min": 0.0,
+          "max": 0.5333333333333333,
+          "sd": 0.37712361663282534,
+          "se": 0.04409585518440984,
+          "loo_min": 0.225,
+          "loo_max": 0.3
+        },
+        "K": {
+          "mean": 0.3333333333333333,
+          "min": 0.0,
+          "max": 0.6666666666666666,
+          "sd": 0.4714045207910317,
+          "se": 0.09279607271383371,
+          "loo_min": 0.27499999999999997,
+          "loo_max": 0.425
+        },
+        "delta": {
+          "mean": 0.06666666666666668,
+          "min": 0.0,
+          "max": 0.13333333333333336,
+          "sd": 0.09428090415820635,
+          "se": 0.0726483157256779,
+          "loo_min": 1.3877787807814457e-17,
+          "loo_max": 0.12500000000000003
+        }
+      }
+    },
+    "best_dev": {
+      "tasks": {
+        "peg_insertion_side": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "peg_insertion_side",
+              "seed": 3107,
+              "A": 0.0,
+              "K": 0.0,
+              "delta": 0.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 5197,
+              "A": 0.0,
+              "K": 0.0,
+              "delta": 0.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 7901,
+              "A": 0.0,
+              "K": 0.0,
+              "delta": 0.0
+            }
+          ],
+          "A": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          },
+          "K": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          },
+          "delta": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          }
+        },
+        "pull_cube_tool": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "pull_cube_tool",
+              "seed": 3107,
+              "A": 0.5,
+              "K": 0.3,
+              "delta": -0.2
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 5197,
+              "A": 0.5,
+              "K": 0.9,
+              "delta": 0.4
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 7901,
+              "A": 0.7,
+              "K": 0.8,
+              "delta": 0.10000000000000009
+            }
+          ],
+          "A": {
+            "mean": 0.5666666666666667,
+            "min": 0.5,
+            "max": 0.7,
+            "sd": 0.11547005383792512,
+            "se": 0.06666666666666665,
+            "loo_min": 0.5,
+            "loo_max": 0.6
+          },
+          "K": {
+            "mean": 0.6666666666666666,
+            "min": 0.3,
+            "max": 0.9,
+            "sd": 0.32145502536643183,
+            "se": 0.18559214542766742,
+            "loo_min": 0.5499999999999999,
+            "loo_max": 0.85
+          },
+          "delta": {
+            "mean": 0.10000000000000003,
+            "min": -0.2,
+            "max": 0.4,
+            "sd": 0.30000000000000004,
+            "se": 0.17320508075688776,
+            "loo_min": -0.04999999999999996,
+            "loo_max": 0.25000000000000006
+          }
+        }
+      },
+      "overall": {
+        "n_tasks": 2,
+        "n_pairs": 6,
+        "task_weights": {
+          "peg_insertion_side": 0.5,
+          "pull_cube_tool": 0.5
+        },
+        "dispersion_unit": "task_mean",
+        "A": {
+          "mean": 0.2833333333333333,
+          "min": 0.0,
+          "max": 0.5666666666666667,
+          "sd": 0.4006938426723769,
+          "se": 0.033333333333333326,
+          "loo_min": 0.25,
+          "loo_max": 0.3
+        },
+        "K": {
+          "mean": 0.3333333333333333,
+          "min": 0.0,
+          "max": 0.6666666666666666,
+          "sd": 0.4714045207910317,
+          "se": 0.09279607271383371,
+          "loo_min": 0.27499999999999997,
+          "loo_max": 0.425
+        },
+        "delta": {
+          "mean": 0.05000000000000002,
+          "min": 0.0,
+          "max": 0.10000000000000003,
+          "sd": 0.07071067811865478,
+          "se": 0.08660254037844388,
+          "loo_min": -0.02499999999999998,
+          "loo_max": 0.12500000000000003
+        }
+      }
+    },
+    "mean_best": {
+      "tasks": {
+        "peg_insertion_side": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "peg_insertion_side",
+              "seed": 3107,
+              "A": 0.0,
+              "K": 0.0,
+              "delta": 0.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 5197,
+              "A": 0.0,
+              "K": 0.0,
+              "delta": 0.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 7901,
+              "A": 0.0,
+              "K": 0.0,
+              "delta": 0.0
+            }
+          ],
+          "A": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          },
+          "K": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          },
+          "delta": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          }
+        },
+        "pull_cube_tool": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "pull_cube_tool",
+              "seed": 3107,
+              "A": 0.3,
+              "K": 0.09999999999999999,
+              "delta": -0.2
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 5197,
+              "A": 0.23333333333333334,
+              "K": 0.7333333333333334,
+              "delta": 0.5
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 7901,
+              "A": 0.5333333333333333,
+              "K": 0.75,
+              "delta": 0.21666666666666667
+            }
+          ],
+          "A": {
+            "mean": 0.35555555555555557,
+            "min": 0.23333333333333334,
+            "max": 0.5333333333333333,
+            "sd": 0.1575271875417536,
+            "se": 0.0909483641319161,
+            "loo_min": 0.2666666666666667,
+            "loo_max": 0.4166666666666667
+          },
+          "K": {
+            "mean": 0.5277777777777778,
+            "min": 0.09999999999999999,
+            "max": 0.75,
+            "sd": 0.370560136570051,
+            "se": 0.21394299459966343,
+            "loo_min": 0.4166666666666667,
+            "loo_max": 0.7416666666666667
+          },
+          "delta": {
+            "mean": 0.1722222222222222,
+            "min": -0.2,
+            "max": 0.5,
+            "sd": 0.3521100417220183,
+            "se": 0.20329082737257764,
+            "loo_min": 0.008333333333333276,
+            "loo_max": 0.3583333333333333
+          }
+        }
+      },
+      "overall": {
+        "n_tasks": 2,
+        "n_pairs": 6,
+        "task_weights": {
+          "peg_insertion_side": 0.5,
+          "pull_cube_tool": 0.5
+        },
+        "dispersion_unit": "task_mean",
+        "A": {
+          "mean": 0.17777777777777778,
+          "min": 0.0,
+          "max": 0.35555555555555557,
+          "sd": 0.2514157444218836,
+          "se": 0.04547418206595805,
+          "loo_min": 0.13333333333333336,
+          "loo_max": 0.20833333333333334
+        },
+        "K": {
+          "mean": 0.2638888888888889,
+          "min": 0.0,
+          "max": 0.5277777777777778,
+          "sd": 0.3731952456262334,
+          "se": 0.10697149729983171,
+          "loo_min": 0.20833333333333334,
+          "loo_max": 0.37083333333333335
+        },
+        "delta": {
+          "mean": 0.0861111111111111,
+          "min": 0.0,
+          "max": 0.1722222222222222,
+          "sd": 0.12177950120434983,
+          "se": 0.10164541368628882,
+          "loo_min": 0.004166666666666638,
+          "loo_max": 0.17916666666666664
+        }
+      }
+    },
+    "first_best": {
+      "tasks": {
+        "peg_insertion_side": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "peg_insertion_side",
+              "seed": 3107,
+              "A": 0.0,
+              "K": 0.0,
+              "delta": 0.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 5197,
+              "A": 0.0,
+              "K": 0.0,
+              "delta": 0.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 7901,
+              "A": 0.0,
+              "K": 0.0,
+              "delta": 0.0
+            }
+          ],
+          "A": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          },
+          "K": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          },
+          "delta": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          }
+        },
+        "pull_cube_tool": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "pull_cube_tool",
+              "seed": 3107,
+              "A": 0.0,
+              "K": 0.0,
+              "delta": 0.0
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 5197,
+              "A": 0.0,
+              "K": 0.3,
+              "delta": 0.3
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 7901,
+              "A": 0.0,
+              "K": 0.7,
+              "delta": 0.7
+            }
+          ],
+          "A": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          },
+          "K": {
+            "mean": 0.3333333333333333,
+            "min": 0.0,
+            "max": 0.7,
+            "sd": 0.3511884584284246,
+            "se": 0.20275875100994065,
+            "loo_min": 0.15,
+            "loo_max": 0.5
+          },
+          "delta": {
+            "mean": 0.3333333333333333,
+            "min": 0.0,
+            "max": 0.7,
+            "sd": 0.3511884584284246,
+            "se": 0.20275875100994065,
+            "loo_min": 0.15,
+            "loo_max": 0.5
+          }
+        }
+      },
+      "overall": {
+        "n_tasks": 2,
+        "n_pairs": 6,
+        "task_weights": {
+          "peg_insertion_side": 0.5,
+          "pull_cube_tool": 0.5
+        },
+        "dispersion_unit": "task_mean",
+        "A": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "loo_min": 0.0,
+          "loo_max": 0.0
+        },
+        "K": {
+          "mean": 0.16666666666666666,
+          "min": 0.0,
+          "max": 0.3333333333333333,
+          "sd": 0.23570226039551584,
+          "se": 0.10137937550497032,
+          "loo_min": 0.075,
+          "loo_max": 0.25
+        },
+        "delta": {
+          "mean": 0.16666666666666666,
+          "min": 0.0,
+          "max": 0.3333333333333333,
+          "sd": 0.23570226039551584,
+          "se": 0.10137937550497032,
+          "loo_min": 0.075,
+          "loo_max": 0.25
+        }
+      }
+    },
+    "first_child_valid": {
+      "tasks": {
+        "peg_insertion_side": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "peg_insertion_side",
+              "seed": 3107,
+              "A": 1.0,
+              "K": 1.0,
+              "delta": 0.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 5197,
+              "A": 1.0,
+              "K": 1.0,
+              "delta": 0.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 7901,
+              "A": 1.0,
+              "K": 1.0,
+              "delta": 0.0
+            }
+          ],
+          "A": {
+            "mean": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 1.0,
+            "loo_max": 1.0
+          },
+          "K": {
+            "mean": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 1.0,
+            "loo_max": 1.0
+          },
+          "delta": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          }
+        },
+        "pull_cube_tool": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "pull_cube_tool",
+              "seed": 3107,
+              "A": 1.0,
+              "K": 1.0,
+              "delta": 0.0
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 5197,
+              "A": 1.0,
+              "K": 1.0,
+              "delta": 0.0
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 7901,
+              "A": 1.0,
+              "K": 1.0,
+              "delta": 0.0
+            }
+          ],
+          "A": {
+            "mean": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 1.0,
+            "loo_max": 1.0
+          },
+          "K": {
+            "mean": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 1.0,
+            "loo_max": 1.0
+          },
+          "delta": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          }
+        }
+      },
+      "overall": {
+        "n_tasks": 2,
+        "n_pairs": 6,
+        "task_weights": {
+          "peg_insertion_side": 0.5,
+          "pull_cube_tool": 0.5
+        },
+        "dispersion_unit": "task_mean",
+        "A": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "loo_min": 1.0,
+          "loo_max": 1.0
+        },
+        "K": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "loo_min": 1.0,
+          "loo_max": 1.0
+        },
+        "delta": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "loo_min": 0.0,
+          "loo_max": 0.0
+        }
+      }
+    },
+    "first_observed": {
+      "tasks": {
+        "peg_insertion_side": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "peg_insertion_side",
+              "seed": 3107,
+              "A": 0.0,
+              "K": 0.0,
+              "delta": 0.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 5197,
+              "A": 0.0,
+              "K": 0.0,
+              "delta": 0.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 7901,
+              "A": 0.0,
+              "K": 0.0,
+              "delta": 0.0
+            }
+          ],
+          "A": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          },
+          "K": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          },
+          "delta": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          }
+        },
+        "pull_cube_tool": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "pull_cube_tool",
+              "seed": 3107,
+              "A": 1.0,
+              "K": 1.0,
+              "delta": 0.0
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 5197,
+              "A": 1.0,
+              "K": 1.0,
+              "delta": 0.0
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 7901,
+              "A": 1.0,
+              "K": 1.0,
+              "delta": 0.0
+            }
+          ],
+          "A": {
+            "mean": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 1.0,
+            "loo_max": 1.0
+          },
+          "K": {
+            "mean": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 1.0,
+            "loo_max": 1.0
+          },
+          "delta": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          }
+        }
+      },
+      "overall": {
+        "n_tasks": 2,
+        "n_pairs": 6,
+        "task_weights": {
+          "peg_insertion_side": 0.5,
+          "pull_cube_tool": 0.5
+        },
+        "dispersion_unit": "task_mean",
+        "A": {
+          "mean": 0.5,
+          "min": 0.0,
+          "max": 1.0,
+          "sd": 0.7071067811865476,
+          "se": 0.0,
+          "loo_min": 0.5,
+          "loo_max": 0.5
+        },
+        "K": {
+          "mean": 0.5,
+          "min": 0.0,
+          "max": 1.0,
+          "sd": 0.7071067811865476,
+          "se": 0.0,
+          "loo_min": 0.5,
+          "loo_max": 0.5
+        },
+        "delta": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "loo_min": 0.0,
+          "loo_max": 0.0
+        }
+      }
+    },
+    "max_dev_subgoal": {
+      "tasks": {
+        "peg_insertion_side": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "peg_insertion_side",
+              "seed": 3107,
+              "A": 0.575,
+              "K": 0.35,
+              "delta": -0.22499999999999998
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 5197,
+              "A": 0.625,
+              "K": 0.65,
+              "delta": 0.025000000000000022
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 7901,
+              "A": 0.4,
+              "K": 0.5,
+              "delta": 0.09999999999999998
+            }
+          ],
+          "A": {
+            "mean": 0.5333333333333333,
+            "min": 0.4,
+            "max": 0.625,
+            "sd": 0.11814539065631519,
+            "se": 0.06821127309893707,
+            "loo_min": 0.4875,
+            "loo_max": 0.6
+          },
+          "K": {
+            "mean": 0.5,
+            "min": 0.35,
+            "max": 0.65,
+            "sd": 0.15000000000000002,
+            "se": 0.08660254037844388,
+            "loo_min": 0.425,
+            "loo_max": 0.575
+          },
+          "delta": {
+            "mean": -0.033333333333333326,
+            "min": -0.22499999999999998,
+            "max": 0.09999999999999998,
+            "sd": 0.17017148213885114,
+            "se": 0.0982485510212633,
+            "loo_min": -0.09999999999999998,
+            "loo_max": 0.0625
+          }
+        },
+        "pull_cube_tool": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "pull_cube_tool",
+              "seed": 3107,
+              "A": 0.7666799999999999,
+              "K": 0.5666800000000001,
+              "delta": -0.19999999999999984
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 5197,
+              "A": 0.7000199999999999,
+              "K": 0.8333499999999999,
+              "delta": 0.13333000000000006
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 7901,
+              "A": 0.83334,
+              "K": 0.9,
+              "delta": 0.06666000000000005
+            }
+          ],
+          "A": {
+            "mean": 0.7666799999999999,
+            "min": 0.7000199999999999,
+            "max": 0.83334,
+            "sd": 0.06666000000000005,
+            "se": 0.038486168944180485,
+            "loo_min": 0.73335,
+            "loo_max": 0.8000099999999999
+          },
+          "K": {
+            "mean": 0.7666766666666667,
+            "min": 0.5666800000000001,
+            "max": 0.9,
+            "sd": 0.17637901131748449,
+            "se": 0.10183246966354972,
+            "loo_min": 0.700015,
+            "loo_max": 0.866675
+          },
+          "delta": {
+            "mean": -3.3333333332441484e-06,
+            "min": -0.19999999999999984,
+            "max": 0.13333000000000006,
+            "sd": 0.17638090098798484,
+            "se": 0.10183356066532179,
+            "loo_min": -0.0666699999999999,
+            "loo_max": 0.09999500000000006
+          }
+        }
+      },
+      "overall": {
+        "n_tasks": 2,
+        "n_pairs": 6,
+        "task_weights": {
+          "peg_insertion_side": 0.5,
+          "pull_cube_tool": 0.5
+        },
+        "dispersion_unit": "task_mean",
+        "A": {
+          "mean": 0.6500066666666666,
+          "min": 0.5333333333333333,
+          "max": 0.7666799999999999,
+          "sd": 0.16500101036727685,
+          "se": 0.039159810321865,
+          "loo_min": 0.6270899999999999,
+          "loo_max": 0.68334
+        },
+        "K": {
+          "mean": 0.6333383333333333,
+          "min": 0.5,
+          "max": 0.7666766666666667,
+          "sd": 0.18856887938422454,
+          "se": 0.0668390826496328,
+          "loo_min": 0.5958383333333334,
+          "loo_max": 0.6833374999999999
+        },
+        "delta": {
+          "mean": -0.016668333333333285,
+          "min": -0.033333333333333326,
+          "max": -3.3333333332441484e-06,
+          "sd": 0.023567869016947688,
+          "se": 0.0707510633410473,
+          "loo_min": -0.05000166666666661,
+          "loo_max": 0.033330833333333365
+        }
+      }
+    },
+    "heldout_subgoal": {
+      "tasks": {
+        "peg_insertion_side": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "peg_insertion_side",
+              "seed": 3107,
+              "A": 0.475,
+              "K": 0.375,
+              "delta": -0.09999999999999998
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 5197,
+              "A": 0.55,
+              "K": 0.55,
+              "delta": 0.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 7901,
+              "A": 0.425,
+              "K": 0.3375,
+              "delta": -0.08749999999999997
+            }
+          ],
+          "A": {
+            "mean": 0.48333333333333334,
+            "min": 0.425,
+            "max": 0.55,
+            "sd": 0.06291528696058961,
+            "se": 0.03632415786283896,
+            "loo_min": 0.44999999999999996,
+            "loo_max": 0.5125
+          },
+          "K": {
+            "mean": 0.4208333333333334,
+            "min": 0.3375,
+            "max": 0.55,
+            "sd": 0.11342214657346834,
+            "se": 0.06548430685625714,
+            "loo_min": 0.35625000000000007,
+            "loo_max": 0.4625000000000001
+          },
+          "delta": {
+            "mean": -0.06249999999999998,
+            "min": -0.09999999999999998,
+            "max": 0.0,
+            "sd": 0.0544862367942584,
+            "se": 0.031457643480294784,
+            "loo_min": -0.09374999999999997,
+            "loo_max": -0.04374999999999998
+          }
+        },
+        "pull_cube_tool": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "pull_cube_tool",
+              "seed": 3107,
+              "A": 0.36667,
+              "K": 0.399985,
+              "delta": 0.033314999999999984
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 5197,
+              "A": 0.65,
+              "K": 0.5833349999999999,
+              "delta": -0.06666500000000009
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 7901,
+              "A": 0.73334,
+              "K": 0.66666,
+              "delta": -0.06667999999999996
+            }
+          ],
+          "A": {
+            "mean": 0.5833366666666667,
+            "min": 0.36667,
+            "max": 0.73334,
+            "sd": 0.1922100991970332,
+            "se": 0.11097255251237179,
+            "loo_min": 0.5083350000000001,
+            "loo_max": 0.6916700000000001
+          },
+          "K": {
+            "mean": 0.5499933333333333,
+            "min": 0.399985,
+            "max": 0.66666,
+            "sd": 0.13642814577034074,
+            "se": 0.07876682668554773,
+            "loo_min": 0.49166,
+            "loo_max": 0.6249975
+          },
+          "delta": {
+            "mean": -0.03334333333333336,
+            "min": -0.06667999999999996,
+            "max": 0.033314999999999984,
+            "sd": 0.0577278105277979,
+            "se": 0.03332916694795183,
+            "loo_min": -0.06667250000000002,
+            "loo_max": -0.016675000000000054
+          }
+        }
+      },
+      "overall": {
+        "n_tasks": 2,
+        "n_pairs": 6,
+        "task_weights": {
+          "peg_insertion_side": 0.5,
+          "pull_cube_tool": 0.5
+        },
+        "dispersion_unit": "task_mean",
+        "A": {
+          "mean": 0.533335,
+          "min": 0.48333333333333334,
+          "max": 0.5833366666666667,
+          "sd": 0.07071303514125875,
+          "se": 0.05838311368785404,
+          "loo_min": 0.4958341666666667,
+          "loo_max": 0.5875016666666667
+        },
+        "K": {
+          "mean": 0.48541333333333336,
+          "min": 0.4208333333333334,
+          "max": 0.5499933333333333,
+          "sd": 0.09132991185805443,
+          "se": 0.05121622650722025,
+          "loo_min": 0.4531216666666667,
+          "loo_max": 0.5229154166666667
+        },
+        "delta": {
+          "mean": -0.04792166666666667,
+          "min": -0.06249999999999998,
+          "max": -0.03334333333333336,
+          "sd": 0.02061687671679574,
+          "se": 0.02291515166204327,
+          "loo_min": -0.06458625,
+          "loo_max": -0.038546666666666674
+        }
+      }
+    },
+    "accepted": {
+      "tasks": {
+        "peg_insertion_side": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "peg_insertion_side",
+              "seed": 3107,
+              "A": 5.0,
+              "K": 3.0,
+              "delta": -2.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 5197,
+              "A": 6.0,
+              "K": 6.0,
+              "delta": 0.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 7901,
+              "A": 4.0,
+              "K": 3.0,
+              "delta": -1.0
+            }
+          ],
+          "A": {
+            "mean": 5.0,
+            "min": 4.0,
+            "max": 6.0,
+            "sd": 1.0,
+            "se": 0.5773502691896258,
+            "loo_min": 4.5,
+            "loo_max": 5.5
+          },
+          "K": {
+            "mean": 4.0,
+            "min": 3.0,
+            "max": 6.0,
+            "sd": 1.7320508075688772,
+            "se": 1.0,
+            "loo_min": 3.0,
+            "loo_max": 4.5
+          },
+          "delta": {
+            "mean": -1.0,
+            "min": -2.0,
+            "max": 0.0,
+            "sd": 1.0,
+            "se": 0.5773502691896258,
+            "loo_min": -1.5,
+            "loo_max": -0.5
+          }
+        },
+        "pull_cube_tool": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "pull_cube_tool",
+              "seed": 3107,
+              "A": 2.0,
+              "K": 3.0,
+              "delta": 1.0
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 5197,
+              "A": 4.0,
+              "K": 3.0,
+              "delta": -1.0
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 7901,
+              "A": 4.0,
+              "K": 2.0,
+              "delta": -2.0
+            }
+          ],
+          "A": {
+            "mean": 3.3333333333333335,
+            "min": 2.0,
+            "max": 4.0,
+            "sd": 1.1547005383792515,
+            "se": 0.6666666666666666,
+            "loo_min": 3.0,
+            "loo_max": 4.0
+          },
+          "K": {
+            "mean": 2.6666666666666665,
+            "min": 2.0,
+            "max": 3.0,
+            "sd": 0.5773502691896257,
+            "se": 0.3333333333333333,
+            "loo_min": 2.5,
+            "loo_max": 3.0
+          },
+          "delta": {
+            "mean": -0.6666666666666666,
+            "min": -2.0,
+            "max": 1.0,
+            "sd": 1.5275252316519468,
+            "se": 0.881917103688197,
+            "loo_min": -1.5,
+            "loo_max": 1.1102230246251565e-16
+          }
+        }
+      },
+      "overall": {
+        "n_tasks": 2,
+        "n_pairs": 6,
+        "task_weights": {
+          "peg_insertion_side": 0.5,
+          "pull_cube_tool": 0.5
+        },
+        "dispersion_unit": "task_mean",
+        "A": {
+          "mean": 4.166666666666667,
+          "min": 3.3333333333333335,
+          "max": 5.0,
+          "sd": 1.178511301977579,
+          "se": 0.44095855184409843,
+          "loo_min": 3.916666666666667,
+          "loo_max": 4.5
+        },
+        "K": {
+          "mean": 3.333333333333333,
+          "min": 2.6666666666666665,
+          "max": 4.0,
+          "sd": 0.9428090415820635,
+          "se": 0.5270462766947299,
+          "loo_min": 2.833333333333333,
+          "loo_max": 3.583333333333333
+        },
+        "delta": {
+          "mean": -0.8333333333333333,
+          "min": -1.0,
+          "max": -0.6666666666666666,
+          "sd": 0.23570226039551587,
+          "se": 0.5270462766947299,
+          "loo_min": -1.25,
+          "loo_max": -0.4999999999999999
+        }
+      }
+    },
+    "children": {
+      "tasks": {
+        "peg_insertion_side": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "peg_insertion_side",
+              "seed": 3107,
+              "A": 6.0,
+              "K": 6.0,
+              "delta": 0.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 5197,
+              "A": 6.0,
+              "K": 6.0,
+              "delta": 0.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 7901,
+              "A": 6.0,
+              "K": 6.0,
+              "delta": 0.0
+            }
+          ],
+          "A": {
+            "mean": 6.0,
+            "min": 6.0,
+            "max": 6.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 6.0,
+            "loo_max": 6.0
+          },
+          "K": {
+            "mean": 6.0,
+            "min": 6.0,
+            "max": 6.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 6.0,
+            "loo_max": 6.0
+          },
+          "delta": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          }
+        },
+        "pull_cube_tool": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "pull_cube_tool",
+              "seed": 3107,
+              "A": 6.0,
+              "K": 6.0,
+              "delta": 0.0
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 5197,
+              "A": 6.0,
+              "K": 6.0,
+              "delta": 0.0
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 7901,
+              "A": 6.0,
+              "K": 6.0,
+              "delta": 0.0
+            }
+          ],
+          "A": {
+            "mean": 6.0,
+            "min": 6.0,
+            "max": 6.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 6.0,
+            "loo_max": 6.0
+          },
+          "K": {
+            "mean": 6.0,
+            "min": 6.0,
+            "max": 6.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 6.0,
+            "loo_max": 6.0
+          },
+          "delta": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          }
+        }
+      },
+      "overall": {
+        "n_tasks": 2,
+        "n_pairs": 6,
+        "task_weights": {
+          "peg_insertion_side": 0.5,
+          "pull_cube_tool": 0.5
+        },
+        "dispersion_unit": "task_mean",
+        "A": {
+          "mean": 6.0,
+          "min": 6.0,
+          "max": 6.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "loo_min": 6.0,
+          "loo_max": 6.0
+        },
+        "K": {
+          "mean": 6.0,
+          "min": 6.0,
+          "max": 6.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "loo_min": 6.0,
+          "loo_max": 6.0
+        },
+        "delta": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "loo_min": 0.0,
+          "loo_max": 0.0
+        }
+      }
+    },
+    "no_child": {
+      "tasks": {
+        "peg_insertion_side": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "peg_insertion_side",
+              "seed": 3107,
+              "A": 0.0,
+              "K": 0.0,
+              "delta": 0.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 5197,
+              "A": 0.0,
+              "K": 0.0,
+              "delta": 0.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 7901,
+              "A": 0.0,
+              "K": 0.0,
+              "delta": 0.0
+            }
+          ],
+          "A": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          },
+          "K": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          },
+          "delta": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          }
+        },
+        "pull_cube_tool": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "pull_cube_tool",
+              "seed": 3107,
+              "A": 0.0,
+              "K": 0.0,
+              "delta": 0.0
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 5197,
+              "A": 0.0,
+              "K": 0.0,
+              "delta": 0.0
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 7901,
+              "A": 0.0,
+              "K": 0.0,
+              "delta": 0.0
+            }
+          ],
+          "A": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          },
+          "K": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          },
+          "delta": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          }
+        }
+      },
+      "overall": {
+        "n_tasks": 2,
+        "n_pairs": 6,
+        "task_weights": {
+          "peg_insertion_side": 0.5,
+          "pull_cube_tool": 0.5
+        },
+        "dispersion_unit": "task_mean",
+        "A": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "loo_min": 0.0,
+          "loo_max": 0.0
+        },
+        "K": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "loo_min": 0.0,
+          "loo_max": 0.0
+        },
+        "delta": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "loo_min": 0.0,
+          "loo_max": 0.0
+        }
+      }
+    },
+    "improvements": {
+      "tasks": {
+        "peg_insertion_side": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "peg_insertion_side",
+              "seed": 3107,
+              "A": 0.0,
+              "K": 0.0,
+              "delta": 0.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 5197,
+              "A": 0.0,
+              "K": 0.0,
+              "delta": 0.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 7901,
+              "A": 0.0,
+              "K": 0.0,
+              "delta": 0.0
+            }
+          ],
+          "A": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          },
+          "K": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          },
+          "delta": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          }
+        },
+        "pull_cube_tool": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "pull_cube_tool",
+              "seed": 3107,
+              "A": 3.0,
+              "K": 1.0,
+              "delta": -2.0
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 5197,
+              "A": 4.0,
+              "K": 5.0,
+              "delta": 1.0
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 7901,
+              "A": 2.0,
+              "K": 2.0,
+              "delta": 0.0
+            }
+          ],
+          "A": {
+            "mean": 3.0,
+            "min": 2.0,
+            "max": 4.0,
+            "sd": 1.0,
+            "se": 0.5773502691896258,
+            "loo_min": 2.5,
+            "loo_max": 3.5
+          },
+          "K": {
+            "mean": 2.6666666666666665,
+            "min": 1.0,
+            "max": 5.0,
+            "sd": 2.0816659994661326,
+            "se": 1.2018504251546631,
+            "loo_min": 1.4999999999999998,
+            "loo_max": 3.5
+          },
+          "delta": {
+            "mean": -0.3333333333333333,
+            "min": -2.0,
+            "max": 1.0,
+            "sd": 1.5275252316519468,
+            "se": 0.881917103688197,
+            "loo_min": -1.0,
+            "loo_max": 0.5
+          }
+        }
+      },
+      "overall": {
+        "n_tasks": 2,
+        "n_pairs": 6,
+        "task_weights": {
+          "peg_insertion_side": 0.5,
+          "pull_cube_tool": 0.5
+        },
+        "dispersion_unit": "task_mean",
+        "A": {
+          "mean": 1.5,
+          "min": 0.0,
+          "max": 3.0,
+          "sd": 2.1213203435596424,
+          "se": 0.2886751345948129,
+          "loo_min": 1.25,
+          "loo_max": 1.75
+        },
+        "K": {
+          "mean": 1.3333333333333333,
+          "min": 0.0,
+          "max": 2.6666666666666665,
+          "sd": 1.8856180831641267,
+          "se": 0.6009252125773316,
+          "loo_min": 0.7499999999999999,
+          "loo_max": 1.75
+        },
+        "delta": {
+          "mean": -0.16666666666666666,
+          "min": -0.3333333333333333,
+          "max": 0.0,
+          "sd": 0.23570226039551584,
+          "se": 0.4409585518440985,
+          "loo_min": -0.5,
+          "loo_max": 0.24999999999999997
+        }
+      }
+    },
+    "regressions": {
+      "tasks": {
+        "peg_insertion_side": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "peg_insertion_side",
+              "seed": 3107,
+              "A": 0.0,
+              "K": 0.0,
+              "delta": 0.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 5197,
+              "A": 0.0,
+              "K": 0.0,
+              "delta": 0.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 7901,
+              "A": 0.0,
+              "K": 0.0,
+              "delta": 0.0
+            }
+          ],
+          "A": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          },
+          "K": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          },
+          "delta": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          }
+        },
+        "pull_cube_tool": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "pull_cube_tool",
+              "seed": 3107,
+              "A": 1.0,
+              "K": 1.0,
+              "delta": 0.0
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 5197,
+              "A": 3.0,
+              "K": 1.0,
+              "delta": -2.0
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 7901,
+              "A": 2.0,
+              "K": 3.0,
+              "delta": 1.0
+            }
+          ],
+          "A": {
+            "mean": 2.0,
+            "min": 1.0,
+            "max": 3.0,
+            "sd": 1.0,
+            "se": 0.5773502691896258,
+            "loo_min": 1.5,
+            "loo_max": 2.5
+          },
+          "K": {
+            "mean": 1.6666666666666667,
+            "min": 1.0,
+            "max": 3.0,
+            "sd": 1.1547005383792515,
+            "se": 0.6666666666666666,
+            "loo_min": 1.0,
+            "loo_max": 2.0
+          },
+          "delta": {
+            "mean": -0.3333333333333333,
+            "min": -2.0,
+            "max": 1.0,
+            "sd": 1.5275252316519468,
+            "se": 0.881917103688197,
+            "loo_min": -1.0,
+            "loo_max": 0.5
+          }
+        }
+      },
+      "overall": {
+        "n_tasks": 2,
+        "n_pairs": 6,
+        "task_weights": {
+          "peg_insertion_side": 0.5,
+          "pull_cube_tool": 0.5
+        },
+        "dispersion_unit": "task_mean",
+        "A": {
+          "mean": 1.0,
+          "min": 0.0,
+          "max": 2.0,
+          "sd": 1.4142135623730951,
+          "se": 0.2886751345948129,
+          "loo_min": 0.75,
+          "loo_max": 1.25
+        },
+        "K": {
+          "mean": 0.8333333333333334,
+          "min": 0.0,
+          "max": 1.6666666666666667,
+          "sd": 1.1785113019775793,
+          "se": 0.3333333333333333,
+          "loo_min": 0.5,
+          "loo_max": 1.0
+        },
+        "delta": {
+          "mean": -0.16666666666666666,
+          "min": -0.3333333333333333,
+          "max": 0.0,
+          "sd": 0.23570226039551584,
+          "se": 0.4409585518440985,
+          "loo_min": -0.5,
+          "loo_max": 0.24999999999999997
+        }
+      }
+    },
+    "final_elites": {
+      "tasks": {
+        "peg_insertion_side": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "peg_insertion_side",
+              "seed": 3107,
+              "A": 3.0,
+              "K": 3.0,
+              "delta": 0.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 5197,
+              "A": 4.0,
+              "K": 2.0,
+              "delta": -2.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 7901,
+              "A": 5.0,
+              "K": 4.0,
+              "delta": -1.0
+            }
+          ],
+          "A": {
+            "mean": 4.0,
+            "min": 3.0,
+            "max": 5.0,
+            "sd": 1.0,
+            "se": 0.5773502691896258,
+            "loo_min": 3.5,
+            "loo_max": 4.5
+          },
+          "K": {
+            "mean": 3.0,
+            "min": 2.0,
+            "max": 4.0,
+            "sd": 1.0,
+            "se": 0.5773502691896258,
+            "loo_min": 2.5,
+            "loo_max": 3.5
+          },
+          "delta": {
+            "mean": -1.0,
+            "min": -2.0,
+            "max": 0.0,
+            "sd": 1.0,
+            "se": 0.5773502691896258,
+            "loo_min": -1.5,
+            "loo_max": -0.5
+          }
+        },
+        "pull_cube_tool": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "pull_cube_tool",
+              "seed": 3107,
+              "A": 3.0,
+              "K": 3.0,
+              "delta": 0.0
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 5197,
+              "A": 5.0,
+              "K": 3.0,
+              "delta": -2.0
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 7901,
+              "A": 5.0,
+              "K": 2.0,
+              "delta": -3.0
+            }
+          ],
+          "A": {
+            "mean": 4.333333333333333,
+            "min": 3.0,
+            "max": 5.0,
+            "sd": 1.1547005383792515,
+            "se": 0.6666666666666666,
+            "loo_min": 3.9999999999999996,
+            "loo_max": 5.0
+          },
+          "K": {
+            "mean": 2.6666666666666665,
+            "min": 2.0,
+            "max": 3.0,
+            "sd": 0.5773502691896257,
+            "se": 0.3333333333333333,
+            "loo_min": 2.5,
+            "loo_max": 3.0
+          },
+          "delta": {
+            "mean": -1.6666666666666667,
+            "min": -3.0,
+            "max": 0.0,
+            "sd": 1.5275252316519468,
+            "se": 0.881917103688197,
+            "loo_min": -2.5,
+            "loo_max": -1.0
+          }
+        }
+      },
+      "overall": {
+        "n_tasks": 2,
+        "n_pairs": 6,
+        "task_weights": {
+          "peg_insertion_side": 0.5,
+          "pull_cube_tool": 0.5
+        },
+        "dispersion_unit": "task_mean",
+        "A": {
+          "mean": 4.166666666666666,
+          "min": 4.0,
+          "max": 4.333333333333333,
+          "sd": 0.23570226039551564,
+          "se": 0.44095855184409843,
+          "loo_min": 3.916666666666666,
+          "loo_max": 4.5
+        },
+        "K": {
+          "mean": 2.833333333333333,
+          "min": 2.6666666666666665,
+          "max": 3.0,
+          "sd": 0.23570226039551595,
+          "se": 0.33333333333333337,
+          "loo_min": 2.583333333333333,
+          "loo_max": 3.083333333333333
+        },
+        "delta": {
+          "mean": -1.3333333333333335,
+          "min": -1.6666666666666667,
+          "max": -1.0,
+          "sd": 0.47140452079103173,
+          "se": 0.5270462766947299,
+          "loo_min": -1.75,
+          "loo_max": -1.0
+        }
+      }
+    },
+    "trial_calls": {
+      "tasks": {
+        "peg_insertion_side": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "peg_insertion_side",
+              "seed": 3107,
+              "A": 22.0,
+              "K": 24.0,
+              "delta": 2.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 5197,
+              "A": 24.0,
+              "K": 24.0,
+              "delta": 0.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 7901,
+              "A": 24.0,
+              "K": 24.0,
+              "delta": 0.0
+            }
+          ],
+          "A": {
+            "mean": 23.333333333333332,
+            "min": 22.0,
+            "max": 24.0,
+            "sd": 1.1547005383792515,
+            "se": 0.6666666666666666,
+            "loo_min": 23.0,
+            "loo_max": 24.0
+          },
+          "K": {
+            "mean": 24.0,
+            "min": 24.0,
+            "max": 24.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 24.0,
+            "loo_max": 24.0
+          },
+          "delta": {
+            "mean": 0.6666666666666666,
+            "min": 0.0,
+            "max": 2.0,
+            "sd": 1.1547005383792515,
+            "se": 0.6666666666666666,
+            "loo_min": -1.1102230246251565e-16,
+            "loo_max": 1.0
+          }
+        },
+        "pull_cube_tool": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "pull_cube_tool",
+              "seed": 3107,
+              "A": 24.0,
+              "K": 24.0,
+              "delta": 0.0
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 5197,
+              "A": 23.0,
+              "K": 24.0,
+              "delta": 1.0
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 7901,
+              "A": 24.0,
+              "K": 28.0,
+              "delta": 4.0
+            }
+          ],
+          "A": {
+            "mean": 23.666666666666668,
+            "min": 23.0,
+            "max": 24.0,
+            "sd": 0.5773502691896257,
+            "se": 0.3333333333333333,
+            "loo_min": 23.5,
+            "loo_max": 24.0
+          },
+          "K": {
+            "mean": 25.333333333333332,
+            "min": 24.0,
+            "max": 28.0,
+            "sd": 2.309401076758503,
+            "se": 1.3333333333333333,
+            "loo_min": 24.0,
+            "loo_max": 26.0
+          },
+          "delta": {
+            "mean": 1.6666666666666667,
+            "min": 0.0,
+            "max": 4.0,
+            "sd": 2.0816659994661326,
+            "se": 1.2018504251546631,
+            "loo_min": 0.5000000000000002,
+            "loo_max": 2.5
+          }
+        }
+      },
+      "overall": {
+        "n_tasks": 2,
+        "n_pairs": 6,
+        "task_weights": {
+          "peg_insertion_side": 0.5,
+          "pull_cube_tool": 0.5
+        },
+        "dispersion_unit": "task_mean",
+        "A": {
+          "mean": 23.5,
+          "min": 23.333333333333332,
+          "max": 23.666666666666668,
+          "sd": 0.2357022603955175,
+          "se": 0.37267799624996495,
+          "loo_min": 23.333333333333336,
+          "loo_max": 23.833333333333336
+        },
+        "K": {
+          "mean": 24.666666666666664,
+          "min": 24.0,
+          "max": 25.333333333333332,
+          "sd": 0.9428090415820626,
+          "se": 0.6666666666666666,
+          "loo_min": 24.0,
+          "loo_max": 25.0
+        },
+        "delta": {
+          "mean": 1.1666666666666667,
+          "min": 0.6666666666666666,
+          "max": 1.6666666666666667,
+          "sd": 0.7071067811865476,
+          "se": 0.6871842709362768,
+          "loo_min": 0.5833333333333335,
+          "loo_max": 1.5833333333333335
+        }
+      }
+    },
+    "paid_evaluations": {
+      "tasks": {
+        "peg_insertion_side": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "peg_insertion_side",
+              "seed": 3107,
+              "A": 129.0,
+              "K": 124.0,
+              "delta": -5.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 5197,
+              "A": 140.0,
+              "K": 150.0,
+              "delta": 10.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 7901,
+              "A": 108.0,
+              "K": 122.0,
+              "delta": 14.0
+            }
+          ],
+          "A": {
+            "mean": 125.66666666666667,
+            "min": 108.0,
+            "max": 140.0,
+            "sd": 16.258331197676267,
+            "se": 9.386751893552484,
+            "loo_min": 118.5,
+            "loo_max": 134.5
+          },
+          "K": {
+            "mean": 132.0,
+            "min": 122.0,
+            "max": 150.0,
+            "sd": 15.620499351813308,
+            "se": 9.018499505645789,
+            "loo_min": 123.0,
+            "loo_max": 137.0
+          },
+          "delta": {
+            "mean": 6.333333333333333,
+            "min": -5.0,
+            "max": 14.0,
+            "sd": 10.016652800877813,
+            "se": 5.783117190965824,
+            "loo_min": 2.4999999999999996,
+            "loo_max": 12.0
+          }
+        },
+        "pull_cube_tool": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "pull_cube_tool",
+              "seed": 3107,
+              "A": 124.0,
+              "K": 134.0,
+              "delta": 10.0
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 5197,
+              "A": 132.0,
+              "K": 127.0,
+              "delta": -5.0
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 7901,
+              "A": 147.0,
+              "K": 144.0,
+              "delta": -3.0
+            }
+          ],
+          "A": {
+            "mean": 134.33333333333334,
+            "min": 124.0,
+            "max": 147.0,
+            "sd": 11.67618659209133,
+            "se": 6.741249472052229,
+            "loo_min": 128.0,
+            "loo_max": 139.5
+          },
+          "K": {
+            "mean": 135.0,
+            "min": 127.0,
+            "max": 144.0,
+            "sd": 8.54400374531753,
+            "se": 4.932882862316247,
+            "loo_min": 130.5,
+            "loo_max": 139.0
+          },
+          "delta": {
+            "mean": 0.6666666666666666,
+            "min": -5.0,
+            "max": 10.0,
+            "sd": 8.144527815247077,
+            "se": 4.702245326555294,
+            "loo_min": -4.0,
+            "loo_max": 3.5
+          }
+        }
+      },
+      "overall": {
+        "n_tasks": 2,
+        "n_pairs": 6,
+        "task_weights": {
+          "peg_insertion_side": 0.5,
+          "pull_cube_tool": 0.5
+        },
+        "dispersion_unit": "task_mean",
+        "A": {
+          "mean": 130.0,
+          "min": 125.66666666666667,
+          "max": 134.33333333333334,
+          "sd": 6.1282587702834155,
+          "se": 5.778311941119906,
+          "loo_min": 126.41666666666666,
+          "loo_max": 134.41666666666666
+        },
+        "K": {
+          "mean": 133.5,
+          "min": 132.0,
+          "max": 135.0,
+          "sd": 2.1213203435596424,
+          "se": 5.139714648369758,
+          "loo_min": 129.0,
+          "loo_max": 136.0
+        },
+        "delta": {
+          "mean": 3.5,
+          "min": 0.6666666666666666,
+          "max": 6.333333333333333,
+          "sd": 4.006938426723769,
+          "se": 3.7267799624996494,
+          "loo_min": 1.1666666666666665,
+          "loo_max": 6.333333333333334
+        }
+      }
+    },
+    "all_attempts": {
+      "tasks": {
+        "peg_insertion_side": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "peg_insertion_side",
+              "seed": 3107,
+              "A": 169.0,
+              "K": 164.0,
+              "delta": -5.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 5197,
+              "A": 180.0,
+              "K": 190.0,
+              "delta": 10.0
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 7901,
+              "A": 148.0,
+              "K": 162.0,
+              "delta": 14.0
+            }
+          ],
+          "A": {
+            "mean": 165.66666666666666,
+            "min": 148.0,
+            "max": 180.0,
+            "sd": 16.258331197676267,
+            "se": 9.386751893552484,
+            "loo_min": 158.5,
+            "loo_max": 174.5
+          },
+          "K": {
+            "mean": 172.0,
+            "min": 162.0,
+            "max": 190.0,
+            "sd": 15.620499351813308,
+            "se": 9.018499505645789,
+            "loo_min": 163.0,
+            "loo_max": 177.0
+          },
+          "delta": {
+            "mean": 6.333333333333333,
+            "min": -5.0,
+            "max": 14.0,
+            "sd": 10.016652800877813,
+            "se": 5.783117190965824,
+            "loo_min": 2.4999999999999996,
+            "loo_max": 12.0
+          }
+        },
+        "pull_cube_tool": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "pull_cube_tool",
+              "seed": 3107,
+              "A": 164.0,
+              "K": 174.0,
+              "delta": 10.0
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 5197,
+              "A": 172.0,
+              "K": 167.0,
+              "delta": -5.0
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 7901,
+              "A": 187.0,
+              "K": 184.0,
+              "delta": -3.0
+            }
+          ],
+          "A": {
+            "mean": 174.33333333333334,
+            "min": 164.0,
+            "max": 187.0,
+            "sd": 11.67618659209133,
+            "se": 6.741249472052229,
+            "loo_min": 168.0,
+            "loo_max": 179.5
+          },
+          "K": {
+            "mean": 175.0,
+            "min": 167.0,
+            "max": 184.0,
+            "sd": 8.54400374531753,
+            "se": 4.932882862316247,
+            "loo_min": 170.5,
+            "loo_max": 179.0
+          },
+          "delta": {
+            "mean": 0.6666666666666666,
+            "min": -5.0,
+            "max": 10.0,
+            "sd": 8.144527815247077,
+            "se": 4.702245326555294,
+            "loo_min": -4.0,
+            "loo_max": 3.5
+          }
+        }
+      },
+      "overall": {
+        "n_tasks": 2,
+        "n_pairs": 6,
+        "task_weights": {
+          "peg_insertion_side": 0.5,
+          "pull_cube_tool": 0.5
+        },
+        "dispersion_unit": "task_mean",
+        "A": {
+          "mean": 170.0,
+          "min": 165.66666666666666,
+          "max": 174.33333333333334,
+          "sd": 6.128258770283425,
+          "se": 5.778311941119906,
+          "loo_min": 166.41666666666669,
+          "loo_max": 174.41666666666669
+        },
+        "K": {
+          "mean": 173.5,
+          "min": 172.0,
+          "max": 175.0,
+          "sd": 2.1213203435596424,
+          "se": 5.139714648369758,
+          "loo_min": 169.0,
+          "loo_max": 176.0
+        },
+        "delta": {
+          "mean": 3.5,
+          "min": 0.6666666666666666,
+          "max": 6.333333333333333,
+          "sd": 4.006938426723769,
+          "se": 3.7267799624996494,
+          "loo_min": 1.1666666666666665,
+          "loo_max": 6.333333333333334
+        }
+      }
+    },
+    "writer_elapsed_s": {
+      "tasks": {
+        "peg_insertion_side": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "peg_insertion_side",
+              "seed": 3107,
+              "A": 0.0,
+              "K": 16.29455045800023,
+              "delta": 16.29455045800023
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 5197,
+              "A": 0.0,
+              "K": 16.41532438899958,
+              "delta": 16.41532438899958
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 7901,
+              "A": 0.0,
+              "K": 28.81246265700247,
+              "delta": 28.81246265700247
+            }
+          ],
+          "A": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          },
+          "K": {
+            "mean": 20.507445834667426,
+            "min": 16.29455045800023,
+            "max": 28.81246265700247,
+            "sd": 7.192609046796115,
+            "se": 4.152654769343474,
+            "loo_min": 16.354937423499905,
+            "loo_max": 22.613893523001025
+          },
+          "delta": {
+            "mean": 20.507445834667426,
+            "min": 16.29455045800023,
+            "max": 28.81246265700247,
+            "sd": 7.192609046796115,
+            "se": 4.152654769343474,
+            "loo_min": 16.354937423499905,
+            "loo_max": 22.613893523001025
+          }
+        },
+        "pull_cube_tool": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "pull_cube_tool",
+              "seed": 3107,
+              "A": 0.0,
+              "K": 19.4502870489996,
+              "delta": 19.4502870489996
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 5197,
+              "A": 0.0,
+              "K": 21.42088965900075,
+              "delta": 21.42088965900075
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 7901,
+              "A": 0.0,
+              "K": 12.138638730000821,
+              "delta": 12.138638730000821
+            }
+          ],
+          "A": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          },
+          "K": {
+            "mean": 17.669938479333723,
+            "min": 12.138638730000821,
+            "max": 21.42088965900075,
+            "sd": 4.890529250435326,
+            "se": 2.823548379218574,
+            "loo_min": 15.79446288950021,
+            "loo_max": 20.435588354000174
+          },
+          "delta": {
+            "mean": 17.669938479333723,
+            "min": 12.138638730000821,
+            "max": 21.42088965900075,
+            "sd": 4.890529250435326,
+            "se": 2.823548379218574,
+            "loo_min": 15.79446288950021,
+            "loo_max": 20.435588354000174
+          }
+        }
+      },
+      "overall": {
+        "n_tasks": 2,
+        "n_pairs": 6,
+        "task_weights": {
+          "peg_insertion_side": 0.5,
+          "pull_cube_tool": 0.5
+        },
+        "dispersion_unit": "task_mean",
+        "A": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "loo_min": 0.0,
+          "loo_max": 0.0
+        },
+        "K": {
+          "mean": 19.088692157000573,
+          "min": 17.669938479333723,
+          "max": 20.507445834667426,
+          "sd": 2.0064206926231676,
+          "se": 2.510824918385337,
+          "loo_min": 17.012437951416814,
+          "loo_max": 20.471517094333798
+        },
+        "delta": {
+          "mean": 19.088692157000573,
+          "min": 17.669938479333723,
+          "max": 20.507445834667426,
+          "sd": 2.0064206926231676,
+          "se": 2.510824918385337,
+          "loo_min": 17.012437951416814,
+          "loo_max": 20.471517094333798
+        }
+      }
+    },
+    "strategy_s": {
+      "tasks": {
+        "peg_insertion_side": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "peg_insertion_side",
+              "seed": 3107,
+              "A": 0.0,
+              "K": 19.379549448000034,
+              "delta": 19.379549448000034
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 5197,
+              "A": 0.0,
+              "K": 17.92580734600051,
+              "delta": 17.92580734600051
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 7901,
+              "A": 0.0,
+              "K": 16.2665600170003,
+              "delta": 16.2665600170003
+            }
+          ],
+          "A": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          },
+          "K": {
+            "mean": 17.857305603666948,
+            "min": 16.2665600170003,
+            "max": 19.379549448000034,
+            "sd": 1.557624847614489,
+            "se": 0.8992951250666751,
+            "loo_min": 17.096183681500406,
+            "loo_max": 18.652678397000273
+          },
+          "delta": {
+            "mean": 17.857305603666948,
+            "min": 16.2665600170003,
+            "max": 19.379549448000034,
+            "sd": 1.557624847614489,
+            "se": 0.8992951250666751,
+            "loo_min": 17.096183681500406,
+            "loo_max": 18.652678397000273
+          }
+        },
+        "pull_cube_tool": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "pull_cube_tool",
+              "seed": 3107,
+              "A": 0.0,
+              "K": 14.672607530000278,
+              "delta": 14.672607530000278
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 5197,
+              "A": 0.0,
+              "K": 14.834680850999575,
+              "delta": 14.834680850999575
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 7901,
+              "A": 0.0,
+              "K": 13.974262200998055,
+              "delta": 13.974262200998055
+            }
+          ],
+          "A": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          },
+          "K": {
+            "mean": 14.493850193999302,
+            "min": 13.974262200998055,
+            "max": 14.834680850999575,
+            "sd": 0.45721515963300446,
+            "se": 0.26397329549169285,
+            "loo_min": 14.323434865499166,
+            "loo_max": 14.753644190499926
+          },
+          "delta": {
+            "mean": 14.493850193999302,
+            "min": 13.974262200998055,
+            "max": 14.834680850999575,
+            "sd": 0.45721515963300446,
+            "se": 0.26397329549169285,
+            "loo_min": 14.323434865499166,
+            "loo_max": 14.753644190499926
+          }
+        }
+      },
+      "overall": {
+        "n_tasks": 2,
+        "n_pairs": 6,
+        "task_weights": {
+          "peg_insertion_side": 0.5,
+          "pull_cube_tool": 0.5
+        },
+        "dispersion_unit": "task_mean",
+        "A": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "loo_min": 0.0,
+          "loo_max": 0.0
+        },
+        "K": {
+          "mean": 16.175577898833126,
+          "min": 14.493850193999302,
+          "max": 17.857305603666948,
+          "sd": 2.3783221283945695,
+          "se": 0.4686186143073681,
+          "loo_min": 15.795016937749855,
+          "loo_max": 16.57326429549979
+        },
+        "delta": {
+          "mean": 16.175577898833126,
+          "min": 14.493850193999302,
+          "max": 17.857305603666948,
+          "sd": 2.3783221283945695,
+          "se": 0.4686186143073681,
+          "loo_min": 15.795016937749855,
+          "loo_max": 16.57326429549979
+        }
+      }
+    },
+    "fal_s": {
+      "tasks": {
+        "peg_insertion_side": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "peg_insertion_side",
+              "seed": 3107,
+              "A": 0.0,
+              "K": 159.7764,
+              "delta": 159.7764
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 5197,
+              "A": 0.0,
+              "K": 193.0294,
+              "delta": 193.0294
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 7901,
+              "A": 0.0,
+              "K": 179.2058,
+              "delta": 179.2058
+            }
+          ],
+          "A": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          },
+          "K": {
+            "mean": 177.33720000000002,
+            "min": 159.7764,
+            "max": 193.0294,
+            "sd": 16.705066648175944,
+            "se": 9.64467472615502,
+            "loo_min": 169.49110000000002,
+            "loo_max": 186.11760000000004
+          },
+          "delta": {
+            "mean": 177.33720000000002,
+            "min": 159.7764,
+            "max": 193.0294,
+            "sd": 16.705066648175944,
+            "se": 9.64467472615502,
+            "loo_min": 169.49110000000002,
+            "loo_max": 186.11760000000004
+          }
+        },
+        "pull_cube_tool": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "pull_cube_tool",
+              "seed": 3107,
+              "A": 0.0,
+              "K": 163.9967,
+              "delta": 163.9967
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 5197,
+              "A": 0.0,
+              "K": 175.1918,
+              "delta": 175.1918
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 7901,
+              "A": 0.0,
+              "K": 158.601,
+              "delta": 158.601
+            }
+          ],
+          "A": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          },
+          "K": {
+            "mean": 165.92983333333333,
+            "min": 158.601,
+            "max": 175.1918,
+            "sd": 8.462648198013039,
+            "se": 4.885912215179929,
+            "loo_min": 161.29885000000002,
+            "loo_max": 169.59425
+          },
+          "delta": {
+            "mean": 165.92983333333333,
+            "min": 158.601,
+            "max": 175.1918,
+            "sd": 8.462648198013039,
+            "se": 4.885912215179929,
+            "loo_min": 161.29885000000002,
+            "loo_max": 169.59425
+          }
+        }
+      },
+      "overall": {
+        "n_tasks": 2,
+        "n_pairs": 6,
+        "task_weights": {
+          "peg_insertion_side": 0.5,
+          "pull_cube_tool": 0.5
+        },
+        "dispersion_unit": "task_mean",
+        "A": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "loo_min": 0.0,
+          "loo_max": 0.0
+        },
+        "K": {
+          "mean": 171.63351666666668,
+          "min": 165.92983333333333,
+          "max": 177.33720000000002,
+          "sd": 8.066226325481399,
+          "se": 5.4058276135060455,
+          "loo_min": 167.71046666666666,
+          "loo_max": 176.0237166666667
+        },
+        "delta": {
+          "mean": 171.63351666666668,
+          "min": 165.92983333333333,
+          "max": 177.33720000000002,
+          "sd": 8.066226325481399,
+          "se": 5.4058276135060455,
+          "loo_min": 167.71046666666666,
+          "loo_max": 176.0237166666667
+        }
+      }
+    },
+    "fal_cost_usd": {
+      "tasks": {
+        "peg_insertion_side": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "peg_insertion_side",
+              "seed": 3107,
+              "A": 0.0,
+              "K": 0.33,
+              "delta": 0.33
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 5197,
+              "A": 0.0,
+              "K": 0.33,
+              "delta": 0.33
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 7901,
+              "A": 0.0,
+              "K": 0.33,
+              "delta": 0.33
+            }
+          ],
+          "A": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          },
+          "K": {
+            "mean": 0.33,
+            "min": 0.33,
+            "max": 0.33,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.33,
+            "loo_max": 0.33
+          },
+          "delta": {
+            "mean": 0.33,
+            "min": 0.33,
+            "max": 0.33,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.33,
+            "loo_max": 0.33
+          }
+        },
+        "pull_cube_tool": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "pull_cube_tool",
+              "seed": 3107,
+              "A": 0.0,
+              "K": 0.33,
+              "delta": 0.33
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 5197,
+              "A": 0.0,
+              "K": 0.33,
+              "delta": 0.33
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 7901,
+              "A": 0.0,
+              "K": 0.33,
+              "delta": 0.33
+            }
+          ],
+          "A": {
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.0,
+            "loo_max": 0.0
+          },
+          "K": {
+            "mean": 0.33,
+            "min": 0.33,
+            "max": 0.33,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.33,
+            "loo_max": 0.33
+          },
+          "delta": {
+            "mean": 0.33,
+            "min": 0.33,
+            "max": 0.33,
+            "sd": 0.0,
+            "se": 0.0,
+            "loo_min": 0.33,
+            "loo_max": 0.33
+          }
+        }
+      },
+      "overall": {
+        "n_tasks": 2,
+        "n_pairs": 6,
+        "task_weights": {
+          "peg_insertion_side": 0.5,
+          "pull_cube_tool": 0.5
+        },
+        "dispersion_unit": "task_mean",
+        "A": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "loo_min": 0.0,
+          "loo_max": 0.0
+        },
+        "K": {
+          "mean": 0.33,
+          "min": 0.33,
+          "max": 0.33,
+          "sd": 0.0,
+          "se": 0.0,
+          "loo_min": 0.33,
+          "loo_max": 0.33
+        },
+        "delta": {
+          "mean": 0.33,
+          "min": 0.33,
+          "max": 0.33,
+          "sd": 0.0,
+          "se": 0.0,
+          "loo_min": 0.33,
+          "loo_max": 0.33
+        }
+      }
+    },
+    "search_wall_s": {
+      "tasks": {
+        "peg_insertion_side": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "peg_insertion_side",
+              "seed": 3107,
+              "A": 1864.538184,
+              "K": 2004.878628,
+              "delta": 140.34044399999993
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 5197,
+              "A": 1855.96725,
+              "K": 2197.679482,
+              "delta": 341.7122320000001
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 7901,
+              "A": 1706.544016,
+              "K": 2017.089459,
+              "delta": 310.545443
+            }
+          ],
+          "A": {
+            "mean": 1809.0164833333336,
+            "min": 1706.544016,
+            "max": 1864.538184,
+            "sd": 88.84717299072537,
+            "se": 51.29593924293254,
+            "loo_min": 1781.2556330000002,
+            "loo_max": 1860.2527170000003
+          },
+          "K": {
+            "mean": 2073.2158563333332,
+            "min": 2004.878628,
+            "max": 2197.679482,
+            "sd": 107.9614360963985,
+            "se": 62.33156419235426,
+            "loo_min": 2010.9840434999999,
+            "loo_max": 2107.3844705
+          },
+          "delta": {
+            "mean": 264.199373,
+            "min": 140.34044399999993,
+            "max": 341.7122320000001,
+            "sd": 108.39104162204977,
+            "se": 62.57959705823437,
+            "loo_min": 225.44294349999993,
+            "loo_max": 326.12883750000003
+          }
+        },
+        "pull_cube_tool": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "pull_cube_tool",
+              "seed": 3107,
+              "A": 1533.167057,
+              "K": 1786.513359,
+              "delta": 253.34630199999992
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 5197,
+              "A": 1495.633411,
+              "K": 1613.741001,
+              "delta": 118.10759000000007
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 7901,
+              "A": 1687.239774,
+              "K": 27651.037035,
+              "delta": 25963.797261
+            }
+          ],
+          "A": {
+            "mean": 1572.013414,
+            "min": 1495.633411,
+            "max": 1687.239774,
+            "sd": 101.53831382611448,
+            "se": 58.623172820567895,
+            "loo_min": 1514.4002340000002,
+            "loo_max": 1610.2034155000001
+          },
+          "K": {
+            "mean": 10350.430465,
+            "min": 1613.741001,
+            "max": 27651.037035,
+            "sd": 14983.013826976454,
+            "se": 8650.447066276742,
+            "loo_min": 1700.1271799999977,
+            "loo_max": 14718.775196999999
+          },
+          "delta": {
+            "mean": 8778.417051,
+            "min": 118.10759000000007,
+            "max": 25963.797261,
+            "sd": 14883.129445751676,
+            "se": 8592.778791888777,
+            "loo_min": 185.72694600000068,
+            "loo_max": 13108.5717815
+          }
+        }
+      },
+      "overall": {
+        "n_tasks": 2,
+        "n_pairs": 6,
+        "task_weights": {
+          "peg_insertion_side": 0.5,
+          "pull_cube_tool": 0.5
+        },
+        "dispersion_unit": "task_mean",
+        "A": {
+          "mean": 1690.514948666667,
+          "min": 1572.013414,
+          "max": 1809.0164833333336,
+          "sd": 167.58647748762564,
+          "se": 38.94852299627291,
+          "loo_min": 1661.708358666667,
+          "loo_max": 1716.1330655000002
+        },
+        "K": {
+          "mean": 6211.823160666667,
+          "min": 2073.2158563333332,
+          "max": 10350.430465,
+          "sd": 5852.874579124555,
+          "se": 4325.33581558561,
+          "loo_min": 1886.671518166666,
+          "loo_max": 8395.995526666666
+        },
+        "delta": {
+          "mean": 4521.308212,
+          "min": 264.199373,
+          "max": 8778.417051,
+          "sd": 6020.461056612181,
+          "se": 4296.503333302021,
+          "loo_min": 224.96315950000007,
+          "loo_max": 6686.38557725
+        }
+      }
+    },
+    "all_wall_s": {
+      "tasks": {
+        "peg_insertion_side": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "peg_insertion_side",
+              "seed": 3107,
+              "A": 2021.075357,
+              "K": 2151.284856,
+              "delta": 130.20949900000028
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 5197,
+              "A": 2001.997956,
+              "K": 2348.129936,
+              "delta": 346.1319799999999
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 7901,
+              "A": 1860.807631,
+              "K": 2162.372265,
+              "delta": 301.56463400000007
+            }
+          ],
+          "A": {
+            "mean": 1961.2936479999998,
+            "min": 1860.807631,
+            "max": 2021.075357,
+            "sd": 87.54465441488658,
+            "se": 50.54392979254753,
+            "loo_min": 1931.4027935,
+            "loo_max": 2011.5366565
+          },
+          "K": {
+            "mean": 2220.5956856666667,
+            "min": 2151.284856,
+            "max": 2348.129936,
+            "sd": 110.58694052937392,
+            "se": 63.84739988349117,
+            "loo_min": 2156.8285605,
+            "loo_max": 2255.2511004999997
+          },
+          "delta": {
+            "mean": 259.30203766666676,
+            "min": 130.20949900000028,
+            "max": 346.1319799999999,
+            "sd": 113.99659967264158,
+            "se": 65.81596750770163,
+            "loo_min": 215.8870665000002,
+            "loo_max": 323.848307
+          }
+        },
+        "pull_cube_tool": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "pull_cube_tool",
+              "seed": 3107,
+              "A": 1644.996065,
+              "K": 1898.171546,
+              "delta": 253.175481
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 5197,
+              "A": 1605.8052,
+              "K": 1715.633891,
+              "delta": 109.82869099999994
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 7901,
+              "A": 1797.100054,
+              "K": 27761.01744,
+              "delta": 25963.917386
+            }
+          ],
+          "A": {
+            "mean": 1682.6337730000002,
+            "min": 1605.8052,
+            "max": 1797.100054,
+            "sd": 101.04888959973917,
+            "se": 58.34060361172219,
+            "loo_min": 1625.4006325000005,
+            "loo_max": 1721.0480595000004
+          },
+          "K": {
+            "mean": 10458.274292333334,
+            "min": 1715.633891,
+            "max": 27761.01744,
+            "sd": 14984.89307017129,
+            "se": 8651.532047841152,
+            "loo_min": 1806.9027184999995,
+            "loo_max": 14829.594493
+          },
+          "delta": {
+            "mean": 8775.640519333334,
+            "min": 109.82869099999994,
+            "max": 25963.917386,
+            "sd": 14885.6569660006,
+            "se": 8594.238056384875,
+            "loo_min": 181.50208600000042,
+            "loo_max": 13108.5464335
+          }
+        }
+      },
+      "overall": {
+        "n_tasks": 2,
+        "n_pairs": 6,
+        "task_weights": {
+          "peg_insertion_side": 0.5,
+          "pull_cube_tool": 0.5
+        },
+        "dispersion_unit": "task_mean",
+        "A": {
+          "mean": 1821.9637105000002,
+          "min": 1682.6337730000002,
+          "max": 1961.2936479999998,
+          "sd": 197.0422872570954,
+          "se": 38.59506078714628,
+          "loo_min": 1793.3471402500004,
+          "loo_max": 1847.0852147500002
+        },
+        "K": {
+          "mean": 6339.434989,
+          "min": 2220.5956856666667,
+          "max": 10458.274292333334,
+          "sd": 5824.9184040093505,
+          "se": 4325.88381909681,
+          "loo_min": 2013.7492020833333,
+          "loo_max": 8525.095089333334
+        },
+        "delta": {
+          "mean": 4517.4712785,
+          "min": 259.30203766666676,
+          "max": 8775.640519333334,
+          "sd": 6021.960691266447,
+          "se": 4297.245033489277,
+          "loo_min": 220.4020618333334,
+          "loo_max": 6683.924235583333
+        }
+      }
+    },
+    "sol_incl_trial_s": {
+      "tasks": {
+        "peg_insertion_side": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "peg_insertion_side",
+              "seed": 3107,
+              "A": 1240.9895,
+              "K": 1255.7971,
+              "delta": 14.807600000000093
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 5197,
+              "A": 1242.4987,
+              "K": 1304.7363,
+              "delta": 62.23759999999993
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 7901,
+              "A": 1168.6013,
+              "K": 1290.9363,
+              "delta": 122.33500000000004
+            }
+          ],
+          "A": {
+            "mean": 1217.3631666666668,
+            "min": 1168.6013,
+            "max": 1242.4987,
+            "sd": 42.23575679176747,
+            "se": 24.384825553154517,
+            "loo_min": 1204.7954,
+            "loo_max": 1241.7441000000001
+          },
+          "K": {
+            "mean": 1283.8232333333333,
+            "min": 1255.7971,
+            "max": 1304.7363,
+            "sd": 25.233075758086535,
+            "se": 14.568323081413482,
+            "loo_min": 1273.3667,
+            "loo_max": 1297.8363
+          },
+          "delta": {
+            "mean": 66.46006666666669,
+            "min": 14.807600000000093,
+            "max": 122.33500000000004,
+            "sd": 53.887914751392366,
+            "se": 31.112202087783988,
+            "loo_min": 38.52260000000002,
+            "loo_max": 92.28629999999998
+          }
+        },
+        "pull_cube_tool": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "pull_cube_tool",
+              "seed": 3107,
+              "A": 1071.0135,
+              "K": 1115.8703,
+              "delta": 44.85680000000002
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 5197,
+              "A": 999.6806,
+              "K": 966.5167,
+              "delta": -33.16390000000001
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 7901,
+              "A": 1177.6973,
+              "K": 1398.2616,
+              "delta": 220.5643
+            }
+          ],
+          "A": {
+            "mean": 1082.7971333333332,
+            "min": 999.6806,
+            "max": 1177.6973,
+            "sd": 89.59144423784748,
+            "se": 51.72564444780859,
+            "loo_min": 1035.3470499999999,
+            "loo_max": 1124.3554
+          },
+          "K": {
+            "mean": 1160.2162,
+            "min": 966.5167,
+            "max": 1398.2616,
+            "sd": 219.26202088850226,
+            "se": 126.59098678303813,
+            "loo_min": 1041.1935,
+            "loo_max": 1257.0659500000002
+          },
+          "delta": {
+            "mean": 77.41906666666667,
+            "min": -33.16390000000001,
+            "max": 220.5643,
+            "sd": 129.96047774867301,
+            "se": 75.03271681220873,
+            "loo_min": 5.84644999999999,
+            "loo_max": 132.71055
+          }
+        }
+      },
+      "overall": {
+        "n_tasks": 2,
+        "n_pairs": 6,
+        "task_weights": {
+          "peg_insertion_side": 0.5,
+          "pull_cube_tool": 0.5
+        },
+        "dispersion_unit": "task_mean",
+        "A": {
+          "mean": 1150.08015,
+          "min": 1082.7971333333332,
+          "max": 1217.3631666666668,
+          "sd": 95.15255468737512,
+          "se": 28.59266519056456,
+          "loo_min": 1126.3551083333332,
+          "loo_max": 1170.8592833333332
+        },
+        "K": {
+          "mean": 1222.0197166666667,
+          "min": 1160.2162,
+          "max": 1283.8232333333333,
+          "sd": 87.40337147235154,
+          "se": 63.713252098970315,
+          "loo_min": 1162.5083666666667,
+          "loo_max": 1270.4445916666668
+        },
+        "delta": {
+          "mean": 71.93956666666668,
+          "min": 66.46006666666669,
+          "max": 77.41906666666667,
+          "sd": 7.749183215023357,
+          "se": 40.61366060506065,
+          "loo_min": 36.15325833333334,
+          "loo_max": 99.58530833333336
+        }
+      }
+    },
+    "official_s": {
+      "tasks": {
+        "peg_insertion_side": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "peg_insertion_side",
+              "seed": 3107,
+              "A": 359.2902,
+              "K": 305.9044,
+              "delta": -53.38580000000002
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 5197,
+              "A": 344.9605,
+              "K": 421.1081,
+              "delta": 76.14759999999995
+            },
+            {
+              "task": "peg_insertion_side",
+              "seed": 7901,
+              "A": 274.5958,
+              "K": 274.603,
+              "delta": 0.0072000000000116415
+            }
+          ],
+          "A": {
+            "mean": 326.2821666666667,
+            "min": 274.5958,
+            "max": 359.2902,
+            "sd": 45.33150615105718,
+            "se": 26.17215727908404,
+            "loo_min": 309.77815,
+            "loo_max": 352.12535
+          },
+          "K": {
+            "mean": 333.8718333333333,
+            "min": 274.603,
+            "max": 421.1081,
+            "sd": 77.15289415792081,
+            "se": 44.544244210834286,
+            "loo_min": 290.2537,
+            "loo_max": 363.50624999999997
+          },
+          "delta": {
+            "mean": 7.589666666666649,
+            "min": -53.38580000000002,
+            "max": 76.14759999999995,
+            "sd": 65.09873869325988,
+            "se": 37.5847743084587,
+            "loo_min": -26.689300000000006,
+            "loo_max": 38.07739999999998
+          }
+        },
+        "pull_cube_tool": {
+          "n_pairs": 3,
+          "pairs": [
+            {
+              "task": "pull_cube_tool",
+              "seed": 3107,
+              "A": 181.2036,
+              "K": 217.3082,
+              "delta": 36.104600000000005
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 5197,
+              "A": 209.4469,
+              "K": 174.3982,
+              "delta": -35.0487
+            },
+            {
+              "task": "pull_cube_tool",
+              "seed": 7901,
+              "A": 222.4781,
+              "K": 197.9446,
+              "delta": -24.533500000000004
+            }
+          ],
+          "A": {
+            "mean": 204.3762,
+            "min": 181.2036,
+            "max": 222.4781,
+            "sd": 21.09929113572303,
+            "se": 12.181681416919975,
+            "loo_min": 195.32525,
+            "loo_max": 215.96250000000003
+          },
+          "K": {
+            "mean": 196.55033333333336,
+            "min": 174.3982,
+            "max": 217.3082,
+            "sd": 21.488950873724228,
+            "se": 12.406651571547327,
+            "loo_min": 186.17140000000003,
+            "loo_max": 207.62640000000005
+          },
+          "delta": {
+            "mean": -7.825866666666665,
+            "min": -35.0487,
+            "max": 36.104600000000005,
+            "sd": 38.406467995942215,
+            "se": 22.173984636079986,
+            "loo_min": -29.7911,
+            "loo_max": 5.78555
+          }
+        }
+      },
+      "overall": {
+        "n_tasks": 2,
+        "n_pairs": 6,
+        "task_weights": {
+          "peg_insertion_side": 0.5,
+          "pull_cube_tool": 0.5
+        },
+        "dispersion_unit": "task_mean",
+        "A": {
+          "mean": 265.32918333333333,
+          "min": 204.3762,
+          "max": 326.2821666666667,
+          "sd": 86.20053569710123,
+          "se": 14.434119117428375,
+          "loo_min": 257.077175,
+          "loo_max": 278.250775
+        },
+        "K": {
+          "mean": 265.21108333333336,
+          "min": 196.55033333333336,
+          "max": 333.8718333333333,
+          "sd": 97.10096385270846,
+          "se": 23.119876164959347,
+          "loo_min": 243.4020166666667,
+          "loo_max": 280.0282916666667
+        },
+        "delta": {
+          "mean": -0.11810000000000809,
+          "min": -7.825866666666665,
+          "max": 7.589666666666649,
+          "sd": 10.90042815560725,
+          "se": 21.819147866374664,
+          "loo_min": -17.257583333333336,
+          "loo_max": 15.12576666666666
+        }
+      }
+    }
+  },
+  "budgets": {
+    "wall_s": {
+      "progress": {
+        "horizon": 1495.6334,
+        "grid": [
+          0.0,
+          1495.6334
+        ],
+        "points": [
+          {
+            "x": 0.0,
+            "tasks": {
+              "peg_insertion_side": {
+                "n_pairs": 3,
+                "pairs": [
+                  {
+                    "task": "peg_insertion_side",
+                    "seed": 3107,
+                    "A": 0.0,
+                    "K": 0.0,
+                    "delta": 0.0
+                  },
+                  {
+                    "task": "peg_insertion_side",
+                    "seed": 5197,
+                    "A": 0.0,
+                    "K": 0.0,
+                    "delta": 0.0
+                  },
+                  {
+                    "task": "peg_insertion_side",
+                    "seed": 7901,
+                    "A": 0.0,
+                    "K": 0.0,
+                    "delta": 0.0
+                  }
+                ],
+                "A": {
+                  "mean": 0.0,
+                  "min": 0.0,
+                  "max": 0.0,
+                  "sd": 0.0,
+                  "se": 0.0,
+                  "loo_min": 0.0,
+                  "loo_max": 0.0
+                },
+                "K": {
+                  "mean": 0.0,
+                  "min": 0.0,
+                  "max": 0.0,
+                  "sd": 0.0,
+                  "se": 0.0,
+                  "loo_min": 0.0,
+                  "loo_max": 0.0
+                },
+                "delta": {
+                  "mean": 0.0,
+                  "min": 0.0,
+                  "max": 0.0,
+                  "sd": 0.0,
+                  "se": 0.0,
+                  "loo_min": 0.0,
+                  "loo_max": 0.0
+                }
+              },
+              "pull_cube_tool": {
+                "n_pairs": 3,
+                "pairs": [
+                  {
+                    "task": "pull_cube_tool",
+                    "seed": 3107,
+                    "A": 0.0,
+                    "K": 0.0,
+                    "delta": 0.0
+                  },
+                  {
+                    "task": "pull_cube_tool",
+                    "seed": 5197,
+                    "A": 0.0,
+                    "K": 0.0,
+                    "delta": 0.0
+                  },
+                  {
+                    "task": "pull_cube_tool",
+                    "seed": 7901,
+                    "A": 0.0,
+                    "K": 0.0,
+                    "delta": 0.0
+                  }
+                ],
+                "A": {
+                  "mean": 0.0,
+                  "min": 0.0,
+                  "max": 0.0,
+                  "sd": 0.0,
+                  "se": 0.0,
+                  "loo_min": 0.0,
+                  "loo_max": 0.0
+                },
+                "K": {
+                  "mean": 0.0,
+                  "min": 0.0,
+                  "max": 0.0,
+                  "sd": 0.0,
+                  "se": 0.0,
+                  "loo_min": 0.0,
+                  "loo_max": 0.0
+                },
+                "delta": {
+                  "mean": 0.0,
+                  "min": 0.0,
+                  "max": 0.0,
+                  "sd": 0.0,
+                  "se": 0.0,
+                  "loo_min": 0.0,
+                  "loo_max": 0.0
+                }
+              }
+            },
+            "overall": {
+              "n_tasks": 2,
+              "n_pairs": 6,
+              "task_weights": {
+                "peg_insertion_side": 0.5,
+                "pull_cube_tool": 0.5
+              },
+              "dispersion_unit": "task_mean",
+              "A": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sd": 0.0,
+                "se": 0.0,
+                "loo_min": 0.0,
+                "loo_max": 0.0
+              },
+              "K": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sd": 0.0,
+                "se": 0.0,
+                "loo_min": 0.0,
+                "loo_max": 0.0
+              },
+              "delta": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sd": 0.0,
+                "se": 0.0,
+                "loo_min": 0.0,
+                "loo_max": 0.0
+              }
+            }
+          },
+          {
+            "x": 1495.6334,
+            "tasks": {
+              "peg_insertion_side": {
+                "n_pairs": 3,
+                "pairs": [
+                  {
+                    "task": "peg_insertion_side",
+                    "seed": 3107,
+                    "A": 0.0,
+                    "K": 0.0,
+                    "delta": 0.0
+                  },
+                  {
+                    "task": "peg_insertion_side",
+                    "seed": 5197,
+                    "A": 0.0,
+                    "K": 0.0,
+                    "delta": 0.0
+                  },
+                  {
+                    "task": "peg_insertion_side",
+                    "seed": 7901,
+                    "A": 0.0,
+                    "K": 0.0,
+                    "delta": 0.0
+                  }
+                ],
+                "A": {
+                  "mean": 0.0,
+                  "min": 0.0,
+                  "max": 0.0,
+                  "sd": 0.0,
+                  "se": 0.0,
+                  "loo_min": 0.0,
+                  "loo_max": 0.0
+                },
+                "K": {
+                  "mean": 0.0,
+                  "min": 0.0,
+                  "max": 0.0,
+                  "sd": 0.0,
+                  "se": 0.0,
+                  "loo_min": 0.0,
+                  "loo_max": 0.0
+                },
+                "delta": {
+                  "mean": 0.0,
+                  "min": 0.0,
+                  "max": 0.0,
+                  "sd": 0.0,
+                  "se": 0.0,
+                  "loo_min": 0.0,
+                  "loo_max": 0.0
+                }
+              },
+              "pull_cube_tool": {
+                "n_pairs": 3,
+                "pairs": [
+                  {
+                    "task": "pull_cube_tool",
+                    "seed": 3107,
+                    "A": 0.5,
+                    "K": 0.0,
+                    "delta": -0.5
+                  },
+                  {
+                    "task": "pull_cube_tool",
+                    "seed": 5197,
+                    "A": 0.5,
+                    "K": 0.9,
+                    "delta": 0.4
+                  },
+                  {
+                    "task": "pull_cube_tool",
+                    "seed": 7901,
+                    "A": 0.7,
+                    "K": 0.8,
+                    "delta": 0.10000000000000009
+                  }
+                ],
+                "A": {
+                  "mean": 0.5666666666666667,
+                  "min": 0.5,
+                  "max": 0.7,
+                  "sd": 0.11547005383792512,
+                  "se": 0.06666666666666665,
+                  "loo_min": 0.5,
+                  "loo_max": 0.6
+                },
+                "K": {
+                  "mean": 0.5666666666666668,
+                  "min": 0.0,
+                  "max": 0.9,
+                  "sd": 0.49328828623162474,
+                  "se": 0.2848001248439177,
+                  "loo_min": 0.40000000000000013,
+                  "loo_max": 0.8500000000000001
+                },
+                "delta": {
+                  "mean": 3.700743415417188e-17,
+                  "min": -0.5,
+                  "max": 0.4,
+                  "sd": 0.458257569495584,
+                  "se": 0.2645751311064591,
+                  "loo_min": -0.19999999999999996,
+                  "loo_max": 0.25000000000000006
+                }
+              }
+            },
+            "overall": {
+              "n_tasks": 2,
+              "n_pairs": 6,
+              "task_weights": {
+                "peg_insertion_side": 0.5,
+                "pull_cube_tool": 0.5
+              },
+              "dispersion_unit": "task_mean",
+              "A": {
+                "mean": 0.2833333333333333,
+                "min": 0.0,
+                "max": 0.5666666666666667,
+                "sd": 0.4006938426723769,
+                "se": 0.033333333333333326,
+                "loo_min": 0.25,
+                "loo_max": 0.3
+              },
+              "K": {
+                "mean": 0.2833333333333334,
+                "min": 0.0,
+                "max": 0.5666666666666668,
+                "sd": 0.400693842672377,
+                "se": 0.14240006242195885,
+                "loo_min": 0.20000000000000007,
+                "loo_max": 0.42500000000000004
+              },
+              "delta": {
+                "mean": 1.850371707708594e-17,
+                "min": 0.0,
+                "max": 3.700743415417188e-17,
+                "sd": 2.6168207644729584e-17,
+                "se": 0.13228756555322954,
+                "loo_min": -0.09999999999999998,
+                "loo_max": 0.12500000000000003
+              }
+            }
+          }
+        ],
+        "endpoint": {
+          "tasks": {
+            "peg_insertion_side": {
+              "n_pairs": 3,
+              "pairs": [
+                {
+                  "task": "peg_insertion_side",
+                  "seed": 3107,
+                  "A": 0.0,
+                  "K": 0.0,
+                  "delta": 0.0
+                },
+                {
+                  "task": "peg_insertion_side",
+                  "seed": 5197,
+                  "A": 0.0,
+                  "K": 0.0,
+                  "delta": 0.0
+                },
+                {
+                  "task": "peg_insertion_side",
+                  "seed": 7901,
+                  "A": 0.0,
+                  "K": 0.0,
+                  "delta": 0.0
+                }
+              ],
+              "A": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sd": 0.0,
+                "se": 0.0,
+                "loo_min": 0.0,
+                "loo_max": 0.0
+              },
+              "K": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sd": 0.0,
+                "se": 0.0,
+                "loo_min": 0.0,
+                "loo_max": 0.0
+              },
+              "delta": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sd": 0.0,
+                "se": 0.0,
+                "loo_min": 0.0,
+                "loo_max": 0.0
+              }
+            },
+            "pull_cube_tool": {
+              "n_pairs": 3,
+              "pairs": [
+                {
+                  "task": "pull_cube_tool",
+                  "seed": 3107,
+                  "A": 0.5,
+                  "K": 0.0,
+                  "delta": -0.5
+                },
+                {
+                  "task": "pull_cube_tool",
+                  "seed": 5197,
+                  "A": 0.5,
+                  "K": 0.9,
+                  "delta": 0.4
+                },
+                {
+                  "task": "pull_cube_tool",
+                  "seed": 7901,
+                  "A": 0.7,
+                  "K": 0.8,
+                  "delta": 0.10000000000000009
+                }
+              ],
+              "A": {
+                "mean": 0.5666666666666667,
+                "min": 0.5,
+                "max": 0.7,
+                "sd": 0.11547005383792512,
+                "se": 0.06666666666666665,
+                "loo_min": 0.5,
+                "loo_max": 0.6
+              },
+              "K": {
+                "mean": 0.5666666666666668,
+                "min": 0.0,
+                "max": 0.9,
+                "sd": 0.49328828623162474,
+                "se": 0.2848001248439177,
+                "loo_min": 0.40000000000000013,
+                "loo_max": 0.8500000000000001
+              },
+              "delta": {
+                "mean": 3.700743415417188e-17,
+                "min": -0.5,
+                "max": 0.4,
+                "sd": 0.458257569495584,
+                "se": 0.2645751311064591,
+                "loo_min": -0.19999999999999996,
+                "loo_max": 0.25000000000000006
+              }
+            }
+          },
+          "overall": {
+            "n_tasks": 2,
+            "n_pairs": 6,
+            "task_weights": {
+              "peg_insertion_side": 0.5,
+              "pull_cube_tool": 0.5
+            },
+            "dispersion_unit": "task_mean",
+            "A": {
+              "mean": 0.2833333333333333,
+              "min": 0.0,
+              "max": 0.5666666666666667,
+              "sd": 0.4006938426723769,
+              "se": 0.033333333333333326,
+              "loo_min": 0.25,
+              "loo_max": 0.3
+            },
+            "K": {
+              "mean": 0.2833333333333334,
+              "min": 0.0,
+              "max": 0.5666666666666668,
+              "sd": 0.400693842672377,
+              "se": 0.14240006242195885,
+              "loo_min": 0.20000000000000007,
+              "loo_max": 0.42500000000000004
+            },
+            "delta": {
+              "mean": 1.850371707708594e-17,
+              "min": 0.0,
+              "max": 3.700743415417188e-17,
+              "sd": 2.6168207644729584e-17,
+              "se": 0.13228756555322954,
+              "loo_min": -0.09999999999999998,
+              "loo_max": 0.12500000000000003
+            }
+          }
+        },
+        "auc": {
+          "tasks": {
+            "peg_insertion_side": {
+              "n_pairs": 3,
+              "pairs": [
+                {
+                  "task": "peg_insertion_side",
+                  "seed": 3107,
+                  "A": 0.0,
+                  "K": 0.0,
+                  "delta": 0.0
+                },
+                {
+                  "task": "peg_insertion_side",
+                  "seed": 5197,
+                  "A": 0.0,
+                  "K": 0.0,
+                  "delta": 0.0
+                },
+                {
+                  "task": "peg_insertion_side",
+                  "seed": 7901,
+                  "A": 0.0,
+                  "K": 0.0,
+                  "delta": 0.0
+                }
+              ],
+              "A": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sd": 0.0,
+                "se": 0.0,
+                "loo_min": 0.0,
+                "loo_max": 0.0
+              },
+              "K": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sd": 0.0,
+                "se": 0.0,
+                "loo_min": 0.0,
+                "loo_max": 0.0
+              },
+              "delta": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sd": 0.0,
+                "se": 0.0,
+                "loo_min": 0.0,
+                "loo_max": 0.0
+              }
+            },
+            "pull_cube_tool": {
+              "n_pairs": 3,
+              "pairs": [
+                {
+                  "task": "pull_cube_tool",
+                  "seed": 3107,
+                  "A": 0.17786190118514336,
+                  "K": 0.0,
+                  "delta": -0.17786190118514336
+                },
+                {
+                  "task": "pull_cube_tool",
+                  "seed": 5197,
+                  "A": 0.13913901628567535,
+                  "K": 0.399580592409878,
+                  "delta": 0.2604415761242026
+                },
+                {
+                  "task": "pull_cube_tool",
+                  "seed": 7901,
+                  "A": 0.3539070603799032,
+                  "K": 0.44402340172397864,
+                  "delta": 0.09011634134407542
+                }
+              ],
+              "A": {
+                "mean": 0.22363599261690728,
+                "min": 0.13913901628567535,
+                "max": 0.3539070603799032,
+                "sd": 0.11446736991744706,
+                "se": 0.06608776683526653,
+                "loo_min": 0.1585004587354093,
+                "loo_max": 0.26588448078252325
+              },
+              "K": {
+                "mean": 0.2812013313779522,
+                "min": 0.0,
+                "max": 0.44402340172397864,
+                "sd": 0.24453922466852235,
+                "se": 0.14118478718979377,
+                "loo_min": 0.19979029620493902,
+                "loo_max": 0.42180199706692834
+              },
+              "delta": {
+                "mean": 0.05756533876104489,
+                "min": -0.17786190118514336,
+                "max": 0.2604415761242026,
+                "sd": 0.22095737231926985,
+                "se": 0.1275697983879628,
+                "loo_min": -0.04387277992053397,
+                "loo_max": 0.175278958734139
+              }
+            }
+          },
+          "overall": {
+            "n_tasks": 2,
+            "n_pairs": 6,
+            "task_weights": {
+              "peg_insertion_side": 0.5,
+              "pull_cube_tool": 0.5
+            },
+            "dispersion_unit": "task_mean",
+            "A": {
+              "mean": 0.11181799630845364,
+              "min": 0.0,
+              "max": 0.22363599261690728,
+              "sd": 0.15813452689679983,
+              "se": 0.033043883417633264,
+              "loo_min": 0.07925022936770465,
+              "loo_max": 0.13294224039126162
+            },
+            "K": {
+              "mean": 0.1406006656889761,
+              "min": 0.0,
+              "max": 0.2812013313779522,
+              "sd": 0.1988393682960355,
+              "se": 0.07059239359489689,
+              "loo_min": 0.09989514810246951,
+              "loo_max": 0.21090099853346417
+            },
+            "delta": {
+              "mean": 0.028782669380522444,
+              "min": 0.0,
+              "max": 0.05756533876104489,
+              "sd": 0.04070484139923565,
+              "se": 0.0637848991939814,
+              "loo_min": -0.021936389960266985,
+              "loo_max": 0.0876394793670695
+            }
+          }
+        }
+      },
+      "first": {
+        "horizon": 1495.6334,
+        "runs": [
+          {
+            "task": "peg_insertion_side",
+            "seed": 3107,
+            "arm": "A",
+            "time": 1495.6334,
+            "event": false,
+            "censored": true,
+            "horizon": 1495.6334
+          },
+          {
+            "task": "peg_insertion_side",
+            "seed": 3107,
+            "arm": "K",
+            "time": 1495.6334,
+            "event": false,
+            "censored": true,
+            "horizon": 1495.6334
+          },
+          {
+            "task": "peg_insertion_side",
+            "seed": 5197,
+            "arm": "A",
+            "time": 1495.6334,
+            "event": false,
+            "censored": true,
+            "horizon": 1495.6334
+          },
+          {
+            "task": "peg_insertion_side",
+            "seed": 5197,
+            "arm": "K",
+            "time": 1495.6334,
+            "event": false,
+            "censored": true,
+            "horizon": 1495.6334
+          },
+          {
+            "task": "peg_insertion_side",
+            "seed": 7901,
+            "arm": "A",
+            "time": 1495.6334,
+            "event": false,
+            "censored": true,
+            "horizon": 1495.6334
+          },
+          {
+            "task": "peg_insertion_side",
+            "seed": 7901,
+            "arm": "K",
+            "time": 1495.6334,
+            "event": false,
+            "censored": true,
+            "horizon": 1495.6334
+          },
+          {
+            "task": "pull_cube_tool",
+            "seed": 3107,
+            "arm": "A",
+            "time": 876.2884,
+            "event": true,
+            "censored": false,
+            "horizon": 1495.6334
+          },
+          {
+            "task": "pull_cube_tool",
+            "seed": 3107,
+            "arm": "K",
+            "time": 1495.6334,
+            "event": false,
+            "censored": true,
+            "horizon": 1495.6334
+          },
+          {
+            "task": "pull_cube_tool",
+            "seed": 5197,
+            "arm": "A",
+            "time": 620.3467,
+            "event": true,
+            "censored": false,
+            "horizon": 1495.6334
+          },
+          {
+            "task": "pull_cube_tool",
+            "seed": 5197,
+            "arm": "K",
+            "time": 614.711,
+            "event": true,
+            "censored": false,
+            "horizon": 1495.6334
+          },
+          {
+            "task": "pull_cube_tool",
+            "seed": 7901,
+            "arm": "A",
+            "time": 621.0903,
+            "event": true,
+            "censored": false,
+            "horizon": 1495.6334
+          },
+          {
+            "task": "pull_cube_tool",
+            "seed": 7901,
+            "arm": "K",
+            "time": 587.7991,
+            "event": true,
+            "censored": false,
+            "horizon": 1495.6334
+          }
+        ],
+        "event_rate": {
+          "tasks": {
+            "peg_insertion_side": {
+              "n_pairs": 3,
+              "pairs": [
+                {
+                  "task": "peg_insertion_side",
+                  "seed": 3107,
+                  "A": 0.0,
+                  "K": 0.0,
+                  "delta": 0.0
+                },
+                {
+                  "task": "peg_insertion_side",
+                  "seed": 5197,
+                  "A": 0.0,
+                  "K": 0.0,
+                  "delta": 0.0
+                },
+                {
+                  "task": "peg_insertion_side",
+                  "seed": 7901,
+                  "A": 0.0,
+                  "K": 0.0,
+                  "delta": 0.0
+                }
+              ],
+              "A": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sd": 0.0,
+                "se": 0.0,
+                "loo_min": 0.0,
+                "loo_max": 0.0
+              },
+              "K": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sd": 0.0,
+                "se": 0.0,
+                "loo_min": 0.0,
+                "loo_max": 0.0
+              },
+              "delta": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sd": 0.0,
+                "se": 0.0,
+                "loo_min": 0.0,
+                "loo_max": 0.0
+              }
+            },
+            "pull_cube_tool": {
+              "n_pairs": 3,
+              "pairs": [
+                {
+                  "task": "pull_cube_tool",
+                  "seed": 3107,
+                  "A": 1.0,
+                  "K": 0.0,
+                  "delta": -1.0
+                },
+                {
+                  "task": "pull_cube_tool",
+                  "seed": 5197,
+                  "A": 1.0,
+                  "K": 1.0,
+                  "delta": 0.0
+                },
+                {
+                  "task": "pull_cube_tool",
+                  "seed": 7901,
+                  "A": 1.0,
+                  "K": 1.0,
+                  "delta": 0.0
+                }
+              ],
+              "A": {
+                "mean": 1.0,
+                "min": 1.0,
+                "max": 1.0,
+                "sd": 0.0,
+                "se": 0.0,
+                "loo_min": 1.0,
+                "loo_max": 1.0
+              },
+              "K": {
+                "mean": 0.6666666666666666,
+                "min": 0.0,
+                "max": 1.0,
+                "sd": 0.5773502691896257,
+                "se": 0.3333333333333333,
+                "loo_min": 0.49999999999999994,
+                "loo_max": 1.0
+              },
+              "delta": {
+                "mean": -0.3333333333333333,
+                "min": -1.0,
+                "max": 0.0,
+                "sd": 0.5773502691896257,
+                "se": 0.3333333333333333,
+                "loo_min": -0.5,
+                "loo_max": 5.551115123125783e-17
+              }
+            }
+          },
+          "overall": {
+            "n_tasks": 2,
+            "n_pairs": 6,
+            "task_weights": {
+              "peg_insertion_side": 0.5,
+              "pull_cube_tool": 0.5
+            },
+            "dispersion_unit": "task_mean",
+            "A": {
+              "mean": 0.5,
+              "min": 0.0,
+              "max": 1.0,
+              "sd": 0.7071067811865476,
+              "se": 0.0,
+              "loo_min": 0.5,
+              "loo_max": 0.5
+            },
+            "K": {
+              "mean": 0.3333333333333333,
+              "min": 0.0,
+              "max": 0.6666666666666666,
+              "sd": 0.4714045207910317,
+              "se": 0.16666666666666666,
+              "loo_min": 0.24999999999999997,
+              "loo_max": 0.5
+            },
+            "delta": {
+              "mean": -0.16666666666666666,
+              "min": -0.3333333333333333,
+              "max": 0.0,
+              "sd": 0.23570226039551584,
+              "se": 0.16666666666666666,
+              "loo_min": -0.25,
+              "loo_max": 2.7755575615628914e-17
+            }
+          }
+        },
+        "restricted_time": {
+          "tasks": {
+            "peg_insertion_side": {
+              "n_pairs": 3,
+              "pairs": [
+                {
+                  "task": "peg_insertion_side",
+                  "seed": 3107,
+                  "A": 1495.6334,
+                  "K": 1495.6334,
+                  "delta": 0.0
+                },
+                {
+                  "task": "peg_insertion_side",
+                  "seed": 5197,
+                  "A": 1495.6334,
+                  "K": 1495.6334,
+                  "delta": 0.0
+                },
+                {
+                  "task": "peg_insertion_side",
+                  "seed": 7901,
+                  "A": 1495.6334,
+                  "K": 1495.6334,
+                  "delta": 0.0
+                }
+              ],
+              "A": {
+                "mean": 1495.6334,
+                "min": 1495.6334,
+                "max": 1495.6334,
+                "sd": 0.0,
+                "se": 0.0,
+                "loo_min": 1495.6334,
+                "loo_max": 1495.6334
+              },
+              "K": {
+                "mean": 1495.6334,
+                "min": 1495.6334,
+                "max": 1495.6334,
+                "sd": 0.0,
+                "se": 0.0,
+                "loo_min": 1495.6334,
+                "loo_max": 1495.6334
+              },
+              "delta": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sd": 0.0,
+                "se": 0.0,
+                "loo_min": 0.0,
+                "loo_max": 0.0
+              }
+            },
+            "pull_cube_tool": {
+              "n_pairs": 3,
+              "pairs": [
+                {
+                  "task": "pull_cube_tool",
+                  "seed": 3107,
+                  "A": 876.2884,
+                  "K": 1495.6334,
+                  "delta": 619.3449999999999
+                },
+                {
+                  "task": "pull_cube_tool",
+                  "seed": 5197,
+                  "A": 620.3467,
+                  "K": 614.711,
+                  "delta": -5.635700000000043
+                },
+                {
+                  "task": "pull_cube_tool",
+                  "seed": 7901,
+                  "A": 621.0903,
+                  "K": 587.7991,
+                  "delta": -33.2912
+                }
+              ],
+              "A": {
+                "mean": 705.9084666666668,
+                "min": 620.3467,
+                "max": 876.2884,
+                "sd": 147.55381898562754,
+                "se": 85.19023711130939,
+                "loo_min": 620.7185000000002,
+                "loo_max": 748.6893500000001
+              },
+              "K": {
+                "mean": 899.3811666666667,
+                "min": 587.7991,
+                "max": 1495.6334,
+                "sd": 516.5448740493349,
+                "se": 298.22732208090486,
+                "loo_min": 601.25505,
+                "loo_max": 1055.1722
+              },
+              "delta": {
+                "mean": 193.47269999999995,
+                "min": -33.2912,
+                "max": 619.3449999999999,
+                "sd": 369.07535626282333,
+                "se": 213.0857562895981,
+                "loo_min": -19.46345000000005,
+                "loo_max": 306.85464999999994
+              }
+            }
+          },
+          "overall": {
+            "n_tasks": 2,
+            "n_pairs": 6,
+            "task_weights": {
+              "peg_insertion_side": 0.5,
+              "pull_cube_tool": 0.5
+            },
+            "dispersion_unit": "task_mean",
+            "A": {
+              "mean": 1100.7709333333332,
+              "min": 705.9084666666668,
+              "max": 1495.6334,
+              "sd": 558.419855632094,
+              "se": 42.59511855565469,
+              "loo_min": 1058.1759499999998,
+              "loo_max": 1122.161375
+            },
+            "K": {
+              "mean": 1197.5072833333334,
+              "min": 899.3811666666667,
+              "max": 1495.6334,
+              "sd": 421.6139974876236,
+              "se": 149.11366104045243,
+              "loo_min": 1048.444225,
+              "loo_max": 1275.4028
+            },
+            "delta": {
+              "mean": 96.73634999999997,
+              "min": 0.0,
+              "max": 193.47269999999995,
+              "sd": 136.8058581444705,
+              "se": 106.54287814479905,
+              "loo_min": -9.731725000000026,
+              "loo_max": 153.42732499999997
+            }
+          }
+        }
+      }
+    },
+    "simulations": {
+      "progress": {
+        "horizon": 108.0,
+        "grid": [
+          0.0,
+          108.0
+        ],
+        "points": [
+          {
+            "x": 0.0,
+            "tasks": {
+              "peg_insertion_side": {
+                "n_pairs": 3,
+                "pairs": [
+                  {
+                    "task": "peg_insertion_side",
+                    "seed": 3107,
+                    "A": 0.0,
+                    "K": 0.0,
+                    "delta": 0.0
+                  },
+                  {
+                    "task": "peg_insertion_side",
+                    "seed": 5197,
+                    "A": 0.0,
+                    "K": 0.0,
+                    "delta": 0.0
+                  },
+                  {
+                    "task": "peg_insertion_side",
+                    "seed": 7901,
+                    "A": 0.0,
+                    "K": 0.0,
+                    "delta": 0.0
+                  }
+                ],
+                "A": {
+                  "mean": 0.0,
+                  "min": 0.0,
+                  "max": 0.0,
+                  "sd": 0.0,
+                  "se": 0.0,
+                  "loo_min": 0.0,
+                  "loo_max": 0.0
+                },
+                "K": {
+                  "mean": 0.0,
+                  "min": 0.0,
+                  "max": 0.0,
+                  "sd": 0.0,
+                  "se": 0.0,
+                  "loo_min": 0.0,
+                  "loo_max": 0.0
+                },
+                "delta": {
+                  "mean": 0.0,
+                  "min": 0.0,
+                  "max": 0.0,
+                  "sd": 0.0,
+                  "se": 0.0,
+                  "loo_min": 0.0,
+                  "loo_max": 0.0
+                }
+              },
+              "pull_cube_tool": {
+                "n_pairs": 3,
+                "pairs": [
+                  {
+                    "task": "pull_cube_tool",
+                    "seed": 3107,
+                    "A": 0.0,
+                    "K": 0.0,
+                    "delta": 0.0
+                  },
+                  {
+                    "task": "pull_cube_tool",
+                    "seed": 5197,
+                    "A": 0.0,
+                    "K": 0.0,
+                    "delta": 0.0
+                  },
+                  {
+                    "task": "pull_cube_tool",
+                    "seed": 7901,
+                    "A": 0.0,
+                    "K": 0.0,
+                    "delta": 0.0
+                  }
+                ],
+                "A": {
+                  "mean": 0.0,
+                  "min": 0.0,
+                  "max": 0.0,
+                  "sd": 0.0,
+                  "se": 0.0,
+                  "loo_min": 0.0,
+                  "loo_max": 0.0
+                },
+                "K": {
+                  "mean": 0.0,
+                  "min": 0.0,
+                  "max": 0.0,
+                  "sd": 0.0,
+                  "se": 0.0,
+                  "loo_min": 0.0,
+                  "loo_max": 0.0
+                },
+                "delta": {
+                  "mean": 0.0,
+                  "min": 0.0,
+                  "max": 0.0,
+                  "sd": 0.0,
+                  "se": 0.0,
+                  "loo_min": 0.0,
+                  "loo_max": 0.0
+                }
+              }
+            },
+            "overall": {
+              "n_tasks": 2,
+              "n_pairs": 6,
+              "task_weights": {
+                "peg_insertion_side": 0.5,
+                "pull_cube_tool": 0.5
+              },
+              "dispersion_unit": "task_mean",
+              "A": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sd": 0.0,
+                "se": 0.0,
+                "loo_min": 0.0,
+                "loo_max": 0.0
+              },
+              "K": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sd": 0.0,
+                "se": 0.0,
+                "loo_min": 0.0,
+                "loo_max": 0.0
+              },
+              "delta": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sd": 0.0,
+                "se": 0.0,
+                "loo_min": 0.0,
+                "loo_max": 0.0
+              }
+            }
+          },
+          {
+            "x": 108.0,
+            "tasks": {
+              "peg_insertion_side": {
+                "n_pairs": 3,
+                "pairs": [
+                  {
+                    "task": "peg_insertion_side",
+                    "seed": 3107,
+                    "A": 0.0,
+                    "K": 0.0,
+                    "delta": 0.0
+                  },
+                  {
+                    "task": "peg_insertion_side",
+                    "seed": 5197,
+                    "A": 0.0,
+                    "K": 0.0,
+                    "delta": 0.0
+                  },
+                  {
+                    "task": "peg_insertion_side",
+                    "seed": 7901,
+                    "A": 0.0,
+                    "K": 0.0,
+                    "delta": 0.0
+                  }
+                ],
+                "A": {
+                  "mean": 0.0,
+                  "min": 0.0,
+                  "max": 0.0,
+                  "sd": 0.0,
+                  "se": 0.0,
+                  "loo_min": 0.0,
+                  "loo_max": 0.0
+                },
+                "K": {
+                  "mean": 0.0,
+                  "min": 0.0,
+                  "max": 0.0,
+                  "sd": 0.0,
+                  "se": 0.0,
+                  "loo_min": 0.0,
+                  "loo_max": 0.0
+                },
+                "delta": {
+                  "mean": 0.0,
+                  "min": 0.0,
+                  "max": 0.0,
+                  "sd": 0.0,
+                  "se": 0.0,
+                  "loo_min": 0.0,
+                  "loo_max": 0.0
+                }
+              },
+              "pull_cube_tool": {
+                "n_pairs": 3,
+                "pairs": [
+                  {
+                    "task": "pull_cube_tool",
+                    "seed": 3107,
+                    "A": 0.5,
+                    "K": 0.0,
+                    "delta": -0.5
+                  },
+                  {
+                    "task": "pull_cube_tool",
+                    "seed": 5197,
+                    "A": 0.2,
+                    "K": 0.9,
+                    "delta": 0.7
+                  },
+                  {
+                    "task": "pull_cube_tool",
+                    "seed": 7901,
+                    "A": 0.6,
+                    "K": 0.8,
+                    "delta": 0.20000000000000007
+                  }
+                ],
+                "A": {
+                  "mean": 0.43333333333333335,
+                  "min": 0.2,
+                  "max": 0.6,
+                  "sd": 0.20816659994661327,
+                  "se": 0.12018504251546631,
+                  "loo_min": 0.35000000000000003,
+                  "loo_max": 0.55
+                },
+                "K": {
+                  "mean": 0.5666666666666668,
+                  "min": 0.0,
+                  "max": 0.9,
+                  "sd": 0.49328828623162474,
+                  "se": 0.2848001248439177,
+                  "loo_min": 0.40000000000000013,
+                  "loo_max": 0.8500000000000001
+                },
+                "delta": {
+                  "mean": 0.13333333333333333,
+                  "min": -0.5,
+                  "max": 0.7,
+                  "sd": 0.6027713773341707,
+                  "se": 0.348010216963685,
+                  "loo_min": -0.15,
+                  "loo_max": 0.44999999999999996
+                }
+              }
+            },
+            "overall": {
+              "n_tasks": 2,
+              "n_pairs": 6,
+              "task_weights": {
+                "peg_insertion_side": 0.5,
+                "pull_cube_tool": 0.5
+              },
+              "dispersion_unit": "task_mean",
+              "A": {
+                "mean": 0.21666666666666667,
+                "min": 0.0,
+                "max": 0.43333333333333335,
+                "sd": 0.3064129385141706,
+                "se": 0.06009252125773316,
+                "loo_min": 0.17500000000000002,
+                "loo_max": 0.275
+              },
+              "K": {
+                "mean": 0.2833333333333334,
+                "min": 0.0,
+                "max": 0.5666666666666668,
+                "sd": 0.400693842672377,
+                "se": 0.14240006242195885,
+                "loo_min": 0.20000000000000007,
+                "loo_max": 0.42500000000000004
+              },
+              "delta": {
+                "mean": 0.06666666666666667,
+                "min": 0.0,
+                "max": 0.13333333333333333,
+                "sd": 0.09428090415820634,
+                "se": 0.1740051084818425,
+                "loo_min": -0.075,
+                "loo_max": 0.22499999999999998
+              }
+            }
+          }
+        ],
+        "endpoint": {
+          "tasks": {
+            "peg_insertion_side": {
+              "n_pairs": 3,
+              "pairs": [
+                {
+                  "task": "peg_insertion_side",
+                  "seed": 3107,
+                  "A": 0.0,
+                  "K": 0.0,
+                  "delta": 0.0
+                },
+                {
+                  "task": "peg_insertion_side",
+                  "seed": 5197,
+                  "A": 0.0,
+                  "K": 0.0,
+                  "delta": 0.0
+                },
+                {
+                  "task": "peg_insertion_side",
+                  "seed": 7901,
+                  "A": 0.0,
+                  "K": 0.0,
+                  "delta": 0.0
+                }
+              ],
+              "A": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sd": 0.0,
+                "se": 0.0,
+                "loo_min": 0.0,
+                "loo_max": 0.0
+              },
+              "K": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sd": 0.0,
+                "se": 0.0,
+                "loo_min": 0.0,
+                "loo_max": 0.0
+              },
+              "delta": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sd": 0.0,
+                "se": 0.0,
+                "loo_min": 0.0,
+                "loo_max": 0.0
+              }
+            },
+            "pull_cube_tool": {
+              "n_pairs": 3,
+              "pairs": [
+                {
+                  "task": "pull_cube_tool",
+                  "seed": 3107,
+                  "A": 0.5,
+                  "K": 0.0,
+                  "delta": -0.5
+                },
+                {
+                  "task": "pull_cube_tool",
+                  "seed": 5197,
+                  "A": 0.2,
+                  "K": 0.9,
+                  "delta": 0.7
+                },
+                {
+                  "task": "pull_cube_tool",
+                  "seed": 7901,
+                  "A": 0.6,
+                  "K": 0.8,
+                  "delta": 0.20000000000000007
+                }
+              ],
+              "A": {
+                "mean": 0.43333333333333335,
+                "min": 0.2,
+                "max": 0.6,
+                "sd": 0.20816659994661327,
+                "se": 0.12018504251546631,
+                "loo_min": 0.35000000000000003,
+                "loo_max": 0.55
+              },
+              "K": {
+                "mean": 0.5666666666666668,
+                "min": 0.0,
+                "max": 0.9,
+                "sd": 0.49328828623162474,
+                "se": 0.2848001248439177,
+                "loo_min": 0.40000000000000013,
+                "loo_max": 0.8500000000000001
+              },
+              "delta": {
+                "mean": 0.13333333333333333,
+                "min": -0.5,
+                "max": 0.7,
+                "sd": 0.6027713773341707,
+                "se": 0.348010216963685,
+                "loo_min": -0.15,
+                "loo_max": 0.44999999999999996
+              }
+            }
+          },
+          "overall": {
+            "n_tasks": 2,
+            "n_pairs": 6,
+            "task_weights": {
+              "peg_insertion_side": 0.5,
+              "pull_cube_tool": 0.5
+            },
+            "dispersion_unit": "task_mean",
+            "A": {
+              "mean": 0.21666666666666667,
+              "min": 0.0,
+              "max": 0.43333333333333335,
+              "sd": 0.3064129385141706,
+              "se": 0.06009252125773316,
+              "loo_min": 0.17500000000000002,
+              "loo_max": 0.275
+            },
+            "K": {
+              "mean": 0.2833333333333334,
+              "min": 0.0,
+              "max": 0.5666666666666668,
+              "sd": 0.400693842672377,
+              "se": 0.14240006242195885,
+              "loo_min": 0.20000000000000007,
+              "loo_max": 0.42500000000000004
+            },
+            "delta": {
+              "mean": 0.06666666666666667,
+              "min": 0.0,
+              "max": 0.13333333333333333,
+              "sd": 0.09428090415820634,
+              "se": 0.1740051084818425,
+              "loo_min": -0.075,
+              "loo_max": 0.22499999999999998
+            }
+          }
+        },
+        "auc": {
+          "tasks": {
+            "peg_insertion_side": {
+              "n_pairs": 3,
+              "pairs": [
+                {
+                  "task": "peg_insertion_side",
+                  "seed": 3107,
+                  "A": 0.0,
+                  "K": 0.0,
+                  "delta": 0.0
+                },
+                {
+                  "task": "peg_insertion_side",
+                  "seed": 5197,
+                  "A": 0.0,
+                  "K": 0.0,
+                  "delta": 0.0
+                },
+                {
+                  "task": "peg_insertion_side",
+                  "seed": 7901,
+                  "A": 0.0,
+                  "K": 0.0,
+                  "delta": 0.0
+                }
+              ],
+              "A": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sd": 0.0,
+                "se": 0.0,
+                "loo_min": 0.0,
+                "loo_max": 0.0
+              },
+              "K": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sd": 0.0,
+                "se": 0.0,
+                "loo_min": 0.0,
+                "loo_max": 0.0
+              },
+              "delta": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sd": 0.0,
+                "se": 0.0,
+                "loo_min": 0.0,
+                "loo_max": 0.0
+              }
+            },
+            "pull_cube_tool": {
+              "n_pairs": 3,
+              "pairs": [
+                {
+                  "task": "pull_cube_tool",
+                  "seed": 3107,
+                  "A": 0.16574074074074077,
+                  "K": 0.0,
+                  "delta": -0.16574074074074077
+                },
+                {
+                  "task": "pull_cube_tool",
+                  "seed": 5197,
+                  "A": 0.07037037037037036,
+                  "K": 0.4703703703703704,
+                  "delta": 0.4
+                },
+                {
+                  "task": "pull_cube_tool",
+                  "seed": 7901,
+                  "A": 0.3444444444444444,
+                  "K": 0.5453703703703704,
+                  "delta": 0.200925925925926
+                }
+              ],
+              "A": {
+                "mean": 0.1935185185185185,
+                "min": 0.07037037037037036,
+                "max": 0.3444444444444444,
+                "sd": 0.13913250239823172,
+                "se": 0.08032818771264534,
+                "loo_min": 0.11805555555555557,
+                "loo_max": 0.2550925925925926
+              },
+              "K": {
+                "mean": 0.3385802469135803,
+                "min": 0.0,
+                "max": 0.5453703703703704,
+                "sd": 0.29560732010565255,
+                "se": 0.1706689658374224,
+                "loo_min": 0.23518518518518525,
+                "loo_max": 0.5078703703703704
+              },
+              "delta": {
+                "mean": 0.14506172839506173,
+                "min": -0.16574074074074077,
+                "max": 0.4,
+                "sd": 0.2869777915759268,
+                "se": 0.16568670521780565,
+                "loo_min": 0.017592592592592576,
+                "loo_max": 0.300462962962963
+              }
+            }
+          },
+          "overall": {
+            "n_tasks": 2,
+            "n_pairs": 6,
+            "task_weights": {
+              "peg_insertion_side": 0.5,
+              "pull_cube_tool": 0.5
+            },
+            "dispersion_unit": "task_mean",
+            "A": {
+              "mean": 0.09675925925925925,
+              "min": 0.0,
+              "max": 0.1935185185185185,
+              "sd": 0.1368382567296189,
+              "se": 0.04016409385632267,
+              "loo_min": 0.05902777777777778,
+              "loo_max": 0.1275462962962963
+            },
+            "K": {
+              "mean": 0.16929012345679015,
+              "min": 0.0,
+              "max": 0.3385802469135803,
+              "sd": 0.23941238856840827,
+              "se": 0.0853344829187112,
+              "loo_min": 0.11759259259259262,
+              "loo_max": 0.2539351851851852
+            },
+            "delta": {
+              "mean": 0.07253086419753087,
+              "min": 0.0,
+              "max": 0.14506172839506173,
+              "sd": 0.1025741318387893,
+              "se": 0.08284335260890283,
+              "loo_min": 0.008796296296296288,
+              "loo_max": 0.1502314814814815
+            }
+          }
+        }
+      },
+      "first": {
+        "horizon": 108.0,
+        "runs": [
+          {
+            "task": "peg_insertion_side",
+            "seed": 3107,
+            "arm": "A",
+            "time": 108.0,
+            "event": false,
+            "censored": true,
+            "horizon": 108.0
+          },
+          {
+            "task": "peg_insertion_side",
+            "seed": 3107,
+            "arm": "K",
+            "time": 108.0,
+            "event": false,
+            "censored": true,
+            "horizon": 108.0
+          },
+          {
+            "task": "peg_insertion_side",
+            "seed": 5197,
+            "arm": "A",
+            "time": 108.0,
+            "event": false,
+            "censored": true,
+            "horizon": 108.0
+          },
+          {
+            "task": "peg_insertion_side",
+            "seed": 5197,
+            "arm": "K",
+            "time": 108.0,
+            "event": false,
+            "censored": true,
+            "horizon": 108.0
+          },
+          {
+            "task": "peg_insertion_side",
+            "seed": 7901,
+            "arm": "A",
+            "time": 108.0,
+            "event": false,
+            "censored": true,
+            "horizon": 108.0
+          },
+          {
+            "task": "peg_insertion_side",
+            "seed": 7901,
+            "arm": "K",
+            "time": 108.0,
+            "event": false,
+            "censored": true,
+            "horizon": 108.0
+          },
+          {
+            "task": "pull_cube_tool",
+            "seed": 3107,
+            "arm": "A",
+            "time": 64.0,
+            "event": true,
+            "censored": false,
+            "horizon": 108.0
+          },
+          {
+            "task": "pull_cube_tool",
+            "seed": 3107,
+            "arm": "K",
+            "time": 108.0,
+            "event": false,
+            "censored": true,
+            "horizon": 108.0
+          },
+          {
+            "task": "pull_cube_tool",
+            "seed": 5197,
+            "arm": "A",
+            "time": 47.0,
+            "event": true,
+            "censored": false,
+            "horizon": 108.0
+          },
+          {
+            "task": "pull_cube_tool",
+            "seed": 5197,
+            "arm": "K",
+            "time": 28.0,
+            "event": true,
+            "censored": false,
+            "horizon": 108.0
+          },
+          {
+            "task": "pull_cube_tool",
+            "seed": 7901,
+            "arm": "A",
+            "time": 46.0,
+            "event": true,
+            "censored": false,
+            "horizon": 108.0
+          },
+          {
+            "task": "pull_cube_tool",
+            "seed": 7901,
+            "arm": "K",
+            "time": 27.0,
+            "event": true,
+            "censored": false,
+            "horizon": 108.0
+          }
+        ],
+        "event_rate": {
+          "tasks": {
+            "peg_insertion_side": {
+              "n_pairs": 3,
+              "pairs": [
+                {
+                  "task": "peg_insertion_side",
+                  "seed": 3107,
+                  "A": 0.0,
+                  "K": 0.0,
+                  "delta": 0.0
+                },
+                {
+                  "task": "peg_insertion_side",
+                  "seed": 5197,
+                  "A": 0.0,
+                  "K": 0.0,
+                  "delta": 0.0
+                },
+                {
+                  "task": "peg_insertion_side",
+                  "seed": 7901,
+                  "A": 0.0,
+                  "K": 0.0,
+                  "delta": 0.0
+                }
+              ],
+              "A": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sd": 0.0,
+                "se": 0.0,
+                "loo_min": 0.0,
+                "loo_max": 0.0
+              },
+              "K": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sd": 0.0,
+                "se": 0.0,
+                "loo_min": 0.0,
+                "loo_max": 0.0
+              },
+              "delta": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sd": 0.0,
+                "se": 0.0,
+                "loo_min": 0.0,
+                "loo_max": 0.0
+              }
+            },
+            "pull_cube_tool": {
+              "n_pairs": 3,
+              "pairs": [
+                {
+                  "task": "pull_cube_tool",
+                  "seed": 3107,
+                  "A": 1.0,
+                  "K": 0.0,
+                  "delta": -1.0
+                },
+                {
+                  "task": "pull_cube_tool",
+                  "seed": 5197,
+                  "A": 1.0,
+                  "K": 1.0,
+                  "delta": 0.0
+                },
+                {
+                  "task": "pull_cube_tool",
+                  "seed": 7901,
+                  "A": 1.0,
+                  "K": 1.0,
+                  "delta": 0.0
+                }
+              ],
+              "A": {
+                "mean": 1.0,
+                "min": 1.0,
+                "max": 1.0,
+                "sd": 0.0,
+                "se": 0.0,
+                "loo_min": 1.0,
+                "loo_max": 1.0
+              },
+              "K": {
+                "mean": 0.6666666666666666,
+                "min": 0.0,
+                "max": 1.0,
+                "sd": 0.5773502691896257,
+                "se": 0.3333333333333333,
+                "loo_min": 0.49999999999999994,
+                "loo_max": 1.0
+              },
+              "delta": {
+                "mean": -0.3333333333333333,
+                "min": -1.0,
+                "max": 0.0,
+                "sd": 0.5773502691896257,
+                "se": 0.3333333333333333,
+                "loo_min": -0.5,
+                "loo_max": 5.551115123125783e-17
+              }
+            }
+          },
+          "overall": {
+            "n_tasks": 2,
+            "n_pairs": 6,
+            "task_weights": {
+              "peg_insertion_side": 0.5,
+              "pull_cube_tool": 0.5
+            },
+            "dispersion_unit": "task_mean",
+            "A": {
+              "mean": 0.5,
+              "min": 0.0,
+              "max": 1.0,
+              "sd": 0.7071067811865476,
+              "se": 0.0,
+              "loo_min": 0.5,
+              "loo_max": 0.5
+            },
+            "K": {
+              "mean": 0.3333333333333333,
+              "min": 0.0,
+              "max": 0.6666666666666666,
+              "sd": 0.4714045207910317,
+              "se": 0.16666666666666666,
+              "loo_min": 0.24999999999999997,
+              "loo_max": 0.5
+            },
+            "delta": {
+              "mean": -0.16666666666666666,
+              "min": -0.3333333333333333,
+              "max": 0.0,
+              "sd": 0.23570226039551584,
+              "se": 0.16666666666666666,
+              "loo_min": -0.25,
+              "loo_max": 2.7755575615628914e-17
+            }
+          }
+        },
+        "restricted_time": {
+          "tasks": {
+            "peg_insertion_side": {
+              "n_pairs": 3,
+              "pairs": [
+                {
+                  "task": "peg_insertion_side",
+                  "seed": 3107,
+                  "A": 108.0,
+                  "K": 108.0,
+                  "delta": 0.0
+                },
+                {
+                  "task": "peg_insertion_side",
+                  "seed": 5197,
+                  "A": 108.0,
+                  "K": 108.0,
+                  "delta": 0.0
+                },
+                {
+                  "task": "peg_insertion_side",
+                  "seed": 7901,
+                  "A": 108.0,
+                  "K": 108.0,
+                  "delta": 0.0
+                }
+              ],
+              "A": {
+                "mean": 108.0,
+                "min": 108.0,
+                "max": 108.0,
+                "sd": 0.0,
+                "se": 0.0,
+                "loo_min": 108.0,
+                "loo_max": 108.0
+              },
+              "K": {
+                "mean": 108.0,
+                "min": 108.0,
+                "max": 108.0,
+                "sd": 0.0,
+                "se": 0.0,
+                "loo_min": 108.0,
+                "loo_max": 108.0
+              },
+              "delta": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sd": 0.0,
+                "se": 0.0,
+                "loo_min": 0.0,
+                "loo_max": 0.0
+              }
+            },
+            "pull_cube_tool": {
+              "n_pairs": 3,
+              "pairs": [
+                {
+                  "task": "pull_cube_tool",
+                  "seed": 3107,
+                  "A": 64.0,
+                  "K": 108.0,
+                  "delta": 44.0
+                },
+                {
+                  "task": "pull_cube_tool",
+                  "seed": 5197,
+                  "A": 47.0,
+                  "K": 28.0,
+                  "delta": -19.0
+                },
+                {
+                  "task": "pull_cube_tool",
+                  "seed": 7901,
+                  "A": 46.0,
+                  "K": 27.0,
+                  "delta": -19.0
+                }
+              ],
+              "A": {
+                "mean": 52.333333333333336,
+                "min": 46.0,
+                "max": 64.0,
+                "sd": 10.115993936995679,
+                "se": 5.840471822645077,
+                "loo_min": 46.5,
+                "loo_max": 55.5
+              },
+              "K": {
+                "mean": 54.333333333333336,
+                "min": 27.0,
+                "max": 108.0,
+                "sd": 46.47938611183815,
+                "se": 26.834886083438313,
+                "loo_min": 27.500000000000004,
+                "loo_max": 68.0
+              },
+              "delta": {
+                "mean": 2.0,
+                "min": -19.0,
+                "max": 44.0,
+                "sd": 36.373066958946424,
+                "se": 21.000000000000004,
+                "loo_min": -19.0,
+                "loo_max": 12.5
+              }
+            }
+          },
+          "overall": {
+            "n_tasks": 2,
+            "n_pairs": 6,
+            "task_weights": {
+              "peg_insertion_side": 0.5,
+              "pull_cube_tool": 0.5
+            },
+            "dispersion_unit": "task_mean",
+            "A": {
+              "mean": 80.16666666666667,
+              "min": 52.333333333333336,
+              "max": 108.0,
+              "sd": 39.36227748605114,
+              "se": 2.9202359113225387,
+              "loo_min": 77.25,
+              "loo_max": 81.75
+            },
+            "K": {
+              "mean": 81.16666666666667,
+              "min": 54.333333333333336,
+              "max": 108.0,
+              "sd": 37.94806392367805,
+              "se": 13.417443041719157,
+              "loo_min": 67.75,
+              "loo_max": 88.0
+            },
+            "delta": {
+              "mean": 1.0,
+              "min": 0.0,
+              "max": 2.0,
+              "sd": 1.4142135623730951,
+              "se": 10.500000000000002,
+              "loo_min": -9.5,
+              "loo_max": 6.25
+            }
+          }
+        }
+      }
+    }
+  },
+  "totals": {
+    "A": {
+      "heldout_wins": 21,
+      "heldout_count": 120,
+      "all_wall_s": 10931.782263,
+      "search_wall_s": 10143.089692,
+      "tokens": 44301297,
+      "writer_tokens": 0,
+      "writer_elapsed_s": 0,
+      "strategy_s": 0,
+      "fal_s": 0,
+      "fal_cost_usd": 0,
+      "generations": 0,
+      "paid_evaluations": 780,
+      "missing_usage": 0,
+      "interrupted_attempts": 0,
+      "rate_limits": 0
+    },
+    "K": {
+      "heldout_wins": 28,
+      "heldout_count": 120,
+      "all_wall_s": 38036.609934,
+      "search_wall_s": 37270.938964,
+      "tokens": 45398328,
+      "writer_tokens": 70266,
+      "writer_elapsed_s": 114.53215294200345,
+      "strategy_s": 97.05346739299875,
+      "fal_s": 1029.8011000000001,
+      "fal_cost_usd": 1.98,
+      "generations": 6,
+      "paid_evaluations": 801,
+      "missing_usage": 5,
+      "interrupted_attempts": 1,
+      "rate_limits": 5
+    }
+  },
+  "complete_usage": false,
+  "primary_difference_pp": 5.833333333333332,
+  "fal": {
+    "technical": [
+      {
+        "id": "pilotK",
+        "request_id": "01a2a3c7-6c0a-7db3-a6f6-809f46fa9e2a",
+        "cost_usd": 0.33
+      },
+      {
+        "id": "pilotToolK",
+        "request_id": "01a2a3d3-b956-7c70-8df3-c932cbc7c3dc",
+        "cost_usd": 0.33
+      }
+    ],
+    "scored": [
+      {
+        "id": "peg01K",
+        "request_id": "01a2a400-4bc4-7792-90aa-0243e7518a32",
+        "cost_usd": 0.33
+      },
+      {
+        "id": "tool01K",
+        "request_id": "01a2a420-f43d-70b1-bbf0-8f44e22d9a8e",
+        "cost_usd": 0.33
+      },
+      {
+        "id": "tool02K",
+        "request_id": "01a2a46f-9313-7be0-9356-383784f6ac0c",
+        "cost_usd": 0.33
+      },
+      {
+        "id": "peg02K",
+        "request_id": "01a2a489-f2fa-7443-abcd-6ed348c35097",
+        "cost_usd": 0.33
+      },
+      {
+        "id": "peg03K",
+        "request_id": "01a2a4e8-d4bf-7c00-9f6c-0d1d256333ad",
+        "cost_usd": 0.33
+      },
+      {
+        "id": "tool03K",
+        "request_id": "01a2a509-7046-7972-b339-a51aa563b34a",
+        "cost_usd": 0.33
+      }
+    ],
+    "technical_usd": 0.66,
+    "scored_usd": 1.98,
+    "total_usd": 2.64
+  }
+}

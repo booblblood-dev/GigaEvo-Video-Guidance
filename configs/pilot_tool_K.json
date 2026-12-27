@@ -1,0 +1,14 @@
+{
+  "agent_timeout": 1200,
+  "arm": "K",
+  "height": 544,
+  "mutants": 1,
+  "parallel": 2,
+  "pilot": true,
+  "pilot_seed": 973000,
+  "seed": 443,
+  "task": "pull_cube_tool",
+  "trial_calls": 4,
+  "trial_episodes": 3,
+  "width": 960
+}

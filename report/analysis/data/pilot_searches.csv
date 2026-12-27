@@ -1,0 +1,8 @@
+run,task,seed,attempts,children,best_dev,selected_dev,validation,heldout_wins,heldout_count,all_wall_s,generations
+Imagination_K/pilot/pilotA,peg_insertion_side,443,1,1,0.0,0.0,0.0,0,2,545.609758,0
+Imagination_K/pilot/pilotK,peg_insertion_side,443,1,1,0.0,0.0,0.0,0,2,753.19334,1
+Imagination_K/pilot/pilotToolK,pull_cube_tool,443,1,1,0.0,0.0,0.0,0,2,674.811556,1
+Imagination_CDG/pilot/tg02,pull_cube_tool,420,2,2,0.5,0.5,0.0,0,2,1340.257081,1
+Imagination_CDG/pilot/td02,peg_insertion_side,420,2,2,0.0,0.0,0.0,0,2,1255.995144,1
+Imagination_AB/pilot/pilotA,stack_cube,420,2,2,1.0,1.0,1.0,2,2,842.741938,0
+Imagination_AB/pilot/pilotB,peg_insertion_side,420,2,2,0.0,0.0,0.0,0,2,1156.544398,1

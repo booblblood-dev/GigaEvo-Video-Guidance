@@ -1,0 +1,14 @@
+* text=auto eol=lf
+*.mp4 binary
+*.png binary
+*.gz binary
+*.pdf binary
+*.jpg binary
+# The registered writer uses the CSV dialect's CRLF. Preserve signed snapshot bytes.
+data/results/searches.csv -text whitespace=cr-at-eol
+programs/** -text
+
+# Preserve the byte representation of research inputs and the template on checkout.
+minimax/** -text
+report/latex/** -text
+report/analysis/data/** -text

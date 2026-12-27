@@ -1,0 +1,1030 @@
+{
+  "starts": {
+    "heldout": {
+      "matching_all_six": 40,
+      "matching_pairs": 120,
+      "pairs": 120,
+      "scenes": 40
+    },
+    "validation": {
+      "matching_all_six": 20,
+      "matching_pairs": 60,
+      "pairs": 60,
+      "scenes": 20
+    }
+  },
+  "tasks": {
+    "peg_insertion_side": {
+      "A": {
+        "archive_gate": {
+          "better": 12,
+          "capped": 2,
+          "mixed": 2,
+          "same-drift": 1,
+          "worse": 1
+        },
+        "axis_aligned_final_section_fits": 0,
+        "by_seed": {
+          "3107": {
+            "axis_aligned_final_section_fits": 0,
+            "depth_required_mm": [
+              70.1343423128128,
+              109.16015565395355
+            ],
+            "failure_or_success": {
+              "box_contact_without_entry": 15,
+              "grasp_without_box_contact": 4,
+              "no_grasp_contact_or_entry": 1
+            },
+            "first_grasp_median_tick": 77,
+            "front_section_testable": 1,
+            "n": 20,
+            "peak_example": null,
+            "peak_in_channel_mm": null,
+            "side_clearance_mm": [
+              2.99999862909317,
+              3.0000004917383194
+            ]
+          },
+          "5197": {
+            "axis_aligned_final_section_fits": 0,
+            "depth_required_mm": [
+              70.1343423128128,
+              109.16015565395355
+            ],
+            "failure_or_success": {
+              "box_contact_without_entry": 8,
+              "center_entered_without_success": 6,
+              "grasp_without_box_contact": 6
+            },
+            "first_grasp_median_tick": 151.0,
+            "front_section_testable": 3,
+            "n": 20,
+            "peak_example": {
+              "id": "peg02A",
+              "required_mm": 105.08815258741379,
+              "scene": 7305
+            },
+            "peak_in_channel_mm": 4.328273236751556,
+            "side_clearance_mm": [
+              2.99999862909317,
+              3.0000004917383194
+            ]
+          },
+          "7901": {
+            "axis_aligned_final_section_fits": 0,
+            "depth_required_mm": [
+              70.1343423128128,
+              109.16015565395355
+            ],
+            "failure_or_success": {
+              "grasp_without_box_contact": 19,
+              "no_grasp_contact_or_entry": 1
+            },
+            "first_grasp_median_tick": 70,
+            "front_section_testable": 0,
+            "n": 20,
+            "peak_example": null,
+            "peak_in_channel_mm": null,
+            "side_clearance_mm": [
+              2.99999862909317,
+              3.0000004917383194
+            ]
+          }
+        },
+        "candidates_achieving_any_success": 0,
+        "depth_required_mm": [
+          70.1343423128128,
+          109.16015565395355
+        ],
+        "failure_or_success": {
+          "box_contact_without_entry": 23,
+          "center_entered_without_success": 6,
+          "grasp_without_box_contact": 29,
+          "no_grasp_contact_or_entry": 2
+        },
+        "first_development_wins": [
+          0,
+          0,
+          0
+        ],
+        "first_grasp_median_tick": 115.5,
+        "first_success_steps": [
+          null,
+          null,
+          null
+        ],
+        "front_section_testable": 4,
+        "n": 60,
+        "peak_example": {
+          "id": "peg02A",
+          "required_mm": 105.08815258741379,
+          "scene": 7305
+        },
+        "peak_in_channel_mm": 4.328273236751556,
+        "side_clearance_mm": [
+          2.99999862909317,
+          3.0000004917383194
+        ],
+        "steps_selected": [
+          6,
+          6,
+          5
+        ]
+      },
+      "K": {
+        "archive_gate": {
+          "better": 11,
+          "capped": 4,
+          "mixed": 1,
+          "same-rejected": 2
+        },
+        "axis_aligned_final_section_fits": 0,
+        "by_seed": {
+          "3107": {
+            "axis_aligned_final_section_fits": 0,
+            "depth_required_mm": [
+              70.1343423128128,
+              109.16015565395355
+            ],
+            "failure_or_success": {
+              "box_contact_without_entry": 3,
+              "center_entered_without_success": 7,
+              "grasp_without_box_contact": 5,
+              "no_grasp_contact_or_entry": 5
+            },
+            "first_grasp_median_tick": 126,
+            "front_section_testable": 0,
+            "n": 20,
+            "peak_example": {
+              "id": "peg01K",
+              "required_mm": 76.75968915224075,
+              "scene": 7317
+            },
+            "peak_in_channel_mm": 2.473577857017517,
+            "side_clearance_mm": [
+              2.99999862909317,
+              3.0000004917383194
+            ]
+          },
+          "5197": {
+            "axis_aligned_final_section_fits": 0,
+            "depth_required_mm": [
+              70.1343423128128,
+              109.16015565395355
+            ],
+            "failure_or_success": {
+              "box_contact_without_entry": 18,
+              "no_grasp_contact_or_entry": 2
+            },
+            "first_grasp_median_tick": 229.5,
+            "front_section_testable": 0,
+            "n": 20,
+            "peak_example": null,
+            "peak_in_channel_mm": null,
+            "side_clearance_mm": [
+              2.99999862909317,
+              3.0000004917383194
+            ]
+          },
+          "7901": {
+            "axis_aligned_final_section_fits": 0,
+            "depth_required_mm": [
+              70.1343423128128,
+              109.16015565395355
+            ],
+            "failure_or_success": {
+              "box_contact_without_entry": 11,
+              "grasp_without_box_contact": 6,
+              "no_grasp_contact_or_entry": 3
+            },
+            "first_grasp_median_tick": 75,
+            "front_section_testable": 0,
+            "n": 20,
+            "peak_example": null,
+            "peak_in_channel_mm": null,
+            "side_clearance_mm": [
+              2.99999862909317,
+              3.0000004917383194
+            ]
+          }
+        },
+        "candidates_achieving_any_success": 0,
+        "depth_required_mm": [
+          70.1343423128128,
+          109.16015565395355
+        ],
+        "failure_or_success": {
+          "box_contact_without_entry": 32,
+          "center_entered_without_success": 7,
+          "grasp_without_box_contact": 11,
+          "no_grasp_contact_or_entry": 10
+        },
+        "first_development_wins": [
+          0,
+          0,
+          0
+        ],
+        "first_grasp_median_tick": 129.0,
+        "first_success_steps": [
+          null,
+          null,
+          null
+        ],
+        "front_section_testable": 0,
+        "n": 60,
+        "peak_example": {
+          "id": "peg01K",
+          "required_mm": 76.75968915224075,
+          "scene": 7317
+        },
+        "peak_in_channel_mm": 2.473577857017517,
+        "side_clearance_mm": [
+          2.99999862909317,
+          3.0000004917383194
+        ],
+        "steps_selected": [
+          6,
+          6,
+          4
+        ]
+      },
+      "scenes": {
+        "by_config": {
+          "7300": {
+            "A": [
+              0,
+              0,
+              0
+            ],
+            "K": [
+              0,
+              0,
+              0
+            ],
+            "gain": 0
+          },
+          "7301": {
+            "A": [
+              0,
+              0,
+              0
+            ],
+            "K": [
+              0,
+              0,
+              0
+            ],
+            "gain": 0
+          },
+          "7302": {
+            "A": [
+              0,
+              0,
+              0
+            ],
+            "K": [
+              0,
+              0,
+              0
+            ],
+            "gain": 0
+          },
+          "7303": {
+            "A": [
+              0,
+              0,
+              0
+            ],
+            "K": [
+              0,
+              0,
+              0
+            ],
+            "gain": 0
+          },
+          "7304": {
+            "A": [
+              0,
+              0,
+              0
+            ],
+            "K": [
+              0,
+              0,
+              0
+            ],
+            "gain": 0
+          },
+          "7305": {
+            "A": [
+              0,
+              0,
+              0
+            ],
+            "K": [
+              0,
+              0,
+              0
+            ],
+            "gain": 0
+          },
+          "7306": {
+            "A": [
+              0,
+              0,
+              0
+            ],
+            "K": [
+              0,
+              0,
+              0
+            ],
+            "gain": 0
+          },
+          "7307": {
+            "A": [
+              0,
+              0,
+              0
+            ],
+            "K": [
+              0,
+              0,
+              0
+            ],
+            "gain": 0
+          },
+          "7308": {
+            "A": [
+              0,
+              0,
+              0
+            ],
+            "K": [
+              0,
+              0,
+              0
+            ],
+            "gain": 0
+          },
+          "7309": {
+            "A": [
+              0,
+              0,
+              0
+            ],
+            "K": [
+              0,
+              0,
+              0
+            ],
+            "gain": 0
+          },
+          "7310": {
+            "A": [
+              0,
+              0,
+              0
+            ],
+            "K": [
+              0,
+              0,
+              0
+            ],
+            "gain": 0
+          },
+          "7311": {
+            "A": [
+              0,
+              0,
+              0
+            ],
+            "K": [
+              0,
+              0,
+              0
+            ],
+            "gain": 0
+          },
+          "7312": {
+            "A": [
+              0,
+              0,
+              0
+            ],
+            "K": [
+              0,
+              0,
+              0
+            ],
+            "gain": 0
+          },
+          "7313": {
+            "A": [
+              0,
+              0,
+              0
+            ],
+            "K": [
+              0,
+              0,
+              0
+            ],
+            "gain": 0
+          },
+          "7314": {
+            "A": [
+              0,
+              0,
+              0
+            ],
+            "K": [
+              0,
+              0,
+              0
+            ],
+            "gain": 0
+          },
+          "7315": {
+            "A": [
+              0,
+              0,
+              0
+            ],
+            "K": [
+              0,
+              0,
+              0
+            ],
+            "gain": 0
+          },
+          "7316": {
+            "A": [
+              0,
+              0,
+              0
+            ],
+            "K": [
+              0,
+              0,
+              0
+            ],
+            "gain": 0
+          },
+          "7317": {
+            "A": [
+              0,
+              0,
+              0
+            ],
+            "K": [
+              0,
+              0,
+              0
+            ],
+            "gain": 0
+          },
+          "7318": {
+            "A": [
+              0,
+              0,
+              0
+            ],
+            "K": [
+              0,
+              0,
+              0
+            ],
+            "gain": 0
+          },
+          "7319": {
+            "A": [
+              0,
+              0,
+              0
+            ],
+            "K": [
+              0,
+              0,
+              0
+            ],
+            "gain": 0
+          }
+        },
+        "frequency_of_difference": {
+          "0": 20
+        },
+        "seen_at_least_once": {
+          "A": 0,
+          "K": 0
+        },
+        "solved_every_time": {
+          "A": 0,
+          "K": 0
+        },
+        "standard_ahead": 0,
+        "ties": 20,
+        "video_ahead": 0
+      }
+    },
+    "pull_cube_tool": {
+      "A": {
+        "archive_gate": {
+          "better": 8,
+          "capped": 6,
+          "mixed": 2,
+          "same-rejected": 2
+        },
+        "by_seed": {
+          "3107": {
+            "contact_median_ticks": 22.5,
+            "failure_or_success": {
+              "grasp_without_cube_contact": 6,
+              "no_grasp_or_cube_contact": 6,
+              "success": 1,
+              "tool_contact_short_of_goal": 7
+            },
+            "final_median": 0.8053942322731018,
+            "first_contact_median_tick": 206.0,
+            "initial_median": 0.8053945899009705,
+            "movement_median": 1.1920928955078125e-07,
+            "n": 20,
+            "steps_median_success": 35,
+            "wins_also_direct": 0,
+            "wins_grasp_and_contact": 1,
+            "wins_no_tool_contact": 0,
+            "with_tool_only": 1,
+            "within_5cm_after_failure": 0,
+            "wrong_way_after_contact": 3
+          },
+          "5197": {
+            "contact_median_ticks": 67,
+            "failure_or_success": {
+              "grasp_without_cube_contact": 5,
+              "no_grasp_or_cube_contact": 2,
+              "success": 11,
+              "tool_contact_short_of_goal": 2
+            },
+            "final_median": 0.5954146981239319,
+            "first_contact_median_tick": 140,
+            "initial_median": 0.8053945899009705,
+            "movement_median": 0.1305382251739502,
+            "n": 20,
+            "steps_median_success": 63,
+            "wins_also_direct": 0,
+            "wins_grasp_and_contact": 11,
+            "wins_no_tool_contact": 0,
+            "with_tool_only": 11,
+            "within_5cm_after_failure": 0,
+            "wrong_way_after_contact": 0
+          },
+          "7901": {
+            "contact_median_ticks": 66,
+            "failure_or_success": {
+              "grasp_without_cube_contact": 3,
+              "success": 9,
+              "tool_contact_short_of_goal": 8
+            },
+            "final_median": 0.7261336445808411,
+            "first_contact_median_tick": 194,
+            "initial_median": 0.8053945899009705,
+            "movement_median": 0.05511525273323059,
+            "n": 20,
+            "steps_median_success": 55,
+            "wins_also_direct": 3,
+            "wins_grasp_and_contact": 9,
+            "wins_no_tool_contact": 0,
+            "with_tool_only": 6,
+            "within_5cm_after_failure": 0,
+            "wrong_way_after_contact": 2
+          }
+        },
+        "candidates_achieving_any_success": 14,
+        "contact_median_ticks": 63.0,
+        "failure_or_success": {
+          "grasp_without_cube_contact": 14,
+          "no_grasp_or_cube_contact": 8,
+          "success": 21,
+          "tool_contact_short_of_goal": 17
+        },
+        "final_median": 0.7725238800048828,
+        "first_contact_median_tick": 187.0,
+        "first_development_wins": [
+          0,
+          0,
+          0
+        ],
+        "first_success_steps": [
+          3,
+          2,
+          2
+        ],
+        "initial_median": 0.8053945899009705,
+        "movement_median": 0.0019670426845550537,
+        "n": 60,
+        "steps_median_success": 55,
+        "steps_selected": [
+          3,
+          5,
+          5
+        ],
+        "wins_also_direct": 3,
+        "wins_grasp_and_contact": 21,
+        "wins_no_tool_contact": 0,
+        "with_tool_only": 18,
+        "within_5cm_after_failure": 0,
+        "wrong_way_after_contact": 5
+      },
+      "K": {
+        "archive_gate": {
+          "better": 7,
+          "capped": 6,
+          "mixed": 1,
+          "same-rejected": 2,
+          "worse": 2
+        },
+        "by_seed": {
+          "3107": {
+            "contact_median_ticks": 4.0,
+            "failure_or_success": {
+              "grasp_without_cube_contact": 1,
+              "no_grasp_or_cube_contact": 3,
+              "success": 3,
+              "tool_contact_short_of_goal": 13
+            },
+            "final_median": 0.8473457396030426,
+            "first_contact_median_tick": 124.5,
+            "initial_median": 0.8053945899009705,
+            "movement_median": -0.020672500133514404,
+            "n": 20,
+            "steps_median_success": 38,
+            "wins_also_direct": 0,
+            "wins_grasp_and_contact": 3,
+            "wins_no_tool_contact": 0,
+            "with_tool_only": 3,
+            "within_5cm_after_failure": 0,
+            "wrong_way_after_contact": 12
+          },
+          "5197": {
+            "contact_median_ticks": 18.0,
+            "failure_or_success": {
+              "grasp_without_cube_contact": 5,
+              "no_grasp_or_cube_contact": 2,
+              "success": 13
+            },
+            "final_median": 0.5900609791278839,
+            "first_contact_median_tick": 150.0,
+            "initial_median": 0.8053945899009705,
+            "movement_median": 0.15115618705749512,
+            "n": 20,
+            "steps_median_success": 39,
+            "wins_also_direct": 1,
+            "wins_grasp_and_contact": 12,
+            "wins_no_tool_contact": 1,
+            "with_tool_only": 12,
+            "within_5cm_after_failure": 0,
+            "wrong_way_after_contact": 0
+          },
+          "7901": {
+            "contact_median_ticks": 56,
+            "failure_or_success": {
+              "grasp_without_cube_contact": 1,
+              "no_grasp_or_cube_contact": 4,
+              "success": 12,
+              "tool_contact_short_of_goal": 3
+            },
+            "final_median": 0.5979887247085571,
+            "first_contact_median_tick": 154,
+            "initial_median": 0.8053945899009705,
+            "movement_median": 0.12388703227043152,
+            "n": 20,
+            "steps_median_success": 52.0,
+            "wins_also_direct": 3,
+            "wins_grasp_and_contact": 12,
+            "wins_no_tool_contact": 0,
+            "with_tool_only": 9,
+            "within_5cm_after_failure": 0,
+            "wrong_way_after_contact": 3
+          }
+        },
+        "candidates_achieving_any_success": 13,
+        "contact_median_ticks": 18,
+        "failure_or_success": {
+          "grasp_without_cube_contact": 7,
+          "no_grasp_or_cube_contact": 9,
+          "success": 28,
+          "tool_contact_short_of_goal": 16
+        },
+        "final_median": 0.7505751848220825,
+        "first_contact_median_tick": 143,
+        "first_development_wins": [
+          0,
+          3,
+          7
+        ],
+        "first_success_steps": [
+          5,
+          1,
+          1
+        ],
+        "initial_median": 0.8053945899009705,
+        "movement_median": 1.2516975402832031e-06,
+        "n": 60,
+        "steps_median_success": 42.5,
+        "steps_selected": [
+          5,
+          3,
+          4
+        ],
+        "wins_also_direct": 4,
+        "wins_grasp_and_contact": 27,
+        "wins_no_tool_contact": 1,
+        "with_tool_only": 24,
+        "within_5cm_after_failure": 0,
+        "wrong_way_after_contact": 15
+      },
+      "scenes": {
+        "by_config": {
+          "8300": {
+            "A": [
+              0,
+              0,
+              0
+            ],
+            "K": [
+              0,
+              0,
+              0
+            ],
+            "gain": 0
+          },
+          "8301": {
+            "A": [
+              0,
+              0,
+              0
+            ],
+            "K": [
+              0,
+              0,
+              0
+            ],
+            "gain": 0
+          },
+          "8302": {
+            "A": [
+              0,
+              1,
+              1
+            ],
+            "K": [
+              1,
+              1,
+              1
+            ],
+            "gain": 1
+          },
+          "8303": {
+            "A": [
+              0,
+              1,
+              0
+            ],
+            "K": [
+              0,
+              1,
+              1
+            ],
+            "gain": 1
+          },
+          "8304": {
+            "A": [
+              0,
+              0,
+              0
+            ],
+            "K": [
+              0,
+              1,
+              1
+            ],
+            "gain": 2
+          },
+          "8305": {
+            "A": [
+              0,
+              1,
+              0
+            ],
+            "K": [
+              0,
+              1,
+              1
+            ],
+            "gain": 1
+          },
+          "8306": {
+            "A": [
+              0,
+              0,
+              0
+            ],
+            "K": [
+              0,
+              0,
+              0
+            ],
+            "gain": 0
+          },
+          "8307": {
+            "A": [
+              0,
+              1,
+              1
+            ],
+            "K": [
+              0,
+              1,
+              1
+            ],
+            "gain": 0
+          },
+          "8308": {
+            "A": [
+              0,
+              1,
+              0
+            ],
+            "K": [
+              0,
+              1,
+              1
+            ],
+            "gain": 1
+          },
+          "8309": {
+            "A": [
+              0,
+              1,
+              1
+            ],
+            "K": [
+              1,
+              1,
+              1
+            ],
+            "gain": 1
+          },
+          "8310": {
+            "A": [
+              0,
+              1,
+              1
+            ],
+            "K": [
+              0,
+              1,
+              1
+            ],
+            "gain": 0
+          },
+          "8311": {
+            "A": [
+              0,
+              1,
+              1
+            ],
+            "K": [
+              0,
+              1,
+              1
+            ],
+            "gain": 0
+          },
+          "8312": {
+            "A": [
+              1,
+              1,
+              1
+            ],
+            "K": [
+              0,
+              1,
+              1
+            ],
+            "gain": -1
+          },
+          "8313": {
+            "A": [
+              0,
+              0,
+              0
+            ],
+            "K": [
+              0,
+              0,
+              0
+            ],
+            "gain": 0
+          },
+          "8314": {
+            "A": [
+              0,
+              0,
+              0
+            ],
+            "K": [
+              0,
+              0,
+              0
+            ],
+            "gain": 0
+          },
+          "8315": {
+            "A": [
+              0,
+              0,
+              1
+            ],
+            "K": [
+              0,
+              0,
+              0
+            ],
+            "gain": -1
+          },
+          "8316": {
+            "A": [
+              0,
+              0,
+              0
+            ],
+            "K": [
+              0,
+              0,
+              0
+            ],
+            "gain": 0
+          },
+          "8317": {
+            "A": [
+              0,
+              1,
+              0
+            ],
+            "K": [
+              0,
+              1,
+              1
+            ],
+            "gain": 1
+          },
+          "8318": {
+            "A": [
+              0,
+              0,
+              1
+            ],
+            "K": [
+              0,
+              1,
+              0
+            ],
+            "gain": 0
+          },
+          "8319": {
+            "A": [
+              0,
+              1,
+              1
+            ],
+            "K": [
+              1,
+              1,
+              1
+            ],
+            "gain": 1
+          }
+        },
+        "frequency_of_difference": {
+          "-1": 2,
+          "0": 10,
+          "1": 7,
+          "2": 1
+        },
+        "seen_at_least_once": {
+          "A": 13,
+          "K": 13
+        },
+        "solved_every_time": {
+          "A": 1,
+          "K": 3
+        },
+        "standard_ahead": 2,
+        "ties": 10,
+        "video_ahead": 8
+      }
+    }
+  }
+}

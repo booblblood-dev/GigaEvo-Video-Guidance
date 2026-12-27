@@ -1,0 +1,55 @@
+{
+  "endpoint_id": "kling/v4.5-preview/image-to-video",
+  "events": {
+    "peg01K": {
+      "catalog_unit_price_usd": "0.246",
+      "cost_total_usd": "0.330009",
+      "output_units": "1.3415",
+      "request_id_sha256": "bc6f3e9ae3693460afe4714dfd987517f2eb5c77563d846e6970e94abaa0fd3c"
+    },
+    "peg02K": {
+      "catalog_unit_price_usd": "0.246",
+      "cost_total_usd": "0.330009",
+      "output_units": "1.3415",
+      "request_id_sha256": "507341a6f062dcd56e0b6a361d7735af276d081f257c26aad7845ae9f74917ee"
+    },
+    "peg03K": {
+      "catalog_unit_price_usd": "0.246",
+      "cost_total_usd": "0.330009",
+      "output_units": "1.3415",
+      "request_id_sha256": "608b247a05f7fd0f15194aa2e74cc12d139927313a3c952d627d2fad458f70af"
+    },
+    "pilotK": {
+      "catalog_unit_price_usd": "0.246",
+      "cost_total_usd": "0.330009",
+      "output_units": "1.3415",
+      "request_id_sha256": "9c831bacc0ac6c8d19180c66b3044337923d47b7cd9bd2de8d0c026699cdb093"
+    },
+    "pilotToolK": {
+      "catalog_unit_price_usd": "0.246",
+      "cost_total_usd": "0.330009",
+      "output_units": "1.3415",
+      "request_id_sha256": "1b91f0768fb1173230520ba1efc1f3eb9ddd78f62482877d57219ae494d939cb"
+    },
+    "tool01K": {
+      "catalog_unit_price_usd": "0.246",
+      "cost_total_usd": "0.330009",
+      "output_units": "1.3415",
+      "request_id_sha256": "252ded70b554808126f45dc6babbb8286a7def71bb954c435f60ca75bbe13e57"
+    },
+    "tool02K": {
+      "catalog_unit_price_usd": "0.246",
+      "cost_total_usd": "0.330009",
+      "output_units": "1.3415",
+      "request_id_sha256": "f6e03cdc821f9deb9db188cd85de8db967d3f71ce984202a3fda535954a30886"
+    },
+    "tool03K": {
+      "catalog_unit_price_usd": "0.246",
+      "cost_total_usd": "0.330009",
+      "output_units": "1.3415",
+      "request_id_sha256": "cac7f7eadbebacce774906ad5011492db0ad620d74f7b1af8aa3aa93937a4398"
+    }
+  },
+  "source": "https://api.fal.ai/v1/models/billing-events",
+  "total_usd": "2.640072"
+}

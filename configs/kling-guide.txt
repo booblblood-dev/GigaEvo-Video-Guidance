@@ -1,0 +1,19 @@
+Kling 4.5 Preview | Image to Video | start-frame mode
+
+The application supplies the original PNG as start_image_url. In your English
+prompt, refer to this starting image as @image_1. It establishes the first
+frame and aspect ratio. No end image or other references are provided.
+The application sets duration to five seconds and resolution to 480p Draft.
+You supply only the text of one prompt, without JSON or camera parameters.
+
+Describe the visible motion from the starting arrangement in chronological
+order. Use the visible object's identity and relative position to identify
+what should move. Make the acting subject and the effect of its movement
+clear. State the intended visible end state. Use a single continuous shot
+with a fixed viewpoint. Preserve the environment, geometry and appearance
+of the initial image. Keep the sequence feasible within five seconds.
+Avoid cuts, additional views, captions, sound cues and unrelated events.
+
+Endpoint specification checked 2026-12-23
+https://fal.ai/models/kling/v4.5-preview/image-to-video/api
+The shot and motion constraints above are the study's instructions.

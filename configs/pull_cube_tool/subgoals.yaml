@@ -1,0 +1,24 @@
+# Standard tracker predicates for tie-breaking. Neither intermediate term gates success.
+task_id: PullCubeTool
+objective: Use the tool to pull the cube into reach.
+success: ManiSkill PullCubeTool-v1 evaluate()[success]
+stable_steps: 2
+subgoals:
+  - name: tool_held
+    description: The tool is held between the gripper fingers.
+    kind: grasped
+    args: {obj: l_shape_tool, scale: 0.2}
+    requires: []
+    category: grasp
+  - name: tool_contacts_cube
+    description: The tool physically contacts the cube.
+    kind: touching
+    args: {obj: l_shape_tool, target: cube, scale: 0.3}
+    requires: []
+    category: transport
+  - name: success
+    description: Official cube proximity test.
+    kind: success
+    args: {terms: [tool_held, tool_contacts_cube]}
+    requires: []
+    category: place

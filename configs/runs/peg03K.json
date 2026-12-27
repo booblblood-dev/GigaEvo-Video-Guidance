@@ -1,0 +1,13 @@
+{
+  "agent_timeout": 1200,
+  "arm": "K",
+  "height": 544,
+  "mutants": 6,
+  "parallel": 10,
+  "pilot": false,
+  "seed": 7901,
+  "task": "peg_insertion_side",
+  "trial_calls": 4,
+  "trial_episodes": 3,
+  "width": 960
+}

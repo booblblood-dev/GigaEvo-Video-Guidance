@@ -1,0 +1,74 @@
+\section{Experiments}
+\label{sec:experiments}
+\subsection{Benchmarks and observations}
+\label{sec:bench}
+
+We study two manipulation tasks in ManiSkill 3.0.1 \citep{maniskill3}. We chose tasks that require different interactions after grasping. A Franka Panda must use a tool to move another object or align a peg with a narrow opening.
+
+\textbf{\href{https://maniskill.readthedocs.io/en/latest/_modules/mani_skill/envs/tasks/tabletop/pull_cube_tool.html}{\tool{}-v1}.}
+The robot uses an L-shaped tool to pull a cube toward the robot base. The starting positions of the tool and cube vary.
+The simulator reports success when the horizontal distance from the cube to the base falls below 0.60\,m.
+The simulator also counts a direct push that brings the cube within reach.
+We therefore also report a stricter measure of tool use.
+In addition to reaching the target, the cube must touch the tool at least once while the robot holds it.
+No part of the robot may touch the cube directly at any point in the episode.
+
+\textbf{\href{https://maniskill.readthedocs.io/en/latest/_modules/mani_skill/envs/tasks/tabletop/peg_insertion_side.html}{\peg{}-v1}.}
+The robot grasps a peg and inserts it sideways into a square channel with 3\,mm of clearance on each side.
+The peg dimensions, the initial poses of the peg and box, and the position of the opening vary across scenes.
+The center of the leading face must lie inside the channel and reach a depth of at least half the peg length minus 15\,mm.
+We record grasps, channel entries and insertion depth separately.
+
+\textbf{Observations and actions.}
+The controller receives calibrated $128\times128$ RGB-D images from a fixed camera, joint positions and velocities, and the end-effector pose.
+For insertion, it also receives RGB-D images from a wrist camera.
+The controller specifies a change in end-effector position and orientation and issues a gripper command.
+Episodes last up to 100 control steps at 20\,Hz and end on success.
+A separate camera supplies images to the coding agent and video generator.
+The controller has no access to ground-truth object poses, contact measurements or subgoal scores.
+
+\subsection{Research questions}
+\label{sec:questions}
+
+\textbf{RQ1.} Can a single generated video demonstration and a preliminary plan make the early stages of evolutionary search for robot control programs more efficient?
+
+\textbf{RQ2.} Does the module increase the success rate of the selected programs for a fixed number of mutation attempts?
+
+\textbf{RQ3.} How robust are the results to changes in the initial configuration of the environment?
+
+\textbf{RQ4.} Can a locally deployed video model reproduce the gains of the proposed approach? How does performance vary with the way we integrate demonstrations into the search?
+
+\subsection{Search budget and evaluation}
+\label{sec:protocol}
+
+\textbf{Paired searches.}
+We run GigaEvo-Robotics \citep{gigaevorobotics} with and without the Kling 4.5 module (\srref{sec:startup}). We pair searches by task and seed (3107, 5197 and 7901).
+Each run starts from the same initial program and maintains its own archives.
+The coding agent is GPT-6.1 Sol with medium reasoning effort.
+We allow six mutation attempts per search and 1,200 seconds per editing session.
+The agent can test draft programs up to four times per session on one to three development scenes per test.
+Planning uses part of the first session. Prompt writing and video generation take additional time.
+
+\textbf{Early progress (RQ1).}
+We evaluate the first program the agent submits on all ten development scenes.
+We also compare the best success rate observed at a common budget of simulator episodes.
+This includes programs that the search subsequently discards.
+We count the initial evaluation, draft simulations, evaluations of submitted programs and rechecks. Reusing cached results consumes no additional episodes.
+
+\textbf{Final programs (RQ2).}
+We use the \href{https://arxiv.org/html/2612.02290v2\#S3.SS7}{GigaEvo-Robotics selection procedure} with a shortlist of one. After six attempts, we select the highest-ranked program across both archives by development success, breaking ties first by subgoal progress. We run this program on ten validation scenes, freeze it and test it on 20 held-out scenes. The three disjoint sets are shared across searches for each task.
+For each pair, we subtract the held-out success rate under standard search from that obtained with the module.
+Our prespecified primary measure averages the paired differences over seeds and gives the two tasks equal weight.
+
+\textbf{New configurations (RQ3).}
+We evaluate the six selected \tool{} programs on the same 100 new scenes without further edits (600 episodes).
+To assess how the gain depends on scene selection, we resample the recorded results 20,000 times.
+Each time, we draw 100 scenes with replacement, keep all six outcomes for each scene together and recompute the difference in success rates.
+The central 95\% of these differences gives our bootstrap interval \citep{bootstrap}.
+
+\textbf{Transfer to local generation (RQ4).}
+Can we retain the gain from the Kling 4.5 module on \tool{} without paying for each video?
+We first consider a single demonstration generated locally by MiniMax H3 before the first mutation.
+We then examine three ways to use failed executions to guide later edits.
+We keep the tasks, scenes, seeds and mutation budget fixed, with three searches per task for each variant and the control.
+We use a separate control because the software and agent instructions differ between the two series.

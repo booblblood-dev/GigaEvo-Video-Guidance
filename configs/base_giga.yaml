@@ -1,0 +1,59 @@
+# Loaded only by profile_giga.py. Both arms use the same search profile.
+mode: isolated
+required_sandbox: landlock+seccomp
+sim: maniskill
+robot: panda_wristcam
+pool_config: configs/cluster/ab.local.yaml
+pool_config_local: configs/cluster/ab.local.yaml
+pool_max_jobs: 1
+concurrency: 1
+knowledge:
+  snapshot: K0
+  mode: frozen
+  include_unpublished: false
+  skills: false
+  skill_access: false
+  library: false
+  library_search: false
+  starting_bank: none
+  seed_insights: none
+  writeback: false
+  exchange:
+    enabled: false
+seed:
+  recipe: fixed
+  dir: tasks/maniskill/seed_planner
+arena: false
+diagnosis: true
+visual_analysis: false
+feedback:
+  mode: strict
+services: false
+motion_every: 5
+phase_cutoff: false
+dev_extension: false
+final_eval:
+  protocol: configs/eval_protocols/known_asset_variable_pose.yaml
+  top_k: 1
+coding_agent:
+  provider: codex
+  model: gpt-6.1-sol
+  effort: medium
+  auth_mode: subscription
+  confinement: linux-docker
+  slots_per_run: 1
+overrides:
+  - guidance=none
+  # The launcher checks retrieval independently before Hydra composes the group.
+  - mutation_operator.insights.retrieval.enabled=false
+  - mutation_operator.insights=null
+  - mutation_operator.capabilities.enabled=false
+  - mutation_operator.stall.enabled=false
+  - mutation_operator.diagnosis.images=auto
+  - coding_agent.env_passthrough=[CODEX_HOME]
+  - evolution_engine.fitness_threshold=null
+  - max_consecutive_mutation_failures=16
+  - evaluation.stage_timeout_s=12000
+  - evaluation.attempt_deadline_s=3000
+  - evaluation_client.poll_s=2
+  - dag_timeout=14000

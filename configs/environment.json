@@ -1,0 +1,83 @@
+{
+  "architecture": "x86_64",
+  "codex": "codex-cli 0.178.0",
+  "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+  "docker": "29.1.3 / 29.1.3",
+  "executables": {
+    "bash": {
+      "bytes": 1446024,
+      "sha256": "bc5945feb8bd26203ebfafea5ce1878bb2e32cb8fb50ab7ae395cfb1e1aaaef1"
+    },
+    "codex": {
+      "bytes": 308552632,
+      "sha256": "fd1a66f8a2b9da897fab5da8918ed8fa34c821e16ab15c1ecf3dc82dce89d3f4"
+    },
+    "docker": {
+      "bytes": 31369824,
+      "sha256": "7ed12b00293d64742419a6601ae97960a367a0ce97c88b06e3278cc0a409557b"
+    },
+    "engine-python": {
+      "bytes": 8014048,
+      "sha256": "665275d9e92ca17f6d04903b20c235ff1071d121c0a920ce1e08b6f234c7091a"
+    },
+    "environment.sh": {
+      "bytes": 406,
+      "sha256": "182e18621b1d3f19eed5e30a85a4d1d3665d63f60cf4d2ca884f89b773ca9600"
+    },
+    "ffmpeg": {
+      "bytes": 172692552,
+      "sha256": "0d709a0bed1a43f24cd2c420878c63afea4580671b6949ad19ed124572f3bc3d"
+    },
+    "git": {
+      "bytes": 4066232,
+      "sha256": "2aec6b5c6b431d8d8dee3ef02158dc01547392f57c6255a27c6d77ecacd2308a"
+    },
+    "launcher-python": {
+      "bytes": 14792920,
+      "sha256": "6f95b6ad5629c8976b64ef0b8d3a06d48882afea8ae812d455bd6bed772605dc"
+    },
+    "uv": {
+      "bytes": 38861440,
+      "sha256": "e930174cfb1365088be3adfe0c11fc34bf7416696210a38d696fc028c9b0d001"
+    },
+    "worker-python": {
+      "bytes": 14792920,
+      "sha256": "6f95b6ad5629c8976b64ef0b8d3a06d48882afea8ae812d455bd6bed772605dc"
+    }
+  },
+  "font_sha256": "c805f9436dbc268644c1d9584f01a601a653e028e08fd74b9b949f6cf8304d88",
+  "gpu": "NVIDIA GeForce RTX 5080, 16303 MiB, 621.47",
+  "image": "sha256:2875cccf82e8a99ec5e2febdd1bcfd3caaadf26ea8d4c05383b91400a90c819a",
+  "kernel": "6.6.87.2-microsoft-standard-WSL2",
+  "logical_cpus": 32,
+  "os_packages": [
+    "git=1:2.43.0-1ubuntu7.5",
+    "libegl-mesa0:amd64=25.2.8-0ubuntu0.24.04.5",
+    "libseccomp2:amd64=2.5.5-1ubuntu3.1",
+    "libvulkan1:amd64=1.3.275.0-1build1",
+    "mesa-vulkan-drivers:amd64=25.2.8-0ubuntu0.24.04.5"
+  ],
+  "python": {
+    "engine": {
+      "file": "packages-engine.lock",
+      "packages": 174,
+      "sha256": "c784e694116595c5685611f635e4464b003d1096f9347bc83b085596e4f8aa1a",
+      "version": "3.12.3"
+    },
+    "launcher": {
+      "file": "packages-launcher.lock",
+      "packages": 210,
+      "sha256": "16f2c8a3ce0ce53b10ed3e98d0632be9a8a8f0ec65bc1b3853929504014cd369",
+      "version": "3.11.18"
+    },
+    "worker": {
+      "file": "packages-worker.lock",
+      "packages": 107,
+      "sha256": "ee9b42b0a9f4e540ca6b01411532615a1b01487e4dbb47ae7b3759802eb652c0",
+      "version": "3.11.18"
+    }
+  },
+  "robotics_tree": "a4892570d89c844f0f46d1aff04f50b15b3f08a0",
+  "system": "Ubuntu 24.04.5 LTS",
+  "windows_python": "Python 3.13.12"
+}

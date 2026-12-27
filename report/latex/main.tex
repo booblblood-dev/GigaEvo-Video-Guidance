@@ -1,0 +1,94 @@
+% English research preprint. The ICML 2027 style files are unchanged.
+\documentclass{article}
+\usepackage[T1]{fontenc}
+\usepackage{microtype,graphicx,booktabs,amsmath,amssymb}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage[hyperfootnotes=false]{hyperref}
+\newcommand{\theHalgorithm}{\arabic{algorithm}}
+\usepackage[preprint]{icml2027}
+\usepackage{bookmark}
+\input{figures/style}
+\newcommand{\tool}{PullCubeTool}
+\newcommand{\peg}{PegInsertionSide}
+\newcommand{\sr}{\mathrm{SR}}
+\newcommand{\srref}[1]{Section~\ref{#1}}
+\newcommand{\appref}[1]{Appendix~\ref{#1}}
+\newcommand{\figref}[1]{Figure~\ref{#1}}
+\newcommand{\tabref}[1]{Table~\ref{#1}}
+\newcommand{\tikzpart}[1]{\input{figures/#1}}
+\icmltitlerunning{One Generated Video Before the First Mutation}
+\makeatletter
+\g@addto@macro{\UrlBreaks}{\do\-\do\0\do\1\do\2\do\3\do\4\do\5\do\6\do\7\do\8\do\9}
+\urlstyle{same}
+\newcommand{\tabrows}[1]{\@@input tables/#1.tex }
+% The preprint has a named author and no affiliation footnote.
+\renewcommand{\printAffiliationsAndNotice}[1]{%
+  \global\icml@noticeprintedtrue
+  {\let\thefootnote\relax
+   \footnotetext{\hspace*{-\footnotesep}\Notice@String}}}
+\newcommand{\openingfigure}{%
+  \begin{minipage}{\textwidth}
+  \def\@captype{figure}
+  \captionsetup{hypcap=false}
+  \centering
+  \tikzpart{teaser}
+  \caption{\textbf{The editor can reject a motion depicted in a generated demonstration.}
+  Top, four frames shown to the editor from a Kling clip conditioned on the initial image of development scene 8100.
+  Bottom, the program after edit three of search 5197 executes a low pull in scene 8101.
+  The rows show different configurations over 5.00 and 2.05 seconds, respectively.}
+  \label{fig:teaser}
+  \end{minipage}}
+\makeatother
+% Preserve the preprint date of the approved first page across time zones.
+\renewcommand{\today}{December 27, 2026}
+\begin{document}
+\hypersetup{pdfauthor={Nikita Protopopov},pdfsubject={Evolutionary robot programming with a single generated demonstration}}
+\input{sections/navigation}
+\twocolumn[
+  \icmltitle{Can One Generated Video Guide Evolutionary Robot Programming?}
+  \icmlkeywords{robot manipulation, program synthesis, evolutionary search, video generation}
+  % Place the single byline between the title rule and Figure 1.
+  \vskip -0.3in
+  \nointerlineskip
+  \vbox to 0.4in{\vfil\hbox to \textwidth{\hfil\large\icmlauthor{Nikita Protopopov}{}\hfil}\vfil}
+  \nointerlineskip
+  \openingfigure
+  \vskip 0.18in
+]
+\printAffiliationsAndNotice{}
+\brokenpenalty=10000
+\clubpenalty=6500
+\widowpenalty=6500
+\input{sections/00-abstract}
+\input{sections/01-introduction}
+% The approved opening occupies the first three pages.
+\newpage
+\input{sections/02-related-work}
+\par
+\input{sections/03-method}
+\clearpage
+\input{figures/results-style}
+\input{sections/04-experiments}
+\begin{figure*}[t]
+\centering
+\tikzpart{versions}
+\caption{\textbf{The first three edits with the Kling 4.5 module (search seed 5197).}
+Each frame shows the end of an execution on development scene 8101. The labels give the final horizontal distance from the cube to the robot base and elapsed simulation time. Only the third edit brought the cube within 0.60\,m.}
+\label{fig:versions}
+\end{figure*}
+\newpage
+\input{sections/05-results}
+\clearpage
+\input{sections/06-discussion}
+\input{sections/07-failures}
+\input{sections/08-conclusions}
+\clearpage
+\hypertarget{openingreferences}{}
+\enlargethispage{-121pt}
+\bibliography{references}
+\bibliographystyle{icml2027}
+\clearpage
+\onecolumn
+\input{sections/09-appendix}
+\end{document}

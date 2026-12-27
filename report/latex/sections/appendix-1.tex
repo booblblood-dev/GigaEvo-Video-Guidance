@@ -1,0 +1,43 @@
+\textbf{Choice of benchmarks.}
+We first used \textit{StackCube} and \textit{StackPyramid} to check the search loop. On \textit{StackPyramid}, the two programs selected in a preliminary comparison both passed all ten validation scenes under the native criterion. We therefore looked for tasks that could distinguish programs even after a successful grasp. In \tool{}, the robot has to position the far end of the tool behind the cube to pull it. In \peg{}, the controller must align two objects and maintain that alignment during insertion. Both tasks provide binary outcomes in ManiSkill3 \citep{maniskill3} and allow us to identify where progress stops. The stacking runs used different settings and are excluded from all comparisons.
+
+\begin{table}[!ht]
+\caption{\textbf{Scene assignments.} The first development scene supplies the initial image for the main comparison. Each row uses disjoint sets of configuration seeds. The three search seeds are 3107, 5197 and 7901.}
+\centering\small
+\label{tab:splits}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Task & Development & Validation & Held out & Additional test\\
+\midrule
+\tool{}-v1 & 8100--8109 & 8200--8209 & 8300--8319 & 100 new scenes\\
+\peg{}-v1 & 7100--7109 & 7200--7209 & 7300--7319 & ---\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{Sources of information.}
+We fix the splits and restrict access by role (Tables~\ref{tab:splits} and~\ref{tab:access}). Both series start from the same GigaEvo-Robotics source tree (\texttt{a4892570d89c}) before the study-specific changes. The search uses a fixed initial program, one coding agent per run and separate archives. We disable web access, cross-run exchange and access to the reusable skill library. Each mutation can use feedback from its own search. The simulator scores every program independently of how closely its motions resemble the video.
+
+\begin{table}[!ht]
+\caption{\textbf{Information available to each component.} The middle two rows describe successive stages of the first editing session with the module. Standard search enters the editing stage immediately.}
+\centering\small
+\label{tab:access}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}p{0.211\textwidth}p{0.742\textwidth}@{}}
+\toprule
+Component & Inputs and access\\
+\midrule
+Prompt writer & Public task description, first RGB frame and guidelines for prompting Kling.\\
+Video generator & Original RGB image and the English prompt written in a separate session.\\
+Agent during planning & Task, initial image and 24 generated frames. The agent cannot yet read the code, ordinary diagnostics or the prompt written for the video model.\\
+Agent during editing & Parent code, recorded execution, permitted diagnostics, mutation history and trial runs. During the first edit with the module, the plan and generated frames remain in context.\\
+Controller & Calibrated RGB-D observations, joint positions and velocities, and end-effector pose.\\
+Evaluator & Full simulator state for success predicates, contact measurements and subgoal scores.\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{The first mutation.}
+The original camera image has resolution $960\times544$. Kling 4.5 Preview returned 121 frames at $848\times480$ and 24 frames per second. We sample the frames nearest to 24 equally spaced timestamps including both endpoints and present them on six sheets. All six sessions recorded a plan through \texttt{qd-strategy} before receiving the code. The ordinary image files matched across each pair. The control received them as attachments, whereas the agent with the module opened them after planning. File access alone cannot establish what the agent inferred.
+
+\textbf{Program selection.}
+We use the paired archive update of GigaEvo-Robotics \citep{gigaevorobotics}. On each scene, the evaluator compares success, the fraction of subgoals completed and progress toward the next subgoal, in that order. A proposal that improves some scenes and regresses on others may enter the novelty archive. After six attempts we rank the programs retained in both archives by development success, subgoal completion, progress, fewer execution errors and recency. Only the top program proceeds to validation. Each frozen program is tested once per held-out scene. The original test sets are shared across series. The 100 additional scenes are separate from all three original sets.

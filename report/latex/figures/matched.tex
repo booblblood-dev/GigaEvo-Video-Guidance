@@ -1,0 +1,12 @@
+\begin{tikzpicture}[chart]
+\path[use as bounding box] (0,0) rectangle (484,122);
+\foreach \x/\src in {79/v1-044,242/v2-044,405/v3-044}{
+  \node at (\x,61) {\snapshot{157}{\src}};
+}
+\node[heavy] at (79,114) {1. First grasp and pull};
+\node[heavy] at (242,114) {2. Lower placement};
+\node[heavy] at (405,114) {3. Wider strip and lateral offset};
+\node[key] at (79,8) {Height $+10$\,mm \quad Offset $0$};
+\node[key] at (242,8) {Height $-20$\,mm \quad Offset $0$};
+\node[key] at (405,8) {Height $-20$\,mm \quad Offset $-40$\,mm};
+\end{tikzpicture}

@@ -1,0 +1,60 @@
+{
+  "archive": "aa9889db1726a2c51a8bd8808641f2c46e193a7ddab488bbd7628c49dcbba51b",
+  "audit": {
+    "children": 1,
+    "cost_usd": 0.33,
+    "exposures": {
+      "paired": 1
+    },
+    "files_checked": 567,
+    "generated": 1,
+    "id": "pilotToolK",
+    "images_attached": 7,
+    "mounts": 2,
+    "mutations": 1,
+    "passed": true,
+    "physical_episode_attempts": 16,
+    "pilot": true,
+    "rate_limit_retries": 0,
+    "real_images_opened": 12,
+    "request_id": "01a2a3d3-b956-7c70-8df3-c932cbc7c3dc",
+    "sessions": 1,
+    "synthetic_tiles": 24,
+    "visible_files_inspected": 33
+  },
+  "checked_sources": "eceae3ac31c4c4c93a23c48bb94287d181b406cd91944fd5551f06b14a220ba2",
+  "delivery": {
+    "calls": 1,
+    "clips": 1,
+    "cost_usd": 0.33,
+    "delivery_checked": true,
+    "interruptions": 0,
+    "native_images": 7,
+    "paired_steps": [
+      1
+    ],
+    "real_files_available": 12,
+    "request_id": "01a2a3d3-b956-7c70-8df3-c932cbc7c3dc",
+    "steps": 1,
+    "strategy_saved": true,
+    "writer_calls": 1
+  },
+  "executed_sources": "eceae3ac31c4c4c93a23c48bb94287d181b406cd91944fd5551f06b14a220ba2",
+  "id": "pilotToolK",
+  "initial_frame": "5b69f734129f2197a9ef6f0284ad250d8a0f98e8d94ba7306ed401ef1ed61f80",
+  "media": "9bfa14b06d887540a548554d960f9f6e5ee343690830f2da9c060f935841a607",
+  "mount_checks": 2,
+  "normalized": {
+    "hook_without_arm": {
+      "height": 544,
+      "seed": 443,
+      "task": "pull_cube_tool",
+      "width": 960
+    },
+    "pool": "92608527d9aa5989cd4d8f31e1a1be97b0929495de60d44d410e66823c010364",
+    "profile": "c56fd3e08df7d9369ac6ad1115f7c23d60bbd9dc16c11acde1f938bd52be541f",
+    "seed": "d14fa609767ba96a8cd65e99c3d9725ae3e8c54e9e0dc00d2390fec744019748",
+    "task": "c23d3015175af279446f6669da077d42065730f2fa62f33c7e5a97cf2f466d4c",
+    "tree_sha256": "0780c17101cd3d30729b0177faecd4c925fe6f19eb565ff5fb0adf70187d77e3"
+  }
+}

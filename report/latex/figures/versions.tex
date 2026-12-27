@@ -1,0 +1,18 @@
+\begin{tikzpicture}[chart]
+\path[use as bounding box] (0,0) rectangle (484,97);
+\foreach \x/\src in {109/v0-119,216/v1-119,323/v2-119,430/v3-049}{
+ \node at (\x,48) {\snapshot{105}{\src}};
+}
+\draw[slate,line width=1.5bp] (1,18.6) -- (1,77.4);
+\node[heavy,anchor=west,text=slate] at (6,59) {Executed};
+\node[key,anchor=west] at (6,47) {ManiSkill};
+\node[key,anchor=west] at (6,35) {Scene 8101};
+\node[heavy] at (109,88) {Initial program};
+\node[heavy] at (216,88) {1. Grasp and pull};
+\node[heavy] at (323,88) {2. Lower the hook};
+\node[heavy] at (430,88) {3. Shift the hook};
+\node[key] at (109,8) {0.849\,m at 5.00\,s};
+\node[key] at (216,8) {0.855\,m at 5.00\,s};
+\node[key] at (323,8) {0.872\,m at 5.00\,s};
+\node[heavy,text=teal] at (430,8) {0.575\,m at 2.05\,s};
+\end{tikzpicture}

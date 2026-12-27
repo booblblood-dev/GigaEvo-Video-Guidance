@@ -1,0 +1,9 @@
+task,seed,pilot,sample_count,frames,strategy_before_code,same_session,paired_start_identical,writer_s,fal_s,plan_raw_s,cost_total_usd
+peg_insertion_side,443,True,24,121,True,True,True,16.5122,136.0181,21.8547,0.330009
+pull_cube_tool,443,True,24,121,True,True,,17.554,141.0192,16.2381,0.330009
+peg_insertion_side,3107,False,24,121,True,True,True,16.0553,157.0216,19.3795,0.330009
+peg_insertion_side,5197,False,24,121,True,True,True,16.4156,193.0342,17.9258,0.330009
+peg_insertion_side,7901,False,24,121,True,True,True,28.7922,179.2866,16.2666,0.330009
+pull_cube_tool,3107,False,24,121,True,True,True,19.3471,162.0246,14.6726,0.330009
+pull_cube_tool,5197,False,24,121,True,True,True,21.4099,175.1909,14.8347,0.330009
+pull_cube_tool,7901,False,24,121,True,True,True,12.4256,161.1552,13.9743,0.330009

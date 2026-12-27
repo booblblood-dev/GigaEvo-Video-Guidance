@@ -1,0 +1,10 @@
+\begin{tikzpicture}[chart]
+\path[use as bounding box] (0,0) rectangle (484,63);
+\foreach \x/\src in {109/direct-0,216/direct-26,323/direct-47,430/direct-59}{
+ \node at (\x,31.5) {\snapshot{105}{\src}};
+}
+\draw[slate,line width=1.5bp] (1,2.1) -- (1,60.9);
+\node[heavy,anchor=west,text=slate] at (6,42.5) {Executed};
+\node[key,anchor=west] at (6,30.5) {ManiSkill};
+\node[key,anchor=west] at (6,18.5) {Seed 5197};
+\end{tikzpicture}

@@ -1,0 +1,39 @@
+{
+  "base_repeats": 3,
+  "kling": {
+    "duration": 5,
+    "endpoint_id": "kling/v4.5-preview/image-to-video",
+    "price_cap_usd": 0.33,
+    "requests": 8,
+    "resolution": "480p",
+    "scored_requests": 6,
+    "technical_requests": 2,
+    "total_cap_usd": 2.64
+  },
+  "order": [
+    "peg01AK",
+    "tool01KA",
+    "tool02AK",
+    "peg02KA",
+    "peg03AK",
+    "tool03KA"
+  ],
+  "search_seeds": [
+    3107,
+    5197,
+    7901
+  ],
+  "settings": {
+    "agent_timeout": 1200,
+    "height": 544,
+    "mutants": 6,
+    "parallel": 10,
+    "trial_calls": 4,
+    "trial_episodes": 3,
+    "width": 960
+  },
+  "tasks": [
+    "peg_insertion_side",
+    "pull_cube_tool"
+  ]
+}

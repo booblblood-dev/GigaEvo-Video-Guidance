@@ -1,0 +1,2 @@
+robot_capabilities: [arm, gripper, rgbd_camera]
+object_categories: [tool, cube]

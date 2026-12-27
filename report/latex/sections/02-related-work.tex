@@ -1,0 +1,23 @@
+\section{Related Work}
+\label{sec:related}
+
+\textbf{Evolutionary program search.}
+In AlphaEvolve, language models revise code using feedback from automated evaluators \citep{alphaevolve}.
+In robotics, evolutionary search can modify the reward function used to train a policy, as in Eureka \citep{eureka}, or the controller itself, as in ASPIRE \citep{aspire}.
+We compare standard GigaEvo-Robotics \citep{gigaevorobotics} with a variant in which the agent reviews a generated demonstration and plans its first edit before reading the code.
+The initial controller, evaluation procedure, and selection rule remain the same.
+
+\textbf{Demonstrations for robot programming.}
+A demonstration can help specify what counts as success and show how to achieve it.
+RAPID uses a human demonstration and a task description to infer a testable specification and reconstruct a simulation environment for verifying programs \citep{rapid}.
+ENCORE gives the coding agent access to recorded trajectories and the timing of gripper actions \citep{encore}.
+In our setting, the simulator and the success criterion are given.
+We ask whether an automatically generated example can help the agent devise a strategy without a human demonstration or a verified trajectory.
+
+\textbf{From generated video to robot motion.}
+UniPi uses an inverse dynamics model to infer actions from a generated sequence of frames \citep{unipi}.
+Gen2Act conditions a robot policy on a generated video of a person performing the task \citep{gen2act}.
+In our approach, the coding agent can decide which parts of the motion to use.
+For example, the agent questioned the upright tool orientation in \figref{fig:teaser} and proposed pulling with the hook close to the table.
+At evaluation time the controller receives only the robot's observations.
+We evaluate whether the program completes the task, even if it follows a different trajectory.

@@ -1,0 +1,4 @@
+{
+  "peg_insertion_side": "Pick up the orange-white peg and insert its orange end sideways into the randomized box hole. Success is ManiSkill PegInsertionSide-v1 evaluate()[success], not grasping or approaching alone. Peg size, hole offset and initial peg/box poses vary. Only RGB-D and robot proprioception are available to the planner.",
+  "pull_cube_tool": "Use the red L-shaped tool within reach to pull the distant blue cube into the robot's reach. ManiSkill PullCubeTool-v1 succeeds when the cube is less than 0.6 m from the robot base in the horizontal plane. The initial placements vary. Only RGB-D and robot proprioception are available to the planner."
+}

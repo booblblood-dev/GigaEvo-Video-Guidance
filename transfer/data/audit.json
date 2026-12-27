@@ -1,0 +1,107 @@
+{
+  "activation_calls_to_models": 0,
+  "all_fair_sandboxes": true,
+  "all_pixels_checked": true,
+  "all_ticks_checked": true,
+  "decoded_frames": 54899,
+  "distinct_initial_rgb": 100,
+  "episodes": 600,
+  "episodes_sha256": "e02f3b0b4d037c2ce5ae24828dc0d238b20bae665bb5f6d68d6c7c072c15774f",
+  "extra_fal_cost_usd": 0,
+  "journal_sha256": "80fd26d679288439858614c16c6dd2e8c0e1ed14f459cc5feb5f0bb5bb11dd28",
+  "programs": {
+    "tool01A": {
+      "checkpoints": 100,
+      "elapsed_s": 155.9408,
+      "id": "tool01A",
+      "outcomes": {
+        "success": 22,
+        "task_failure": 78
+      },
+      "request_id": "ev-b8bf121b1e7b9cd2e08060aa",
+      "request_sha256": "79ca592698ca7924e182893d9b9ac25f9188be4a15c5c5eda1ada8aa166001c9",
+      "result_sha256": "02fd11315d6596dae598ee24cd1111a972a43832be0fbfff888486d134ce8113",
+      "verified_frames": 10489,
+      "verified_table_sha256": "2d4371bdb001357ad2b3f1672ee893b424a23657379b391c0f9fc95af421d534",
+      "verified_videos": 100
+    },
+    "tool01K": {
+      "checkpoints": 100,
+      "elapsed_s": 170.7183,
+      "id": "tool01K",
+      "outcomes": {
+        "success": 17,
+        "task_failure": 83
+      },
+      "request_id": "ev-e0b9895f8bda890e149a4955",
+      "request_sha256": "ef20053c28a3593413c552464b8aa3de8701a35c20daac3cf91b4db71b3cf186",
+      "result_sha256": "4a0a93d8ae90c08d40bf591a81f449dcd419e6070a5ee59e10ad46d257f734da",
+      "verified_frames": 10726,
+      "verified_table_sha256": "0a5e5fed84307ba9b5486b5ac3f668fbf49fb22ad3b740095ef2cb9ba8075538",
+      "verified_videos": 100
+    },
+    "tool02A": {
+      "checkpoints": 100,
+      "elapsed_s": 148.7875,
+      "id": "tool02A",
+      "outcomes": {
+        "success": 51,
+        "task_failure": 49
+      },
+      "request_id": "ev-4ba6f25122b7a546c2c9f650",
+      "request_sha256": "cf0dba5ed3b48c24e5aecc187d002bf97412a0b980cb651c34466449a4830925",
+      "result_sha256": "0928dc9d71826a2fc84a0227e2f86515d8f56333e14c5d2fd171d2f525685437",
+      "verified_frames": 8998,
+      "verified_table_sha256": "00c9a9693663a2144c60804a1649e02888e3df3e1174341ffbb8107b26221f3e",
+      "verified_videos": 100
+    },
+    "tool02K": {
+      "checkpoints": 100,
+      "elapsed_s": 130.662,
+      "id": "tool02K",
+      "outcomes": {
+        "success": 75,
+        "task_failure": 25
+      },
+      "request_id": "ev-1c517019ce3916dc69924629",
+      "request_sha256": "d99d441a90d67063bd369f1d2203847ccdf00b2de2da75e45286d74f64e0923d",
+      "result_sha256": "0a6706a8cf77945c91d9b9630beed857b43387a55b450fe881f372f8efb9789d",
+      "verified_frames": 6666,
+      "verified_table_sha256": "d4f4405022562f6dd80d61a7b7ab791ab5ed8cc1e76115a164991863346f0c72",
+      "verified_videos": 100
+    },
+    "tool03A": {
+      "checkpoints": 100,
+      "elapsed_s": 157.2473,
+      "id": "tool03A",
+      "outcomes": {
+        "success": 49,
+        "task_failure": 51
+      },
+      "request_id": "ev-790782b90441993a335a022c",
+      "request_sha256": "a8384290afb3ac51a220b7da682bf7d16a3f87d8f4a3e5dc4a3222036bbb2cbd",
+      "result_sha256": "500bb1c51b4258944bfd3c34ec51d1e2b793ec8ef3fea4396d25a35214349c03",
+      "verified_frames": 9721,
+      "verified_table_sha256": "59f9368464a109923b80ed3b5f3a74d0a3202b1dafcac7050b787bf6f1ae12d3",
+      "verified_videos": 100
+    },
+    "tool03K": {
+      "checkpoints": 100,
+      "elapsed_s": 144.0212,
+      "id": "tool03K",
+      "outcomes": {
+        "success": 65,
+        "task_failure": 35
+      },
+      "request_id": "ev-3c21a9c11c16b290e9a5c960",
+      "request_sha256": "3017358eede8ec72575d15087f6089c26afeb317398aed7ec03d7480fa031612",
+      "result_sha256": "00e8589ce289a91537ff436e42079d642293bec297317d19af644bb83c365f7d",
+      "verified_frames": 8299,
+      "verified_table_sha256": "91dc69082d7be85f96c53c16beaecb47b2824579d013f084ac4e2ba66064395b",
+      "verified_videos": 100
+    }
+  },
+  "protocol_sha256": "f2eb3fdf5764d091aab4e199e102c97c9f567acce6d21dd939a32ac8e2e5fcc4",
+  "same_initial_rgb_all_six": 100,
+  "videos": 600
+}

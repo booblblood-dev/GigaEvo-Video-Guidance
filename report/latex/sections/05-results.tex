@@ -1,0 +1,152 @@
+\section{Results}
+\label{sec:results}
+\subsection{RQ1. Early progress in the search}
+\label{sec:rq1}
+
+After one mutation, programs found with the Kling 4.5 module solved 10 of 30 \tool{} development episodes, compared with none for standard search (\tabref{tab:kling}). The first edit could already use feedback from draft executions. Neither procedure solved a \peg{} development scene.
+
+\begin{figure}[!ht]
+\centering
+\tikzpart{curve}
+\caption{\textbf{Search progress on \tool{}.}
+We average the best success rate so far over three searches per condition. We stop at 108 episodes, the length of the shortest search across the two tasks.}
+\label{fig:curve}
+\end{figure}
+
+\begin{table}[!ht]
+\caption{\textbf{From first edit to test on \tool{}.}
+We report results with and without the Kling 4.5 module. The first three rows use ten development scenes per search.}
+\label{tab:kling}
+\centering\small
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Stage & Standard search & With the module & $\Delta$ (pp)\\
+\midrule
+\tabrows{kling}
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{What changed in the first edit?}
+The initial program never brought the tool into contact with the cube.
+After one edit, the grasped tool touched the cube in 22 of 30 episodes under standard search and 21 of 30 with the module.
+Only the latter programs brought the cube within reach. All ten successes met the stricter criterion.
+
+
+\textbf{Progress at a fixed simulation budget.}
+With the module, two searches solved three and seven scenes on the first edit.
+Their standard counterparts first succeeded on the second edit.
+At seed 3107 the order reversed. Standard search first succeeded on edit three and search with the module on edit five.
+After 108 simulator episodes, the mean best development success rate was 43.33\% under standard search and 56.67\% with the module (\figref{fig:curve}).
+
+\begin{figure*}[t]
+\centering
+\tikzpart{scene-map}
+\caption{\textbf{Which new \tool{} scenes do the programs solve?}
+(a) Each column corresponds to one configuration shared by the six programs. We sort scenes by how many programs found with the module solved them. The seed order is the same in both groups.
+(b) Counts of scenes solved by at least one, at least two or all three programs in each group.}
+\label{fig:map}
+\end{figure*}
+
+\textbf{From a proposed motion to a working program.}
+We examine seed 5197, which had the largest gain on new scenes (\figref{fig:versions}).
+The agent questioned the upright tool orientation in the video and proposed keeping the hook close to the table (\figref{fig:teaser}).
+The first edit under standard search also used the hook. Both programs commanded a 36\,cm pull. They placed the hook differently before pulling.
+
+With the module, the first program grasped the shaft, placed the hook beyond the cube and pulled. It made contact on all ten development scenes and solved three.
+The second edit lowered the placement target by 30\,mm and solved five.
+The third edit changed two lines of code. It widened the strip of red points used to locate the crossbar from 25 to 60\,mm and shifted the lateral target by 40\,mm.
+This version solved nine scenes.
+
+On scene 8101, the sampled gripper positions for versions two and three agree through action 20. By action 30 they differ laterally by 42\,mm.
+The second version ended with the cube 0.872\,m from the base. The third reached 0.575\,m in 41 steps.
+The novelty archive retained this version despite lower intermediate scores on three scenes. The remaining three edits all started from version two. Two matched the nine successes of version three, but neither entered the archive. The search selected version three.
+
+\subsection{RQ2. Success after six mutation attempts}
+\label{sec:rq2}
+
+With equal weight on the two tasks, held-out success increased from 17.50\% to 23.33\%, a gain of 5.83 percentage points.
+The entire gain came from \tool{} (+11.67 points).
+Standard search solved 21 of 60 episodes (35.00\%) and search with the module solved 28 (46.67\%).
+Each of the three programs found with the module solved two or three more scenes than its paired control.
+Requiring contact with the grasped tool and excluding direct contact reduced the counts to 18 and 24, respectively.
+On \peg{}, both procedures scored 0/60.
+
+\textbf{Where did the insertion attempts stop?}
+The robot grasped the peg in 58 of 60 episodes under standard search and 50 of 60 with the module. The tip entered the channel in six and seven episodes, respectively.
+The deepest entries reached 4.33 and 2.47\,mm on scenes requiring 105.09 and 76.76\,mm, respectively.
+
+
+
+\textbf{Cost of a single demonstration.}
+Generating six clips with Kling 4.5 cost \$1.98 in video fees, or \$0.33 per search. Prompt writing and generation took 19 and 171 seconds on average, respectively.
+Across the five uninterrupted pairs, mean elapsed time per search including final evaluation rose from 29.89 to 33.56 minutes, weighting the tasks equally.
+We excluded one pair from the timing comparison because a quota limit interrupted the fifth edit with the module at seed 7901. This search selected edit four. Omitting the pair from the success analysis changes the two-task gain from 5.83 to 5.00 points.
+
+\subsection{RQ3. Performance on new configurations}
+\label{sec:rq3}
+
+\begin{table}[!ht]
+\caption{\textbf{Successes by search seed on \tool{}.}
+Each program ran on 20 original and 100 new test scenes. The last column gives the change on the new scenes in percentage points.}
+\label{tab:pairs}
+\centering\small
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Original (20)} & \multicolumn{2}{c}{New (100)} & \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Seed & \shortstack[r]{Standard\\search} & \shortstack[r]{With the\\module} & \shortstack[r]{Standard\\search} & \shortstack[r]{With the\\module} & $\Delta$ (pp)\\
+\midrule
+\tabrows{pairs}
+\bottomrule
+\end{tabular*}
+\end{table}
+
+On the 100 new \tool{} scenes, the same six programs achieved 122/300 successes (40.67\%) under standard search and 157/300 (52.33\%) with the module.
+The mean difference remained 11.67 percentage points.
+The 95\% bootstrap interval was $[5.67,18.00]$ points for these six programs. It measures uncertainty over scenes, holding the search outcomes fixed.
+The stricter criterion gave 114 and 145 successes, a difference of 10.33 points.
+
+\textbf{One pair reversed its ranking.}
+At seed 3107, the program found with the module solved two more scenes on the original test and five fewer on the new test (\tabref{tab:pairs}).
+The other two pairs gained 24 and 16 successes.
+Of the 300 paired comparisons, 58 favored the program found with the module and 23 favored the control.
+
+\textbf{Where did the additional successes occur?}
+At least one program solved the task on 71 scenes under standard search and 75 with the module (\figref{fig:map}).
+The largest difference arose in the number of scenes that at least two programs could solve, which increased from 37 to 65.
+With the module, the program from seed 5197 solved all 75 scenes. Most of the gain came from more programs solving the same scenes.
+
+\textbf{How often did contact lead to success?}
+In 183 of the 300 matched comparisons, both programs touched the cube with the grasped tool. Standard search yielded 111 successes in these episodes and search with the module yielded 146. In the other 117 pairs each group succeeded eleven times. This analysis groups episodes by observed behavior and cannot establish why the programs differed.
+
+\begin{figure*}[t]
+\centering
+\tikzpart{paired}
+\caption{\textbf{The same two programs succeed on different scenes.}
+We show two new \tool{} scenes for the pair of programs selected at seed 7901. The left column shows the initial state. The remaining columns show the last frame of each execution. Distances are measured from the cube to the robot base in the horizontal plane. Success requires a distance below 0.60\,m.}
+\label{fig:paired}
+\end{figure*}
+
+\newpage
+\textbf{Does the gain depend on the initial distance?}
+We order the 100 scenes by the initial distance from the cube to the base. On the nearer half, standard search solved 91 of 150 episodes and search with the module solved 109. On the farther half, these counts fell to 31 and 48. Thus the two halves contributed almost equally to the gain, with 18 and 17 additional successes, respectively. Neither group succeeded on the six most distant scenes of the original test. We used the shortest of these six distances as a cutoff. On the 27 new scenes beyond it, standard search solved 11 of 81 episodes and search with the module solved 13.
+
+Distance alone does not determine the outcome. In \figref{fig:paired}, the two starting distances differ by only 8\,mm. In the first scene both programs grasped the tool and touched the cube with it. Only the program found with the module pulled the cube within reach. In the second scene this program failed to grasp the tool, while the standard program completed the pull.
+
+\textbf{How sensitive is the result to the search seed?}
+The pair at seed 5197 contributed 24 of the 35 additional successes. Without this pair, the gain fell to 5.50 percentage points. Omitting the pair at seed 3107 or 7901 instead gave 20.00 or 9.50 points, respectively. All three estimates favor the module, but the magnitude depends on which searches we include.
+
+\newpage
+\textbf{How long did a successful pull take?}
+Both programs succeeded in 99 of the 300 paired comparisons. On this subset, mean execution time in the simulator fell from 2.54 to 2.18 seconds. The program found with the module finished earlier in 59 cases and later in 33. The other seven pairs took the same number of steps. This comparison excludes failures and measures simulated motion time separately from the time spent searching for a program.
+
+\textbf{Does the stricter criterion change the ranking?}
+Requiring tool use left the direction of all three comparisons unchanged. At seeds 3107, 5197 and 7901, the differences were $-9$, $+22$ and $+18$ successes per 100 scenes, respectively (\appref{app:outcomes}).
+
+\subsection{RQ4. Transfer to local video generation}
+\label{sec:rq4}
+
+Can a single locally generated video reproduce the gain on \tool{}? With MiniMax H3 the selected programs solved 28 of 60 held-out episodes, compared with 31 for their own control. The agent received the frames together with the code and diagnostics, without the separate planning stage used with Kling 4.5.
+
+We also tested three ways to use a failed execution. Editing the recording yielded 30 successes, generating from its first frame yielded 31, and revising the prompt and the program together yielded 18. All four variants took longer than their control. None exceeded the local control under the official criterion (\appref{app:local}).

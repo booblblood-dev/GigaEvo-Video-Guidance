@@ -1,0 +1,32 @@
+{
+  "tasks": [
+    "peg_insertion_side",
+    "pull_cube_tool"
+  ],
+  "base_repeats": 3,
+  "search_seeds": [
+    3107,
+    5197,
+    7901
+  ],
+  "order": [
+    "peg01CDG",
+    "tool01GDC",
+    "tool02DCG",
+    "peg02DGC",
+    "peg03GCD",
+    "tool03CGD"
+  ],
+  "settings": {
+    "width": 960,
+    "height": 544,
+    "steps": 12,
+    "first_reference": true,
+    "reference_weight": null,
+    "mutants": 6,
+    "parallel": 10,
+    "agent_timeout": 1200,
+    "trial_calls": 4,
+    "trial_episodes": 3
+  }
+}

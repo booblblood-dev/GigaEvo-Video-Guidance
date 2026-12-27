@@ -1,0 +1,13 @@
+id,passed,files,media,frames,code_steps,writer_calls,fal_calls,paired_steps,inspected,native_images,strategy,interruptions
+peg01A,true,3682,169,20230,6,0,0,[],218,108,false,0
+peg01K,true,3689,164,19392,6,1,1,[1],229,97,true,0
+tool01K,true,3849,174,19837,6,1,1,[1],242,97,true,0
+tool01A,true,3504,164,17510,6,0,0,[],235,108,false,0
+tool02A,true,3657,172,17966,6,0,0,[],212,108,false,0
+tool02K,true,3338,167,13318,6,1,1,[1],196,97,true,0
+peg02K,true,4051,190,22750,6,1,1,[1],218,97,true,0
+peg02A,true,3923,180,21550,6,0,0,[],238,108,false,0
+peg03A,true,3323,148,17710,6,0,0,[],219,108,false,0
+peg03K,true,3624,162,19390,6,1,1,[1],234,97,true,0
+tool03K,true,3826,184,18338,6,1,1,[1],230,76,true,1
+tool03A,true,3787,187,18564,6,0,0,[],222,105,false,0

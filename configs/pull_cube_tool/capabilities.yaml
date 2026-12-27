@@ -1,0 +1,9 @@
+capabilities:
+  perception.object_localize:
+    description: Observe the tool and cube with RGB-D.
+  manipulation.tool_use:
+    description: Bring the cube into reach with a tool.
+blockers:
+  - id: pull_cube
+    capabilities: [perception.object_localize, manipulation.tool_use]
+    match: {subgoals: [tool_held, tool_contacts_cube, success]}

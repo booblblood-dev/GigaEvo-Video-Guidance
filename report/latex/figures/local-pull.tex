@@ -1,0 +1,16 @@
+\begin{tikzpicture}[chart]
+\path[use as bounding box] (0,0) rectangle (484,141);
+\foreach \x/\frame/\t in {109/000/0,216/043/43,323/086/86,430/123/123}{
+ \node[heavy] at (\x,134) {Frame \t};
+ \node at (\x,94) {\snapshot{105}{tool-sim-\frame}};
+ \node at (\x,32.2) {\snapshot{105}{tool-h3-\frame}};
+}
+\draw[slate,line width=1.5bp] (1,65) -- (1,123);
+\draw[teal,line width=1.5bp] (1,2.8) -- (1,61.6);
+\node[heavy,anchor=west,text=slate] at (6,105) {Executed};
+\node[key,anchor=west] at (6,93) {ManiSkill};
+\node[key,anchor=west] at (6,81) {Scene 8100};
+\node[heavy,anchor=west,text=teal] at (6,43) {Generated};
+\node[key,anchor=west] at (6,31) {MiniMax H3};
+\node[key,anchor=west] at (6,19) {Video edit};
+\end{tikzpicture}

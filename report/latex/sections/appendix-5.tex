@@ -1,0 +1,40 @@
+\begin{table}[!ht]
+\caption{\textbf{All 42 searches.} Each row pairs the tasks by seed. Edit identifies the selected program. Peak is the best development count among all proposals. Dev., Val. and Test are selected program counts out of 10, 10 and 20. Sim. counts development, trial and recheck episodes.}
+\label{tab:runs}
+\centering\small
+\renewcommand{\arraystretch}{0.94}
+\setlength{\tabcolsep}{2.4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}ll*{12}{r}@{}}
+\toprule
+& & \multicolumn{6}{c}{\tool{}} & \multicolumn{6}{c}{\peg{}}\\
+\cmidrule(lr){3-8}\cmidrule(lr){9-14}
+Procedure & Seed & Edit & Peak & Dev. & Val. & Test & Sim. & Edit & Peak & Dev. & Val. & Test & Sim.\\
+\midrule
+\multicolumn{14}{@{}l}{\textit{Kling 4.5 series}}\\
+\tabrows{per-run}
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{Budget accounting.}
+Of 252 attempts, 248 produced a child. One local attempt produced a duplicate and three left the code unchanged. Including the 42 initial programs, \tabref{tab:runs} covers 2,900 ordinary development episodes, 2,062 trials and 330 rechecks. We also ran 420 calibration, 420 validation and 840 held-out episodes. All trials used development scenes. Testing the six fixed programs added 600 episodes.
+
+\begin{table}[!ht]
+\caption{\textbf{Mean cost per search with equal task weights.} Search and Total are minutes before and after final evaluation. Board estimates local GPU energy excluding CPU and hosted services. A dash marks missing data.}
+\label{tab:resources}
+\centering\small
+\renewcommand{\arraystretch}{0.94}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrrrr@{}}
+\toprule
+Series & Procedure & Runs & Sim. & Search & Total & Board (Wh)\\
+\midrule
+\tabrows{resources}
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{Interrupted session.}
+A quota limit interrupted edit five on \tool{} at seed 7901 for 425.51 minutes. The agent resumed from the same parent. The two sets of four trial calls used eleven and eight simulations. The abandoned draft never entered the archive. The selected program was edit four.
+
+\textbf{Reproduction.}
+Run \texttt{python -B report/verify.py} offline. The six Kling clips cost \$1.98. Two engineering pilots bring the total to \$2.64, excluding the agent and local computation (\tabref{tab:resources}).

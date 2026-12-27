@@ -1,0 +1,183 @@
+{
+ "simulator_task": {
+  "task_id": "PullCubeTool",
+  "simulator": "maniskill",
+  "env_name": "PullCubeTool-v1",
+  "robot": "panda",
+  "horizon": 100,
+  "control_freq": 20,
+  "cameras": [
+   "base_camera"
+  ],
+  "image_size": 128,
+  "depth": true,
+  "description": "Use the red L-shaped tool within reach to pull the distant blue cube into the robot's reach. ManiSkill PullCubeTool-v1 succeeds when the cube is less than 0.6 m from the robot base in the horizontal plane. The initial placements vary. Only RGB-D and robot proprioception are available to the planner.",
+  "act_timeout_s": 2.0,
+  "episode_timeout_s": 900.0,
+  "env_kwargs": {
+   "control_mode": "pd_ee_delta_pose",
+   "max_episode_steps": 100
+  },
+  "asset_access": "known_asset"
+ },
+ "seed_protocol": {
+  "task_id": "PullCubeTool",
+  "version": "maniskill-pullcubetool-2026-12-19-v1",
+  "development": [
+   {
+    "seed": 8100
+   },
+   {
+    "seed": 8101
+   },
+   {
+    "seed": 8102
+   },
+   {
+    "seed": 8103
+   },
+   {
+    "seed": 8104
+   },
+   {
+    "seed": 8105
+   },
+   {
+    "seed": 8106
+   },
+   {
+    "seed": 8107
+   },
+   {
+    "seed": 8108
+   },
+   {
+    "seed": 8109
+   }
+  ],
+  "validation": [
+   {
+    "seed": 8200
+   },
+   {
+    "seed": 8201
+   },
+   {
+    "seed": 8202
+   },
+   {
+    "seed": 8203
+   },
+   {
+    "seed": 8204
+   },
+   {
+    "seed": 8205
+   },
+   {
+    "seed": 8206
+   },
+   {
+    "seed": 8207
+   },
+   {
+    "seed": 8208
+   },
+   {
+    "seed": 8209
+   }
+  ],
+  "heldout": [
+   {
+    "seed": 8300
+   },
+   {
+    "seed": 8301
+   },
+   {
+    "seed": 8302
+   },
+   {
+    "seed": 8303
+   },
+   {
+    "seed": 8304
+   },
+   {
+    "seed": 8305
+   },
+   {
+    "seed": 8306
+   },
+   {
+    "seed": 8307
+   },
+   {
+    "seed": 8308
+   },
+   {
+    "seed": 8309
+   },
+   {
+    "seed": 8310
+   },
+   {
+    "seed": 8311
+   },
+   {
+    "seed": 8312
+   },
+   {
+    "seed": 8313
+   },
+   {
+    "seed": 8314
+   },
+   {
+    "seed": 8315
+   },
+   {
+    "seed": 8316
+   },
+   {
+    "seed": 8317
+   },
+   {
+    "seed": 8318
+   },
+   {
+    "seed": 8319
+   }
+  ]
+ },
+ "scratch_seeds": [
+  8400,
+  8401,
+  8402,
+  8403,
+  8404,
+  8405,
+  8406,
+  8407,
+  8408,
+  8409,
+  8410,
+  8411
+ ],
+ "planner_manifest": {
+  "planner_id": "pull_cube_tool_seed",
+  "task_id": "PullCubeTool",
+  "entrypoint": "main.py",
+  "mutable": [
+   "**/*.py"
+  ],
+  "frozen": [
+   "skills/**"
+  ],
+  "required_capabilities": [
+   "gripper",
+   "rgbd_camera"
+  ]
+ },
+ "robot_manifest_version": "panda/1"
+}

@@ -1,0 +1,1665 @@
+{
+  "ancillary": {
+    "h3_ssim": 0.918989,
+    "including_pilots_USD": 2.640072,
+    "kling_ssim": 0.960227,
+    "plan_s": 16.175583,
+    "prompt_s": 19.074283,
+    "reused_revisions": 0,
+    "revisions_accepted": 3,
+    "revisions_tested": 11,
+    "scored_USD": 1.980054,
+    "video_s": 171.285517
+  },
+  "by_series": {
+    "kling": {
+      "standard": {
+        "n_children": 36,
+        "n_clips": 0,
+        "n_displays": 0,
+        "observed_at_108": [
+          5,
+          2,
+          6
+        ],
+        "peg": {
+          "chosen_dev": [
+            0,
+            0,
+            0
+          ],
+          "entries_with_grasp": 6,
+          "first_edit": [
+            0,
+            0,
+            0
+          ],
+          "heldout": [
+            0,
+            0,
+            0
+          ],
+          "peak": [
+            0,
+            0,
+            0
+          ],
+          "peak_depth_mm": 4.328273236751556,
+          "peg_box": 29,
+          "peg_grasp": 58,
+          "peg_in_channel": 6,
+          "rate_pct": 0.0,
+          "total": 0,
+          "validation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "tool": {
+          "chosen_dev": [
+            4,
+            5,
+            7
+          ],
+          "contact": 38,
+          "direct": 3,
+          "falls": 0,
+          "first_edit": [
+            0,
+            0,
+            0
+          ],
+          "grasp": 52,
+          "heldout": [
+            1,
+            11,
+            9
+          ],
+          "peak": [
+            5,
+            5,
+            7
+          ],
+          "rate_pct": 35.0,
+          "strict": 18,
+          "total": 21,
+          "validation": [
+            2,
+            5,
+            7
+          ]
+        },
+        "uninterrupted_task_weighted_min": {
+          "all_wall_s": 29.889119004166666,
+          "search_wall_s": 27.695139311111113
+        },
+        "wall_min_all": 30.366062
+      },
+      "startup": {
+        "n_children": 36,
+        "n_clips": 6,
+        "n_displays": 6,
+        "observed_at_108": [
+          0,
+          9,
+          8
+        ],
+        "peg": {
+          "chosen_dev": [
+            0,
+            0,
+            0
+          ],
+          "entries_with_grasp": 7,
+          "first_edit": [
+            0,
+            0,
+            0
+          ],
+          "heldout": [
+            0,
+            0,
+            0
+          ],
+          "peak": [
+            0,
+            0,
+            0
+          ],
+          "peak_depth_mm": 2.473577857017517,
+          "peg_box": 39,
+          "peg_grasp": 50,
+          "peg_in_channel": 7,
+          "rate_pct": 0.0,
+          "total": 0,
+          "validation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "tool": {
+          "chosen_dev": [
+            3,
+            9,
+            8
+          ],
+          "contact": 43,
+          "direct": 4,
+          "falls": 1,
+          "first_edit": [
+            0,
+            3,
+            7
+          ],
+          "grasp": 50,
+          "heldout": [
+            3,
+            13,
+            12
+          ],
+          "peak": [
+            3,
+            9,
+            8
+          ],
+          "rate_pct": 46.66667,
+          "strict": 24,
+          "total": 28,
+          "validation": [
+            3,
+            9,
+            9
+          ]
+        },
+        "uninterrupted_task_weighted_min": {
+          "all_wall_s": 33.56248670138889,
+          "search_wall_s": 31.444525302777777
+        },
+        "wall_min_all": 105.65725
+      }
+    },
+    "minimax": {
+      "edit": {
+        "n_children": 36,
+        "n_clips": 12,
+        "n_displays": 27,
+        "peg": {
+          "chosen_dev": [
+            0,
+            0,
+            0
+          ],
+          "entries_with_grasp": 1,
+          "first_edit": [
+            0,
+            0,
+            0
+          ],
+          "heldout": [
+            0,
+            0,
+            0
+          ],
+          "peak": [
+            0,
+            0,
+            0
+          ],
+          "peak_depth_mm": 0.0003203749656677246,
+          "peg_box": 24,
+          "peg_grasp": 52,
+          "peg_in_channel": 1,
+          "rate_pct": 0.0,
+          "total": 0,
+          "validation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "tool": {
+          "chosen_dev": [
+            4,
+            6,
+            10
+          ],
+          "contact": 35,
+          "direct": 0,
+          "falls": 0,
+          "first_edit": [
+            1,
+            5,
+            8
+          ],
+          "grasp": 50,
+          "heldout": [
+            6,
+            11,
+            13
+          ],
+          "peak": [
+            4,
+            6,
+            10
+          ],
+          "rate_pct": 50.0,
+          "strict": 30,
+          "total": 30,
+          "validation": [
+            7,
+            8,
+            9
+          ]
+        },
+        "wall_min_all": 46.57638
+      },
+      "frame": {
+        "n_children": 33,
+        "n_clips": 13,
+        "n_displays": 30,
+        "peg": {
+          "chosen_dev": [
+            0,
+            0,
+            0
+          ],
+          "entries_with_grasp": 0,
+          "first_edit": [
+            0,
+            0,
+            0
+          ],
+          "heldout": [
+            0,
+            0,
+            0
+          ],
+          "peak": [
+            0,
+            0,
+            0
+          ],
+          "peak_depth_mm": 0.0,
+          "peg_box": 9,
+          "peg_grasp": 44,
+          "peg_in_channel": 0,
+          "rate_pct": 0.0,
+          "total": 0,
+          "validation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "tool": {
+          "chosen_dev": [
+            5,
+            6,
+            9
+          ],
+          "contact": 38,
+          "direct": 1,
+          "falls": 0,
+          "first_edit": [
+            1,
+            0,
+            0
+          ],
+          "grasp": 53,
+          "heldout": [
+            9,
+            10,
+            12
+          ],
+          "peak": [
+            5,
+            6,
+            9
+          ],
+          "rate_pct": 51.66667,
+          "strict": 30,
+          "total": 31,
+          "validation": [
+            8,
+            8,
+            9
+          ]
+        },
+        "wall_min_all": 40.058001
+      },
+      "joint": {
+        "n_children": 36,
+        "n_clips": 24,
+        "n_displays": 27,
+        "peg": {
+          "chosen_dev": [
+            0,
+            0,
+            0
+          ],
+          "entries_with_grasp": 1,
+          "first_edit": [
+            0,
+            0,
+            0
+          ],
+          "heldout": [
+            0,
+            0,
+            0
+          ],
+          "peak": [
+            0,
+            0,
+            0
+          ],
+          "peak_depth_mm": 8.64238291978836,
+          "peg_box": 11,
+          "peg_grasp": 57,
+          "peg_in_channel": 1,
+          "rate_pct": 0.0,
+          "total": 0,
+          "validation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "tool": {
+          "chosen_dev": [
+            0,
+            5,
+            7
+          ],
+          "contact": 40,
+          "direct": 0,
+          "falls": 0,
+          "first_edit": [
+            0,
+            0,
+            0
+          ],
+          "grasp": 52,
+          "heldout": [
+            1,
+            7,
+            10
+          ],
+          "peak": [
+            0,
+            6,
+            7
+          ],
+          "rate_pct": 30.0,
+          "strict": 18,
+          "total": 18,
+          "validation": [
+            1,
+            8,
+            6
+          ]
+        },
+        "wall_min_all": 47.239978
+      },
+      "standard": {
+        "n_children": 36,
+        "n_clips": 0,
+        "n_displays": 0,
+        "peg": {
+          "chosen_dev": [
+            0,
+            0,
+            0
+          ],
+          "entries_with_grasp": 12,
+          "first_edit": [
+            0,
+            0,
+            0
+          ],
+          "heldout": [
+            0,
+            0,
+            0
+          ],
+          "peak": [
+            0,
+            0,
+            0
+          ],
+          "peak_depth_mm": 55.97236752510071,
+          "peg_box": 14,
+          "peg_grasp": 39,
+          "peg_in_channel": 12,
+          "rate_pct": 0.0,
+          "total": 0,
+          "validation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "tool": {
+          "chosen_dev": [
+            7,
+            7,
+            8
+          ],
+          "contact": 48,
+          "direct": 3,
+          "falls": 2,
+          "first_edit": [
+            0,
+            0,
+            3
+          ],
+          "grasp": 54,
+          "heldout": [
+            11,
+            7,
+            13
+          ],
+          "peak": [
+            7,
+            7,
+            8
+          ],
+          "rate_pct": 51.66667,
+          "strict": 28,
+          "total": 31,
+          "validation": [
+            9,
+            7,
+            10
+          ]
+        },
+        "wall_min_all": 29.396198
+      },
+      "startup": {
+        "n_children": 35,
+        "n_clips": 6,
+        "n_displays": 6,
+        "peg": {
+          "chosen_dev": [
+            0,
+            0,
+            1
+          ],
+          "entries_with_grasp": 5,
+          "first_edit": [
+            0,
+            0,
+            0
+          ],
+          "heldout": [
+            0,
+            0,
+            0
+          ],
+          "peak": [
+            0,
+            0,
+            1
+          ],
+          "peak_depth_mm": 22.194012999534607,
+          "peg_box": 16,
+          "peg_grasp": 53,
+          "peg_in_channel": 5,
+          "rate_pct": 0.0,
+          "total": 0,
+          "validation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "tool": {
+          "chosen_dev": [
+            1,
+            10,
+            5
+          ],
+          "contact": 33,
+          "direct": 13,
+          "falls": 0,
+          "first_edit": [
+            1,
+            0,
+            0
+          ],
+          "grasp": 46,
+          "heldout": [
+            3,
+            16,
+            9
+          ],
+          "peak": [
+            4,
+            10,
+            5
+          ],
+          "rate_pct": 46.66667,
+          "strict": 20,
+          "total": 28,
+          "validation": [
+            0,
+            10,
+            8
+          ]
+        },
+        "wall_min_all": 33.854315
+      }
+    }
+  },
+  "case5197": {
+    "0": {
+      "case_contact_ticks": 0,
+      "case_distance": 0.8491436839103699,
+      "case_samples": 500,
+      "case_wins": 0,
+      "contact": 0,
+      "direct": 0,
+      "n": 10,
+      "wins": 0
+    },
+    "1": {
+      "case_contact_ticks": 22,
+      "case_distance": 0.8554803729057312,
+      "case_samples": 500,
+      "case_wins": 0,
+      "contact": 10,
+      "direct": 0,
+      "n": 10,
+      "wins": 3
+    },
+    "2": {
+      "case_contact_ticks": 65,
+      "case_distance": 0.8717955946922302,
+      "case_samples": 500,
+      "case_wins": 0,
+      "contact": 10,
+      "direct": 0,
+      "n": 10,
+      "wins": 5
+    },
+    "3": {
+      "case_contact_ticks": 18,
+      "case_distance": 0.575133204460144,
+      "case_samples": 205,
+      "case_wins": 1,
+      "contact": 9,
+      "direct": 0,
+      "n": 10,
+      "wins": 9
+    },
+    "4": {
+      "case_contact_ticks": 20,
+      "case_distance": 0.5737714171409607,
+      "case_samples": 205,
+      "case_wins": 1,
+      "contact": 10,
+      "direct": 0,
+      "n": 10,
+      "wins": 9
+    },
+    "5": {
+      "case_contact_ticks": 21,
+      "case_distance": 0.5743932723999023,
+      "case_samples": 200,
+      "case_wins": 1,
+      "contact": 10,
+      "direct": 0,
+      "n": 10,
+      "wins": 5
+    },
+    "6": {
+      "case_contact_ticks": 23,
+      "case_distance": 0.5656425952911377,
+      "case_samples": 205,
+      "case_wins": 1,
+      "contact": 10,
+      "direct": 0,
+      "n": 10,
+      "wins": 9
+    }
+  },
+  "geometry": {
+    "excluded_kling_successes": 12,
+    "landmarks": {
+      "kling-startup-peg-3107": {
+        "changed": 0,
+        "final_fraction": 0.0,
+        "first_s": null,
+        "frame73_fraction": 0.0,
+        "initial_fraction": 0.0,
+        "max_edge_motion_px": 0.0
+      },
+      "kling-startup-peg-5197": {
+        "changed": 0,
+        "final_fraction": 0.0,
+        "first_s": null,
+        "frame73_fraction": 0.0,
+        "initial_fraction": 0.0,
+        "max_edge_motion_px": 0.0
+      },
+      "kling-startup-peg-7901": {
+        "changed": 0,
+        "final_fraction": 0.0,
+        "first_s": null,
+        "frame73_fraction": 0.0,
+        "initial_fraction": 0.0,
+        "max_edge_motion_px": 0.0
+      },
+      "kling-startup-tool-3107": {
+        "changed": 0,
+        "final_fraction": 0.0,
+        "first_s": null,
+        "frame73_fraction": 0.0,
+        "initial_fraction": 0.0,
+        "max_edge_motion_px": 0.0
+      },
+      "kling-startup-tool-5197": {
+        "changed": 0,
+        "final_fraction": 0.0,
+        "first_s": null,
+        "frame73_fraction": 0.0,
+        "initial_fraction": 0.0,
+        "max_edge_motion_px": 0.0
+      },
+      "kling-startup-tool-7901": {
+        "changed": 76,
+        "final_fraction": 0.913462,
+        "first_s": 1.875,
+        "frame73_fraction": 0.913462,
+        "initial_fraction": 0.0,
+        "max_edge_motion_px": 2.0
+      }
+    },
+    "native_labels": 4760,
+    "with_held_tool": 10
+  },
+  "physical_episodes": {
+    "calibration": 420,
+    "development": 2900,
+    "heldout": 840,
+    "recheck": 330,
+    "trial": 2062,
+    "validation": 420
+  },
+  "primary": {
+    "excluding_interruption_pp": 5,
+    "paired_gaps_in_counts": {
+      "peg": [
+        0,
+        0,
+        0
+      ],
+      "tool": [
+        2,
+        2,
+        3
+      ]
+    },
+    "simulator_budget": 108,
+    "task_balanced_pp": 5.833333333333334
+  },
+  "questions": {
+    "later_video": [
+      {
+        "first_display": 2,
+        "first_success": 1,
+        "run": "minimax-edit-tool-3107"
+      },
+      {
+        "first_display": 2,
+        "first_success": 1,
+        "run": "minimax-edit-tool-5197"
+      },
+      {
+        "first_display": 3,
+        "first_success": 1,
+        "run": "minimax-edit-tool-7901"
+      },
+      {
+        "first_display": 2,
+        "first_success": 1,
+        "run": "minimax-frame-tool-3107"
+      },
+      {
+        "first_display": 2,
+        "first_success": 2,
+        "run": "minimax-frame-tool-5197"
+      },
+      {
+        "first_display": 2,
+        "first_success": 2,
+        "run": "minimax-frame-tool-7901"
+      },
+      {
+        "first_display": 2,
+        "first_success": null,
+        "run": "minimax-joint-tool-3107"
+      },
+      {
+        "first_display": 3,
+        "first_success": 2,
+        "run": "minimax-joint-tool-5197"
+      },
+      {
+        "first_display": 2,
+        "first_success": 2,
+        "run": "minimax-joint-tool-7901"
+      }
+    ],
+    "standard": {
+      "first_edit_contacts": 22,
+      "first_edit_strict": 0,
+      "first_edit_successes": 0,
+      "first_success_edits": [
+        3,
+        2,
+        2
+      ]
+    },
+    "startup": {
+      "first_edit_contacts": 21,
+      "first_edit_strict": 10,
+      "first_edit_successes": 10,
+      "first_success_edits": [
+        5,
+        1,
+        1
+      ]
+    }
+  },
+  "resources": [
+    {
+      "board_Wh": null,
+      "condition": "standard",
+      "coverage_pct": null,
+      "end_to_end_min": 30.366061841666664,
+      "runs": 6,
+      "search_episodes": 130.0,
+      "search_min": 28.175249144444443,
+      "series": "kling"
+    },
+    {
+      "board_Wh": null,
+      "condition": "startup",
+      "coverage_pct": null,
+      "end_to_end_min": 105.65724981666668,
+      "runs": 6,
+      "search_episodes": 133.5,
+      "search_min": 103.53038601111112,
+      "series": "kling"
+    },
+    {
+      "board_Wh": null,
+      "condition": "standard",
+      "coverage_pct": null,
+      "end_to_end_min": 29.889119004166663,
+      "runs": 5,
+      "search_episodes": 126.83333333333334,
+      "search_min": 27.695139311111113,
+      "series": "uninterrupted"
+    },
+    {
+      "board_Wh": null,
+      "condition": "startup",
+      "coverage_pct": null,
+      "end_to_end_min": 33.56248670138889,
+      "runs": 5,
+      "search_episodes": 131.25,
+      "search_min": 31.44452530277778,
+      "series": "uninterrupted"
+    },
+    {
+      "board_Wh": 9.777313622361785,
+      "condition": "standard",
+      "coverage_pct": 99.71485289349292,
+      "end_to_end_min": 29.396197555555553,
+      "runs": 6,
+      "search_episodes": 127.83333333333334,
+      "search_min": 27.582350180555558,
+      "series": "minimax"
+    },
+    {
+      "board_Wh": 25.27575351436834,
+      "condition": "startup",
+      "coverage_pct": 99.7605228036397,
+      "end_to_end_min": 33.85431480833333,
+      "runs": 6,
+      "search_episodes": 118.33333333333334,
+      "search_min": 31.987011905555555,
+      "series": "minimax"
+    },
+    {
+      "board_Wh": 80.34368686683126,
+      "condition": "edit",
+      "coverage_pct": 99.88471118742994,
+      "end_to_end_min": 46.57638039166667,
+      "runs": 6,
+      "search_episodes": 126.83333333333333,
+      "search_min": 44.75751284166667,
+      "series": "minimax"
+    },
+    {
+      "board_Wh": 40.19982073455479,
+      "condition": "frame",
+      "coverage_pct": 99.83610986310283,
+      "end_to_end_min": 40.05800054444444,
+      "runs": 6,
+      "search_episodes": 123,
+      "search_min": 38.23223095555555,
+      "series": "minimax"
+    },
+    {
+      "board_Wh": 59.821802060978996,
+      "condition": "joint",
+      "coverage_pct": 99.73630366574288,
+      "end_to_end_min": 47.239978094444446,
+      "runs": 6,
+      "search_episodes": 122.5,
+      "search_min": 45.259232825,
+      "series": "minimax"
+    }
+  ],
+  "transfer": {
+    "contact": {
+      "standard-3107": {
+        "direct": 0,
+        "falls": 0,
+        "grips": 77,
+        "held_contact": 46,
+        "n": 100,
+        "strict": 22,
+        "wins": 22,
+        "wins_with_contact": 22
+      },
+      "standard-5197": {
+        "direct": 0,
+        "falls": 0,
+        "grips": 90,
+        "held_contact": 73,
+        "n": 100,
+        "strict": 51,
+        "wins": 51,
+        "wins_with_contact": 51
+      },
+      "standard-7901": {
+        "direct": 8,
+        "falls": 0,
+        "grips": 98,
+        "held_contact": 89,
+        "n": 100,
+        "strict": 41,
+        "wins": 49,
+        "wins_with_contact": 49
+      },
+      "standard-total": {
+        "direct": 8,
+        "falls": 0,
+        "grips": 265,
+        "held_contact": 208,
+        "n": 300,
+        "strict": 114,
+        "wins": 122,
+        "wins_with_contact": 122
+      },
+      "startup-3107": {
+        "direct": 4,
+        "falls": 8,
+        "grips": 86,
+        "held_contact": 77,
+        "n": 100,
+        "strict": 13,
+        "wins": 17,
+        "wins_with_contact": 17
+      },
+      "startup-5197": {
+        "direct": 5,
+        "falls": 0,
+        "grips": 85,
+        "held_contact": 74,
+        "n": 100,
+        "strict": 73,
+        "wins": 75,
+        "wins_with_contact": 73
+      },
+      "startup-7901": {
+        "direct": 6,
+        "falls": 1,
+        "grips": 84,
+        "held_contact": 84,
+        "n": 100,
+        "strict": 59,
+        "wins": 65,
+        "wins_with_contact": 65
+      },
+      "startup-total": {
+        "direct": 15,
+        "falls": 9,
+        "grips": 255,
+        "held_contact": 235,
+        "n": 300,
+        "strict": 145,
+        "wins": 157,
+        "wins_with_contact": 155
+      }
+    },
+    "distance": {
+      "far": {
+        "by_coverage": {
+          "both": {
+            "scenes": 4,
+            "standard": 4,
+            "startup": 7
+          },
+          "neither": {
+            "scenes": 11,
+            "standard": 0,
+            "startup": 0
+          },
+          "standard_only": {
+            "scenes": 7,
+            "standard": 7,
+            "startup": 0
+          },
+          "startup_only": {
+            "scenes": 5,
+            "standard": 0,
+            "startup": 6
+          }
+        },
+        "net_pp": 2.4691358024691357,
+        "patterns": {
+          "standard": {
+            "000": 16,
+            "001": 6,
+            "010": 5
+          },
+          "startup": {
+            "000": 18,
+            "010": 5,
+            "011": 4
+          }
+        },
+        "seed_pairs": [
+          {
+            "gain": 0,
+            "loss": 0,
+            "standard": 0,
+            "startup": 0
+          },
+          {
+            "gain": 5,
+            "loss": 1,
+            "standard": 5,
+            "startup": 9
+          },
+          {
+            "gain": 4,
+            "loss": 6,
+            "standard": 6,
+            "startup": 4
+          }
+        ],
+        "standard": 11,
+        "standard_thresholds": [
+          11,
+          0,
+          0
+        ],
+        "startup": 13,
+        "startup_thresholds": [
+          9,
+          4,
+          0
+        ],
+        "threshold_gains": [
+          5,
+          4,
+          0
+        ],
+        "threshold_losses": [
+          7,
+          0,
+          0
+        ]
+      },
+      "far_half": {
+        "by_coverage": {
+          "both": {
+            "scenes": 18,
+            "standard": 23,
+            "startup": 33
+          },
+          "neither": {
+            "scenes": 14,
+            "standard": 0,
+            "startup": 0
+          },
+          "standard_only": {
+            "scenes": 8,
+            "standard": 8,
+            "startup": 0
+          },
+          "startup_only": {
+            "scenes": 10,
+            "standard": 0,
+            "startup": 15
+          }
+        },
+        "net_pp": 11.333333333333334,
+        "patterns": {
+          "standard": {
+            "000": 24,
+            "001": 9,
+            "010": 12,
+            "011": 5
+          },
+          "startup": {
+            "000": 22,
+            "010": 8,
+            "011": 20
+          }
+        },
+        "seed_pairs": [
+          {
+            "gain": 0,
+            "loss": 0,
+            "standard": 0,
+            "startup": 0
+          },
+          {
+            "gain": 12,
+            "loss": 1,
+            "standard": 17,
+            "startup": 28
+          },
+          {
+            "gain": 13,
+            "loss": 7,
+            "standard": 14,
+            "startup": 20
+          }
+        ],
+        "standard": 31,
+        "standard_thresholds": [
+          26,
+          5,
+          0
+        ],
+        "startup": 48,
+        "startup_thresholds": [
+          28,
+          20,
+          0
+        ],
+        "threshold_gains": [
+          10,
+          15,
+          0
+        ],
+        "threshold_losses": [
+          8,
+          0,
+          0
+        ]
+      },
+      "near": {
+        "by_coverage": {
+          "both": {
+            "scenes": 58,
+            "standard": 109,
+            "startup": 127
+          },
+          "neither": {
+            "scenes": 5,
+            "standard": 0,
+            "startup": 0
+          },
+          "standard_only": {
+            "scenes": 2,
+            "standard": 2,
+            "startup": 0
+          },
+          "startup_only": {
+            "scenes": 8,
+            "standard": 0,
+            "startup": 17
+          }
+        },
+        "net_pp": 15.068493150684931,
+        "patterns": {
+          "standard": {
+            "000": 13,
+            "001": 10,
+            "010": 12,
+            "011": 16,
+            "100": 1,
+            "101": 3,
+            "110": 4,
+            "111": 14
+          },
+          "startup": {
+            "000": 7,
+            "010": 5,
+            "011": 44,
+            "111": 17
+          }
+        },
+        "seed_pairs": [
+          {
+            "gain": 7,
+            "loss": 12,
+            "standard": 22,
+            "startup": 17
+          },
+          {
+            "gain": 21,
+            "loss": 1,
+            "standard": 46,
+            "startup": 66
+          },
+          {
+            "gain": 21,
+            "loss": 3,
+            "standard": 43,
+            "startup": 61
+          }
+        ],
+        "standard": 111,
+        "standard_thresholds": [
+          60,
+          37,
+          14
+        ],
+        "startup": 144,
+        "startup_thresholds": [
+          66,
+          61,
+          17
+        ],
+        "threshold_gains": [
+          8,
+          25,
+          10
+        ],
+        "threshold_losses": [
+          2,
+          1,
+          7
+        ]
+      },
+      "near_half": {
+        "by_coverage": {
+          "both": {
+            "scenes": 44,
+            "standard": 90,
+            "startup": 101
+          },
+          "neither": {
+            "scenes": 2,
+            "standard": 0,
+            "startup": 0
+          },
+          "standard_only": {
+            "scenes": 1,
+            "standard": 1,
+            "startup": 0
+          },
+          "startup_only": {
+            "scenes": 3,
+            "standard": 0,
+            "startup": 8
+          }
+        },
+        "net_pp": 12.0,
+        "patterns": {
+          "standard": {
+            "000": 5,
+            "001": 7,
+            "010": 5,
+            "011": 11,
+            "100": 1,
+            "101": 3,
+            "110": 4,
+            "111": 14
+          },
+          "startup": {
+            "000": 3,
+            "010": 2,
+            "011": 28,
+            "111": 17
+          }
+        },
+        "seed_pairs": [
+          {
+            "gain": 7,
+            "loss": 12,
+            "standard": 22,
+            "startup": 17
+          },
+          {
+            "gain": 14,
+            "loss": 1,
+            "standard": 34,
+            "startup": 47
+          },
+          {
+            "gain": 12,
+            "loss": 2,
+            "standard": 35,
+            "startup": 45
+          }
+        ],
+        "standard": 91,
+        "standard_thresholds": [
+          45,
+          32,
+          14
+        ],
+        "startup": 109,
+        "startup_thresholds": [
+          47,
+          45,
+          17
+        ],
+        "threshold_gains": [
+          3,
+          14,
+          10
+        ],
+        "threshold_losses": [
+          1,
+          1,
+          7
+        ]
+      }
+    },
+    "fresh": {
+      "by_coverage": {
+        "both": {
+          "scenes": 62,
+          "standard": 113,
+          "startup": 134
+        },
+        "neither": {
+          "scenes": 16,
+          "standard": 0,
+          "startup": 0
+        },
+        "standard_only": {
+          "scenes": 9,
+          "standard": 9,
+          "startup": 0
+        },
+        "startup_only": {
+          "scenes": 13,
+          "standard": 0,
+          "startup": 23
+        }
+      },
+      "net_pp": 11.666666666666666,
+      "omit_one_seed_pp": {
+        "3107": 20,
+        "5197": 5.5,
+        "7901": 9.5
+      },
+      "patterns": {
+        "standard": {
+          "000": 29,
+          "001": 16,
+          "010": 17,
+          "011": 16,
+          "100": 1,
+          "101": 3,
+          "110": 4,
+          "111": 14
+        },
+        "startup": {
+          "000": 25,
+          "010": 10,
+          "011": 48,
+          "111": 17
+        }
+      },
+      "scene_bootstrap95_pp": [
+        5.666667,
+        18.0
+      ],
+      "seed_pairs": [
+        {
+          "gain": 7,
+          "loss": 12,
+          "standard": 22,
+          "startup": 17
+        },
+        {
+          "gain": 26,
+          "loss": 2,
+          "standard": 51,
+          "startup": 75
+        },
+        {
+          "gain": 25,
+          "loss": 9,
+          "standard": 49,
+          "startup": 65
+        }
+      ],
+      "standard": 122,
+      "standard_thresholds": [
+        71,
+        37,
+        14
+      ],
+      "startup": 157,
+      "startup_thresholds": [
+        75,
+        65,
+        17
+      ],
+      "threshold_gains": [
+        13,
+        29,
+        10
+      ],
+      "threshold_losses": [
+        9,
+        1,
+        7
+      ]
+    },
+    "fresh_strict": {
+      "by_coverage": {
+        "both": {
+          "scenes": 59,
+          "standard": 106,
+          "startup": 122
+        },
+        "neither": {
+          "scenes": 19,
+          "standard": 0,
+          "startup": 0
+        },
+        "standard_only": {
+          "scenes": 8,
+          "standard": 8,
+          "startup": 0
+        },
+        "startup_only": {
+          "scenes": 14,
+          "standard": 0,
+          "startup": 23
+        }
+      },
+      "net_pp": 10.333333333333334,
+      "patterns": {
+        "standard": {
+          "000": 33,
+          "001": 12,
+          "010": 21,
+          "011": 12,
+          "100": 1,
+          "101": 3,
+          "110": 4,
+          "111": 14
+        },
+        "startup": {
+          "000": 27,
+          "010": 14,
+          "011": 46,
+          "111": 13
+        }
+      },
+      "scene_bootstrap95_pp": [
+        4.666667,
+        16.333333
+      ],
+      "seed_pairs": [
+        {
+          "gain": 4,
+          "loss": 13,
+          "standard": 22,
+          "startup": 13
+        },
+        {
+          "gain": 24,
+          "loss": 2,
+          "standard": 51,
+          "startup": 73
+        },
+        {
+          "gain": 28,
+          "loss": 10,
+          "standard": 41,
+          "startup": 59
+        }
+      ],
+      "standard": 114,
+      "standard_thresholds": [
+        67,
+        33,
+        14
+      ],
+      "startup": 145,
+      "startup_thresholds": [
+        73,
+        59,
+        13
+      ],
+      "threshold_gains": [
+        14,
+        29,
+        6
+      ],
+      "threshold_losses": [
+        8,
+        3,
+        7
+      ]
+    },
+    "original": {
+      "by_coverage": {
+        "both": {
+          "scenes": 12,
+          "standard": 20,
+          "startup": 26
+        },
+        "neither": {
+          "scenes": 6,
+          "standard": 0,
+          "startup": 0
+        },
+        "standard_only": {
+          "scenes": 1,
+          "standard": 1,
+          "startup": 0
+        },
+        "startup_only": {
+          "scenes": 1,
+          "standard": 0,
+          "startup": 2
+        }
+      },
+      "net_pp": 11.666666666666666,
+      "patterns": {
+        "standard": {
+          "000": 7,
+          "001": 2,
+          "010": 4,
+          "011": 6,
+          "111": 1
+        },
+        "startup": {
+          "000": 7,
+          "010": 1,
+          "011": 9,
+          "111": 3
+        }
+      },
+      "seed_pairs": [
+        {
+          "gain": 3,
+          "loss": 1,
+          "standard": 1,
+          "startup": 3
+        },
+        {
+          "gain": 2,
+          "loss": 0,
+          "standard": 11,
+          "startup": 13
+        },
+        {
+          "gain": 5,
+          "loss": 2,
+          "standard": 9,
+          "startup": 12
+        }
+      ],
+      "standard": 21,
+      "standard_thresholds": [
+        13,
+        7,
+        1
+      ],
+      "startup": 28,
+      "startup_thresholds": [
+        13,
+        12,
+        3
+      ],
+      "threshold_gains": [
+        1,
+        5,
+        3
+      ],
+      "threshold_losses": [
+        1,
+        0,
+        1
+      ]
+    },
+    "original_strict": {
+      "by_coverage": {
+        "both": {
+          "scenes": 11,
+          "standard": 18,
+          "startup": 23
+        },
+        "neither": {
+          "scenes": 8,
+          "standard": 0,
+          "startup": 0
+        },
+        "standard_only": {
+          "scenes": 0,
+          "standard": 0,
+          "startup": 0
+        },
+        "startup_only": {
+          "scenes": 1,
+          "standard": 0,
+          "startup": 1
+        }
+      },
+      "net_pp": 10.0,
+      "patterns": {
+        "standard": {
+          "000": 9,
+          "010": 5,
+          "011": 5,
+          "111": 1
+        },
+        "startup": {
+          "000": 8,
+          "010": 3,
+          "011": 6,
+          "111": 3
+        }
+      },
+      "seed_pairs": [
+        {
+          "gain": 3,
+          "loss": 1,
+          "standard": 1,
+          "startup": 3
+        },
+        {
+          "gain": 1,
+          "loss": 0,
+          "standard": 11,
+          "startup": 12
+        },
+        {
+          "gain": 4,
+          "loss": 1,
+          "standard": 6,
+          "startup": 9
+        }
+      ],
+      "standard": 18,
+      "standard_thresholds": [
+        11,
+        6,
+        1
+      ],
+      "startup": 24,
+      "startup_thresholds": [
+        12,
+        9,
+        3
+      ],
+      "threshold_gains": [
+        1,
+        4,
+        3
+      ],
+      "threshold_losses": [
+        0,
+        1,
+        1
+      ]
+    },
+    "posthoc": {
+      "common_contact": {
+        "pairs": 183,
+        "strict": [
+          105,
+          137
+        ],
+        "wins": [
+          111,
+          146
+        ]
+      },
+      "others": {
+        "pairs": 117,
+        "strict": [
+          9,
+          8
+        ],
+        "wins": [
+          11,
+          11
+        ]
+      }
+    },
+    "times": {
+      "all_capped_mean_s": [
+        4.042167,
+        3.547667
+      ],
+      "both_mean_s": [
+        2.536869,
+        2.175253
+      ],
+      "n_both": 99
+    }
+  }
+}

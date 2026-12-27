@@ -1,0 +1,21 @@
+\section{Discussion \& Limitations}
+\label{sec:discussion}
+
+\textbf{What can one demonstration contribute?}
+GigaEvo-Robotics uses executions of the parent program to guide each mutation \citep{gigaevorobotics}. In our experiments the initial program stopped above the table. The recording showed where the objects were but gave the agent no example of how to move the cube with the tool.
+
+After the first edit, the grasped tool reached the cube about equally often in both conditions. Only the programs found with the module pulled it within reach. At seed 5197, both agents proposed using the hook. The agent with the demonstration questioned the upright orientation of the tool in the video and proposed a low sweep. Subsequent edits refined the placement of the hook (\appref{app:trace}).
+
+This example suggests that the agent can use a qualitative cue about contact while testing the geometry in simulation. On \peg{}, even programs that brought the tip inside the opening fell far short of the required depth. Our experiments cannot establish which physical regularities the video model learned.
+
+\textbf{What does the gain cost?}
+On \tool{}, the module improved success after one edit and at a common simulation budget. The first revised program completed evaluation after 6.58 minutes on average under standard search and 10.04 minutes with the module. The video fee of \$0.33 per search stays fixed as the search continues. Whether standard search could close the gap if given the extra time remains open.
+
+\textbf{What does the ablation measure?}
+Removing the module removes both the generated frames and the preliminary plan. It also changes when the agent sees the code and execution images (\appref{app:protocol}). Planning from the same initial image under an identical access schedule would help isolate the contribution of the video.
+
+\textbf{Scope of the evidence.}
+We studied two simulated tasks with one robot and one coding agent. We extended the evaluation on the task that showed a gain. The 100 new scenes test six fixed programs. The bootstrap interval excludes variation across new searches. One of three pairs reversed its ranking. Of the 35 additional successes, 21 came from scenes where at least one standard program also succeeded (\appref{app:outcomes}).
+
+\textbf{Local generation.}
+The two single-video variants each solved 28 of 60 \tool{} episodes against different controls. We cannot rank the generators from these results. Our budget on one RTX 5080 limited us to one local model. We would next test a stronger local image-to-video model with the same planning procedure and one clip per search.

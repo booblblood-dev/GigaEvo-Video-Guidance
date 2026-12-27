@@ -1,0 +1,15 @@
+\begin{tikzpicture}[chart]
+\path[use as bounding box] (0,0) rectangle (484,127);
+\foreach \x/\asset/\assetb in {109/000/000,216/042/025,323/073/044,430/120/049}{
+ \node at (\x,94) {\snapshot{105}{kling-\asset}};
+ \node at (\x,32.2) {\snapshot{105}{v3-\assetb}};
+}
+\draw[teal,line width=1.5bp] (1,65) -- (1,123);
+\draw[slate,line width=1.5bp] (1,2.8) -- (1,61.6);
+\node[heavy,anchor=west,text=teal] at (6,105) {Generated};
+\node[key,anchor=west] at (6,93) {Kling 4.5};
+\node[key,anchor=west] at (6,81) {Scene 8100};
+\node[heavy,anchor=west,text=slate] at (6,43) {Executed};
+\node[key,anchor=west] at (6,31) {ManiSkill};
+\node[key,anchor=west] at (6,19) {Scene 8101};
+\end{tikzpicture}

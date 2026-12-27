@@ -1,0 +1,58 @@
+{
+  "peg01K": {
+    "final_wood_fraction": 0.0,
+    "first_majority_s": null,
+    "initial_wood_fraction": 0.0,
+    "majority_wood_frames": 0,
+    "max_border_shift_px": 0.0
+  },
+  "peg02K": {
+    "final_wood_fraction": 0.0,
+    "first_majority_s": null,
+    "initial_wood_fraction": 0.0,
+    "majority_wood_frames": 0,
+    "max_border_shift_px": 0.0
+  },
+  "peg03K": {
+    "final_wood_fraction": 0.0,
+    "first_majority_s": null,
+    "initial_wood_fraction": 0.0,
+    "majority_wood_frames": 0,
+    "max_border_shift_px": 0.0
+  },
+  "pilotK": {
+    "final_wood_fraction": 0.0,
+    "first_majority_s": null,
+    "initial_wood_fraction": 0.0,
+    "majority_wood_frames": 0,
+    "max_border_shift_px": 1.0
+  },
+  "pilotToolK": {
+    "final_wood_fraction": 0.0,
+    "first_majority_s": null,
+    "initial_wood_fraction": 0.0,
+    "majority_wood_frames": 0,
+    "max_border_shift_px": 2.0
+  },
+  "tool01K": {
+    "final_wood_fraction": 0.0,
+    "first_majority_s": null,
+    "initial_wood_fraction": 0.0,
+    "majority_wood_frames": 0,
+    "max_border_shift_px": 0.0
+  },
+  "tool02K": {
+    "final_wood_fraction": 0.0,
+    "first_majority_s": null,
+    "initial_wood_fraction": 0.0,
+    "majority_wood_frames": 0,
+    "max_border_shift_px": 0.0
+  },
+  "tool03K": {
+    "final_wood_fraction": 0.913462,
+    "first_majority_s": 1.875,
+    "initial_wood_fraction": 0.0,
+    "majority_wood_frames": 76,
+    "max_border_shift_px": 2.0
+  }
+}

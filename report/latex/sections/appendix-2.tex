@@ -1,0 +1,31 @@
+\textbf{What did the agent infer before opening the code?}
+The prompt writer requested a low pull with the short end of the tool behind the cube. In the generated sequence the tool rotated toward an upright position (\figref{fig:teaser}). The coding agent had no access to the writer's text. Its recorded plan proposed keeping the hook near the tabletop and checking the grasp and contact in simulation. The first edit under standard search also used the hook. The two programs differed in how they placed it.
+
+\begin{figure}[!ht]
+\centering
+\tikzpart{matched}
+\caption{\textbf{Tool placement at the same instant in three executions.} Scene 8101 at 1.85 seconds of simulated time. Height is the target relative to grasp height. Offset is the explicit lateral correction in the code. The generated clip used scene 8100.}
+\label{fig:matched}
+\end{figure}
+
+\textbf{From three successful scenes to nine.}
+The second edit lowered the placement target by 30\,mm (\figref{fig:matched}). In the third edit the agent changed two lines. The program estimates the far edge of the tool from the 98th percentile of the red point cloud along the approach axis. It uses points near this edge to estimate the center of the crossbar. The agent widened the strip from 25 to 60\,mm and applied a lateral correction of $-40$\,mm. By action 30 the measured lateral position of the gripper changed from $-164$ to $-206$\,mm on scene 8101. The two changes were evaluated together.
+
+\begin{table}[!ht]
+\caption{\textbf{Search histories on \tool{} at seed 5197.} Edit zero denotes the original program. Gains and losses count changes in task success relative to the parent on the same scenes. The archive decision also uses intermediate progress. A dash indicates that the child was not retained.}
+\label{tab:trace}
+\centering\small
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrlll@{}}
+\toprule
+Procedure & Edit & Parent & Dev. & Gains & Losses & Decision & Archive & Selected\\
+\midrule
+\tabrows{case}
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{Why did the third edit survive?}
+The revision added successes on scenes 8101, 8105, 8107 and 8109. Its intermediate progress scores fell on 8102 and 8104, which remained successes, and 8103, which remained a failure. The archive update classified this as a mixed outcome. The novelty archive retained the program. The next three mutations all started from edit two. Edits four and six matched the nine successes of edit three but did not pass the draw for novelty consideration. We denote this outcome by \emph{Capped} in \tabref{tab:trace}.
+
+\textbf{Reconstructing the example.}
+The repository contains the initial image, exact prompt, generated clip and plan in \texttt{examples/tool02K/}. The second edit is under \texttt{programs/history/tool02K/02/} and the selected third edit is under \texttt{programs/tool02K/}. The decisions appear in \texttt{data/public/attempts.csv}. See \texttt{examples/search-5197/} for the original executions of both selected programs on scene 8101.

@@ -1,0 +1,35 @@
+\begin{table}[!ht]
+\caption{\textbf{Transfer to MiniMax H3.} The seed columns count \tool{} successes out of 20. The change is relative to the local control. Strict requires tool use. Counts of clips and displays cover both tasks. Times include final evaluation. All procedures scored 0/60 on \peg{}.}
+\label{tab:local}
+\centering\small
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrrrrr@{}}
+\toprule
+Procedure & 3107 & 5197 & 7901 & Total & Rate (\%) & $\Delta$ (pp) & Strict & Clips & Displays & Min\\
+\midrule
+\tabrows{local}
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{When did the agent receive the video?}
+For the last three variants in \tabref{tab:local}, five of nine \tool{} searches produced a successful program before the agent received a demonstration. In three others the first success coincided with the first display. The remaining search never succeeded. Of eleven prompt comparisons across tasks, three favored the revision. No later display used a winning revision.
+
+\begin{figure}[!ht]
+\centering
+\tikzpart{local-pull}
+\caption{\textbf{Video editing preserves a failed pull.} The upper row shows the recorded attempt. Below it, MiniMax H3 reproduces the movement of the tool without bringing the cube within reach.}
+\label{fig:localpull}
+\end{figure}
+
+\textbf{Repeated guidance.}
+In the recorded attempt in \figref{fig:localpull}, the cube started 0.837\,m from the base and finished at 0.838\,m. Search 5197 selected the same parent on edits two through six. The agent received the same paired frames each time. The parent solved five development scenes. Its five children solved four, six, five, five and four, respectively.
+
+\begin{figure}[!ht]
+\centering
+\tikzpart{local-peg}
+\caption{\textbf{Two changes to the initial scene on \peg{}.} The video edit starts with the peg between the fingers (seed 3107). Generation from the first frame changes the camera viewpoint and apparent box size (seed 7901). The source programs and prompts differ. These examples illustrate possible errors. They do not measure error frequency.}
+\label{fig:localpeg}
+\end{figure}
+
+\textbf{Local inference.}
+MiniMax H3 Base Ref2VA used FP8 weights, 12 sampling steps and a reference weight of 0.999. The 124-frame videos have resolution $960\times544$. The agent received 55 distinct clips on 90 occasions. We supplied 24 paired views on six sheets. In \figref{fig:localpeg}, the agent received the edited clip on edits five and six and the image-conditioned clip on edits two through six. The repository includes all three pairs of videos under \texttt{examples/minimax/}.

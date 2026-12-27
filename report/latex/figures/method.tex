@@ -1,0 +1,61 @@
+% Scene 8100, search seed 5197. Frames 31 and 68 belong to the 24 shown to the coding agent.
+\begingroup%
+\colorlet{mfInk}{ink}%
+\colorlet{mfTeal}{teal}%
+\colorlet{mfPale}{wash}%
+\colorlet{mfGrey}{mist}%
+\colorlet{mfArrow}{slate}%
+\begin{tikzpicture}[
+ x=1bp,y=1bp,inner sep=0pt,outer sep=0pt,align=center,
+ font=\sffamily\fontsize{8.35}{9.7}\selectfont,text=mfInk,
+ line width=.7bp,line cap=round,line join=round,
+ edgeA/.style={draw=mfTeal,-{Stealth[length=4.2bp,width=4.3bp]},line width=.95bp},
+ edgeB/.style={draw=mfArrow,-{Stealth[length=4.2bp,width=4.3bp]},line width=.95bp},
+ add/.style={draw=mfTeal,fill=mfPale,rounded corners=2.3bp},
+ base/.style={draw=mfInk,fill=mfGrey,rounded corners=2.3bp},
+ h/.style={anchor=west,font=\sffamily\bfseries\fontsize{9.5}{10.6}\selectfont},
+ b/.style={font=\sffamily\bfseries\fontsize{8.65}{9.8}\selectfont}
+]
+\path[use as bounding box] (0,0) rectangle (484,164);
+\node[h,text=mfTeal] at (1,157) {One generated video before the first mutation};
+\draw[edgeA] (6,62) -- (6,126) -- (14,126);
+\node at (52,126) {\includegraphics[width=73bp]{assets/kling-start/reset.png}};
+\node at (52,98.1) {Initial frame};
+\draw[edgeA] (90,126) -- (101,126);
+\path[add] (102,109) rectangle (189,143);
+\node[b,text=mfTeal] at (145.5,131.5) {Sol drafts a prompt};
+\node[text=mfTeal] at (145.5,120.5) {\fontsize{7.5}{9}\selectfont from the task and image};
+\draw[edgeA] (190,126) -- (201,126);
+\node at (239,126) {\includegraphics[width=73bp]{assets/kling-start/kling-031.png}};
+\node at (314,126) {\includegraphics[width=73bp]{assets/kling-start/kling-068.png}};
+\node at (276.5,98.1) {Kling 4.5\enspace\textperiodcentered\enspace 5\,s\enspace\textperiodcentered\enspace 24 frames for Sol};
+\draw[edgeA] (352,126) -- (364,126);
+\path[add] (365,109) rectangle (483,143);
+\node[b,text=mfTeal] at (424,131.5) {Sol plans the actions};
+\node[text=mfTeal] at (424,120.5) {before reading the code};
+\draw[edgeA] (424,108) -- (424,86) -- (144,86) -- (144,63);
+\node[text=mfTeal] at (284,78) {Sol edits the code in the same session};
+\node[h] at (12,73) {Shared search loop};
+\path[base] (1,28) rectangle (91,62);
+\node[b] at (46,50.5) {Initial program};
+\node at (46,39.5) {10 scenes};
+\draw[edgeB] (92,45) -- (102,45);
+\path[base] (103,28) rectangle (185,62);
+\node[b] at (144,50.5) {Code revision};
+\node at (144,39.5) {\fontsize{7.7}{9}\selectfont Up to 4 trials per edit};
+\draw[edgeB] (186,45) -- (197,45);
+\path[base] (198,28) rectangle (280,62);
+\node[b] at (239,50.5) {ManiSkill};
+\node at (239,39.5) {Same 10 scenes};
+\draw[edgeB] (281,45) -- (292,45);
+\path[base] (293,28) rectangle (376,62);
+\node[b] at (334.5,50.5) {MAP-Elites};
+\node at (334.5,39.5) {Archive selection};
+\draw[edgeB] (377,45) -- (388,45);
+\path[base] (389,28) rectangle (483,62);
+\node[b] at (436,50.5) {Selected program};
+\node at (436,39.5) {10 validation + 20 test};
+\draw[edgeB] (334.5,27) -- (334.5,15) -- (144,15) -- (144,27);
+\node at (239.25,6.6) {Select a parent for the next mutation};
+\end{tikzpicture}%
+\endgroup%

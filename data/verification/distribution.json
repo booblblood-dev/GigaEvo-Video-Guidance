@@ -1,0 +1,18 @@
+{
+  "src/env.sh": {
+    "registered": "2a57ec1b1206a855c065183219201171bd14f57a33593cc0b37f5c1ffe2c6d9a",
+    "portable": "8ee28c03e7fd3697431868cd9f6d3e984fce808b52f4d6f6954d1e0896829684",
+    "line": 12,
+    "registered_line": "d8037fc1d9af7b1c09296168df029f50b1ac38aafd285334521c11cc2eb89785",
+    "portable_line": "811de6bf6836dfdc5314e6cc20c9456c3324d8fcdc2918613601dc5713eac779",
+    "other_lines": "b278ba0c5a23f121b1b189766305a7756e38c8bd23a900e7d740d4df3372fb19"
+  },
+  "src/fal_broker.py": {
+    "registered": "2cee1bf45dfc8e9149a3452e0b46c54f0ec58a3e953d0a80a7a60e16f4b7e17f",
+    "portable": "ef4327737d9a3c0c2cf21039405c65de7dbebe802848ec3f71bce4d1b7191bce",
+    "line": 289,
+    "registered_line": "aef1079c8564123f2e82cc53000dbb76d87fcdca4c6793319316d5b21139121e",
+    "portable_line": "4645afde76a6844195155acd512ef7f54f4dbfd42e89b1affb0456fe345f5741",
+    "other_lines": "911ff28066e0d3c5859971dadabefe84fb705d63aa384bac6b8469afdc63a2e2"
+  }
+}

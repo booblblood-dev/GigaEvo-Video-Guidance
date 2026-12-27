@@ -1,0 +1,23 @@
+% All figures use actual-size PDF points and the manuscript's embedded fonts.
+\definecolor{ink}{HTML}{1B2B3D}
+\definecolor{slate}{HTML}{405573}
+\definecolor{teal}{HTML}{00756D}
+\definecolor{wash}{HTML}{E1F3EE}
+\definecolor{muted}{HTML}{4F6070}
+\definecolor{mist}{HTML}{F1F4F7}
+\definecolor{gridc}{HTML}{BFCBD1}
+\definecolor{miss}{HTML}{E4E9ED}
+\definecolor{copper}{HTML}{A14A1A}
+\tikzset{
+  chart/.style={x=1bp,y=1bp,line width=.6bp,draw=ink,text=ink,
+    font=\fontsize{9}{10.5}\selectfont,inner sep=0pt,outer sep=0pt,
+    line cap=round,line join=round},
+  flow/.style={-{Stealth[length=3.75bp,width=4bp]},line width=.75bp,draw=slate},
+  newflow/.style={-{Stealth[length=3.75bp,width=4bp]},line width=.85bp,draw=teal},
+  unchanged/.style={draw=gridc,fill=mist,rounded corners=3bp},
+  newstep/.style={draw=teal,fill=wash,rounded corners=3bp},
+  heavy/.style={font=\fontsize{9}{10.5}\selectfont\bfseries},
+  key/.style={font=\fontsize{9}{10}\selectfont},
+  tag/.style={font=\fontsize{9}{10}\selectfont\bfseries}
+}
+\newcommand{\snapshot}[2]{\includegraphics[width=#1bp]{assets/#2.png}}
